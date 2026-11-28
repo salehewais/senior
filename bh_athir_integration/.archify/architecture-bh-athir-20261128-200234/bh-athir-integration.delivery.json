@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "f13bca1a-aaa2-43d9-9b2d-b540de92d6e5",
+  "status": "current",
+  "command": "deliver",
+  "type": "architecture",
+  "input": "/home/asm/senior/bh_athir_integration/.archify/architecture-bh-athir-20261128-200234/candidate.json",
+  "output": "/home/asm/senior/bh_athir_integration/.archify/architecture-bh-athir-20261128-200234/bh-athir-integration.html",
+  "specification": {
+    "sha256": "a28d190bf227729d291d1e10d0a8a7d4861568d126398386487ba92bffbdb5b3",
+    "bytes": 9494
+  },
+  "artifact": {
+    "sha256": "4d12457acc4ca22c5c53abcbc089638d413b6bf42e26c71993d310be5d980a03",
+    "bytes": 858259
+  }
+}

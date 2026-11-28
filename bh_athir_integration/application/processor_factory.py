@@ -1,9 +1,5 @@
-from odoo.addons.bh_athir_integration.application.strategies.invoice_strategy import (
-    InvoiceProcessingStrategy,
-)
-from odoo.addons.bh_athir_integration.application.strategies.refund_strategy import (
-    RefundProcessingStrategy,
-)
+from odoo.addons.bh_athir_integration.application.strategies.invoice_strategy import (InvoiceProcessingStrategy, )
+from odoo.addons.bh_athir_integration.application.strategies.refund_strategy import (RefundProcessingStrategy, )
 from odoo.addons.bh_athir_integration.domain.exceptions import ValidationError
 
 

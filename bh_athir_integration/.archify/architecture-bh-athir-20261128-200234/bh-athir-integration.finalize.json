@@ -1,0 +1,504 @@
+{
+  "schemaVersion": 1,
+  "ok": false,
+  "command": "finalize",
+  "status": "fail",
+  "type": "architecture",
+  "quality": "showcase",
+  "startedAt": "2026-11-28T18:04:29.527Z",
+  "specification": {
+    "path": "/home/asm/senior/bh_athir_integration/.archify/architecture-bh-athir-20261128-200234/candidate.json",
+    "sha256": "acc6d97909fd3ea7e03ac424a3cda80dc9193bbdc9b5f2d9bcb1e0cc9f8057a4",
+    "bytes": 8827
+  },
+  "artifact": {
+    "path": "/home/asm/senior/bh_athir_integration/.archify/architecture-bh-athir-20261128-200234/bh-athir-integration.html"
+  },
+  "stages": {
+    "validate": {
+      "status": "fail",
+      "exitCode": 1,
+      "durationMs": null,
+      "command": [
+        "/home/asm/.nvm/versions/node/v24.14.1/bin/node",
+        "/home/asm/.agents/skills/archify/bin/archify.mjs",
+        "deliver",
+        "architecture",
+        "/home/asm/senior/bh_athir_integration/.archify/architecture-bh-athir-20261128-200234/candidate.json",
+        "/home/asm/senior/bh_athir_integration/.archify/architecture-bh-athir-20261128-200234/bh-athir-integration.html",
+        "--quality",
+        "showcase",
+        "--repo-root",
+        "/home/asm/senior",
+        "--json"
+      ],
+      "receipt": {
+        "schemaVersion": 1,
+        "ok": false,
+        "command": "deliver",
+        "receiptId": "e7bbc12c-1bfd-4c7c-9694-17a4e9d313de",
+        "stage": "render",
+        "type": "architecture",
+        "input": "/home/asm/senior/bh_athir_integration/.archify/architecture-bh-athir-20261128-200234/candidate.json",
+        "output": "/home/asm/senior/bh_athir_integration/.archify/architecture-bh-athir-20261128-200234/bh-athir-integration.html",
+        "error": "Architecture layout validation failed:\n- Boundary \"bh_athir_integration · Odoo 19\" extends outside the viewBox (top by 2px) — preserve wraps membership and repair the measured canvas side.",
+        "diagnostics": [
+          {
+            "code": "layout/boundary-out-of-bounds",
+            "severity": "error",
+            "message": "Boundary \"bh_athir_integration · Odoo 19\" extends outside the viewBox (top by 2px) — preserve wraps membership and repair the measured canvas side.",
+            "subject": {
+              "diagramType": "architecture",
+              "boundary": {
+                "kind": "region",
+                "label": "bh_athir_integration · Odoo 19",
+                "wraps": [
+                  "controller",
+                  "api-credential",
+                  "facade",
+                  "invoice-strategy",
+                  "refund-strategy",
+                  "adapt-validate",
+                  "entity-mappers",
+                  "accounting",
+                  "processed-doc",
+                  "external-mapping",
+                  "integration-log",
+                  "draft-move"
+                ]
+              }
+            },
+            "evidence": {
+              "bounds": {
+                "x": 200,
+                "y": -2,
+                "width": 1060,
+                "height": 612
+              },
+              "viewBox": [
+                1300,
+                678
+              ],
+              "overflow": {
+                "left": 0,
+                "top": 2,
+                "right": 0,
+                "bottom": 0
+              },
+              "members": [
+                {
+                  "id": "controller",
+                  "type": "backend",
+                  "label": "AthirController",
+                  "x": 230,
+                  "y": 180,
+                  "width": 150,
+                  "height": 64,
+                  "pos": [
+                    230,
+                    180
+                  ]
+                },
+                {
+                  "id": "api-credential",
+                  "type": "security",
+                  "label": "API Credentials",
+                  "x": 230,
+                  "y": 40,
+                  "width": 150,
+                  "height": 70,
+                  "pos": [
+                    230,
+                    40
+                  ]
+                },
+                {
+                  "id": "facade",
+                  "type": "backend",
+                  "label": "IntegrationFacade",
+                  "x": 440,
+                  "y": 180,
+                  "width": 150,
+                  "height": 64,
+                  "pos": [
+                    440,
+                    180
+                  ]
+                },
+                {
+                  "id": "invoice-strategy",
+                  "type": "backend",
+                  "label": "Invoice Strategy",
+                  "x": 650,
+                  "y": 180,
+                  "width": 160,
+                  "height": 64,
+                  "pos": [
+                    650,
+                    180
+                  ]
+                },
+                {
+                  "id": "refund-strategy",
+                  "type": "backend",
+                  "label": "Refund Strategy",
+                  "x": 440,
+                  "y": 360,
+                  "width": 150,
+                  "height": 70,
+                  "pos": [
+                    440,
+                    360
+                  ]
+                },
+                {
+                  "id": "adapt-validate",
+                  "type": "backend",
+                  "label": "Adapt & Validate",
+                  "x": 650,
+                  "y": 360,
+                  "width": 160,
+                  "height": 70,
+                  "pos": [
+                    650,
+                    360
+                  ]
+                },
+                {
+                  "id": "entity-mappers",
+                  "type": "backend",
+                  "label": "Entity Mappers",
+                  "x": 870,
+                  "y": 360,
+                  "width": 150,
+                  "height": 70,
+                  "pos": [
+                    870,
+                    360
+                  ]
+                },
+                {
+                  "id": "accounting",
+                  "type": "backend",
+                  "label": "AccountingGateway",
+                  "x": 1080,
+                  "y": 360,
+                  "width": 150,
+                  "height": 70,
+                  "pos": [
+                    1080,
+                    360
+                  ]
+                },
+                {
+                  "id": "processed-doc",
+                  "type": "database",
+                  "label": "Idempotency",
+                  "x": 650,
+                  "y": 40,
+                  "width": 160,
+                  "height": 70,
+                  "pos": [
+                    650,
+                    40
+                  ]
+                },
+                {
+                  "id": "external-mapping",
+                  "type": "database",
+                  "label": "External Mappings",
+                  "x": 870,
+                  "y": 520,
+                  "width": 150,
+                  "height": 64,
+                  "pos": [
+                    870,
+                    520
+                  ]
+                },
+                {
+                  "id": "integration-log",
+                  "type": "database",
+                  "label": "Integration Log",
+                  "x": 650,
+                  "y": 520,
+                  "width": 160,
+                  "height": 64,
+                  "pos": [
+                    650,
+                    520
+                  ]
+                },
+                {
+                  "id": "draft-move",
+                  "type": "database",
+                  "label": "Draft Invoice",
+                  "x": 1080,
+                  "y": 520,
+                  "width": 150,
+                  "height": 70,
+                  "pos": [
+                    1080,
+                    520
+                  ]
+                }
+              ]
+            },
+            "supportedFixes": [
+              "move the wrapped components right by at least 0px and down by at least 2px, then revalidate connected routes and the opposite canvas sides; enlarging meta.viewBox cannot fix left/top overflow"
+            ]
+          }
+        ],
+        "provenance": "absent",
+        "update": {
+          "status": "unavailable",
+          "installedVersion": null,
+          "availableVersion": null,
+          "releaseNotes": null,
+          "checkedAt": null,
+          "source": null,
+          "noticeRequired": false,
+          "noticeText": null,
+          "reason": "disabled"
+        }
+      },
+      "execution": "embedded-in-deliver"
+    },
+    "deliver": {
+      "status": "not-run",
+      "execution": "blocked-by-validate"
+    }
+  },
+  "browserCheck": {
+    "requested": true,
+    "ran": false
+  },
+  "diagnostics": [
+    {
+      "code": "layout/boundary-out-of-bounds",
+      "severity": "error",
+      "message": "Boundary \"bh_athir_integration · Odoo 19\" extends outside the viewBox (top by 2px) — preserve wraps membership and repair the measured canvas side.",
+      "subject": {
+        "diagramType": "architecture",
+        "boundary": {
+          "kind": "region",
+          "label": "bh_athir_integration · Odoo 19",
+          "wraps": [
+            "controller",
+            "api-credential",
+            "facade",
+            "invoice-strategy",
+            "refund-strategy",
+            "adapt-validate",
+            "entity-mappers",
+            "accounting",
+            "processed-doc",
+            "external-mapping",
+            "integration-log",
+            "draft-move"
+          ]
+        }
+      },
+      "evidence": {
+        "bounds": {
+          "x": 200,
+          "y": -2,
+          "width": 1060,
+          "height": 612
+        },
+        "viewBox": [
+          1300,
+          678
+        ],
+        "overflow": {
+          "left": 0,
+          "top": 2,
+          "right": 0,
+          "bottom": 0
+        },
+        "members": [
+          {
+            "id": "controller",
+            "type": "backend",
+            "label": "AthirController",
+            "x": 230,
+            "y": 180,
+            "width": 150,
+            "height": 64,
+            "pos": [
+              230,
+              180
+            ]
+          },
+          {
+            "id": "api-credential",
+            "type": "security",
+            "label": "API Credentials",
+            "x": 230,
+            "y": 40,
+            "width": 150,
+            "height": 70,
+            "pos": [
+              230,
+              40
+            ]
+          },
+          {
+            "id": "facade",
+            "type": "backend",
+            "label": "IntegrationFacade",
+            "x": 440,
+            "y": 180,
+            "width": 150,
+            "height": 64,
+            "pos": [
+              440,
+              180
+            ]
+          },
+          {
+            "id": "invoice-strategy",
+            "type": "backend",
+            "label": "Invoice Strategy",
+            "x": 650,
+            "y": 180,
+            "width": 160,
+            "height": 64,
+            "pos": [
+              650,
+              180
+            ]
+          },
+          {
+            "id": "refund-strategy",
+            "type": "backend",
+            "label": "Refund Strategy",
+            "x": 440,
+            "y": 360,
+            "width": 150,
+            "height": 70,
+            "pos": [
+              440,
+              360
+            ]
+          },
+          {
+            "id": "adapt-validate",
+            "type": "backend",
+            "label": "Adapt & Validate",
+            "x": 650,
+            "y": 360,
+            "width": 160,
+            "height": 70,
+            "pos": [
+              650,
+              360
+            ]
+          },
+          {
+            "id": "entity-mappers",
+            "type": "backend",
+            "label": "Entity Mappers",
+            "x": 870,
+            "y": 360,
+            "width": 150,
+            "height": 70,
+            "pos": [
+              870,
+              360
+            ]
+          },
+          {
+            "id": "accounting",
+            "type": "backend",
+            "label": "AccountingGateway",
+            "x": 1080,
+            "y": 360,
+            "width": 150,
+            "height": 70,
+            "pos": [
+              1080,
+              360
+            ]
+          },
+          {
+            "id": "processed-doc",
+            "type": "database",
+            "label": "Idempotency",
+            "x": 650,
+            "y": 40,
+            "width": 160,
+            "height": 70,
+            "pos": [
+              650,
+              40
+            ]
+          },
+          {
+            "id": "external-mapping",
+            "type": "database",
+            "label": "External Mappings",
+            "x": 870,
+            "y": 520,
+            "width": 150,
+            "height": 64,
+            "pos": [
+              870,
+              520
+            ]
+          },
+          {
+            "id": "integration-log",
+            "type": "database",
+            "label": "Integration Log",
+            "x": 650,
+            "y": 520,
+            "width": 160,
+            "height": 64,
+            "pos": [
+              650,
+              520
+            ]
+          },
+          {
+            "id": "draft-move",
+            "type": "database",
+            "label": "Draft Invoice",
+            "x": 1080,
+            "y": 520,
+            "width": 150,
+            "height": 70,
+            "pos": [
+              1080,
+              520
+            ]
+          }
+        ]
+      },
+      "supportedFixes": [
+        "move the wrapped components right by at least 0px and down by at least 2px, then revalidate connected routes and the opposite canvas sides; enlarging meta.viewBox cannot fix left/top overflow"
+      ]
+    }
+  ],
+  "evidence": {
+    "receipt": "/home/asm/senior/bh_athir_integration/.archify/architecture-bh-athir-20261128-200234/bh-athir-integration.finalize.json",
+    "summaryReceipt": "/home/asm/senior/bh_athir_integration/.archify/architecture-bh-athir-20261128-200234/bh-athir-integration.finalize-summary.json"
+  },
+  "visualReview": "not-requested",
+  "failedStage": "validate",
+  "finishedAt": "2026-11-28T18:04:29.768Z",
+  "durationMs": 241,
+  "update": {
+    "status": "update_available",
+    "installedVersion": "3.2.0",
+    "availableVersion": "3.3.2",
+    "releaseNotes": "https://github.com/tt-a1i/archify/releases/tag/v3.3.2",
+    "severity": "normal",
+    "summary": "Includes archify-pr in default installs, adds offline in-page update notices with Agent prompts, speeds slow update checks, and polishes PR diagrams.",
+    "checkedAt": "2026-11-28T18:04:29.587Z",
+    "source": "network",
+    "noticeRequired": true,
+    "noticeText": "Archify update: 3.2.0 → 3.3.2. A newer release is available. Release notes: https://github.com/tt-a1i/archify/releases/tag/v3.3.2. Would you like me to update Archify?",
+    "eventKey": "archify@sha256:932d915f83fdbf44796cc6b20b085455a763491306e1b8dee92047e11dddc0ea"
+  }
+}

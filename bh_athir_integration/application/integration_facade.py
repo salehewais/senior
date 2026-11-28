@@ -1,6 +1,4 @@
-from odoo.addons.bh_athir_integration.application.processor_factory import (
-    ProcessorFactory,
-)
+from odoo.addons.bh_athir_integration.application.processor_factory import (ProcessorFactory, )
 
 
 class IntegrationFacade:

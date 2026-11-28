@@ -1,0 +1,447 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Athir \u2192 draft Odoo invoice",
+    "locale": "en",
+    "output": ".archify/architecture-bh-athir-20261128-200234/bh-athir-integration.html",
+    "quality_profile": "showcase",
+    "repository": {
+      "url": "git@github.com:salehewais/senior.git",
+      "revision": "18a740b7ae064545c8de5763639a17cb9b44a8d7",
+      "link_mode": "local-only",
+      "provider": "github"
+    }
+  },
+  "components": [
+    {
+      "id": "athir-client",
+      "type": "external",
+      "label": "Athir Client",
+      "sublabel": "flat invoice JSON",
+      "pos": [
+        40,
+        204
+      ],
+      "size": [
+        130,
+        64
+      ]
+    },
+    {
+      "id": "controller",
+      "type": "backend",
+      "label": "AthirController",
+      "sublabel": "POST /api/athir/v1/*",
+      "pos": [
+        230,
+        204
+      ],
+      "size": [
+        150,
+        64
+      ],
+      "sources": [
+        {
+          "path": "bh_athir_integration/controllers/athir_controller.py",
+          "line": 19,
+          "end_line": 111
+        }
+      ]
+    },
+    {
+      "id": "api-credential",
+      "type": "security",
+      "label": "API Credentials",
+      "sublabel": "SHA-256 token hash",
+      "tag": "Bearer / X-API-Key",
+      "pos": [
+        230,
+        64
+      ],
+      "size": [
+        150,
+        70
+      ],
+      "sources": [
+        {
+          "path": "bh_athir_integration/models/athir_api_credential.py",
+          "line": 61,
+          "end_line": 94
+        }
+      ]
+    },
+    {
+      "id": "facade",
+      "type": "backend",
+      "label": "IntegrationFacade",
+      "sublabel": "ProcessorFactory",
+      "pos": [
+        440,
+        204
+      ],
+      "size": [
+        150,
+        64
+      ],
+      "sources": [
+        {
+          "path": "bh_athir_integration/application/integration_facade.py",
+          "line": 6,
+          "end_line": 19
+        },
+        {
+          "path": "bh_athir_integration/application/processor_factory.py",
+          "line": 10,
+          "end_line": 25
+        }
+      ]
+    },
+    {
+      "id": "invoice-strategy",
+      "type": "backend",
+      "label": "Invoice Strategy",
+      "sublabel": "adapt \u2192 resolve \u2192 draft",
+      "pos": [
+        650,
+        204
+      ],
+      "size": [
+        160,
+        64
+      ],
+      "sources": [
+        {
+          "path": "bh_athir_integration/application/strategies/invoice_strategy.py",
+          "line": 26,
+          "end_line": 139
+        }
+      ]
+    },
+    {
+      "id": "refund-strategy",
+      "type": "backend",
+      "label": "Refund Strategy",
+      "sublabel": "UNSUPPORTED_CONTRACT",
+      "tag": "v1 stub",
+      "pos": [
+        440,
+        384
+      ],
+      "size": [
+        150,
+        70
+      ],
+      "sources": [
+        {
+          "path": "bh_athir_integration/application/strategies/refund_strategy.py",
+          "line": 10,
+          "end_line": 41
+        },
+        {
+          "path": "bh_athir_integration/adapters/athir_refund_adapter.py",
+          "line": 4,
+          "end_line": 10
+        }
+      ]
+    },
+    {
+      "id": "adapt-validate",
+      "type": "backend",
+      "label": "Adapt & Validate",
+      "sublabel": "CanonicalInvoice + rules",
+      "pos": [
+        650,
+        384
+      ],
+      "size": [
+        160,
+        70
+      ],
+      "sources": [
+        {
+          "path": "bh_athir_integration/adapters/athir_invoice_adapter.py",
+          "line": 105,
+          "end_line": 160
+        },
+        {
+          "path": "bh_athir_integration/domain/validators.py",
+          "line": 7,
+          "end_line": 36
+        },
+        {
+          "path": "bh_athir_integration/domain/canonical.py",
+          "line": 37,
+          "end_line": 56
+        }
+      ]
+    },
+    {
+      "id": "entity-mappers",
+      "type": "backend",
+      "label": "Entity Mappers",
+      "sublabel": "MappingService resolve",
+      "pos": [
+        870,
+        384
+      ],
+      "size": [
+        150,
+        70
+      ],
+      "sources": [
+        {
+          "path": "bh_athir_integration/mappers/mapping_service.py",
+          "line": 7,
+          "end_line": 73
+        },
+        {
+          "path": "bh_athir_integration/application/strategies/invoice_strategy.py",
+          "line": 149,
+          "end_line": 166
+        }
+      ]
+    },
+    {
+      "id": "accounting",
+      "type": "backend",
+      "label": "AccountingGateway",
+      "sublabel": "draft out_invoice only",
+      "pos": [
+        1080,
+        384
+      ],
+      "size": [
+        150,
+        70
+      ],
+      "sources": [
+        {
+          "path": "bh_athir_integration/gateways/accounting_gateway.py",
+          "line": 9,
+          "end_line": 80
+        }
+      ]
+    },
+    {
+      "id": "processed-doc",
+      "type": "database",
+      "label": "Idempotency",
+      "sublabel": "athir.processed.document",
+      "tag": "advisory lock",
+      "pos": [
+        650,
+        64
+      ],
+      "size": [
+        160,
+        70
+      ],
+      "sources": [
+        {
+          "path": "bh_athir_integration/models/athir_processed_document.py",
+          "line": 4,
+          "end_line": 50
+        }
+      ]
+    },
+    {
+      "id": "external-mapping",
+      "type": "database",
+      "label": "External Mappings",
+      "sublabel": "athir.external.mapping",
+      "pos": [
+        870,
+        544
+      ],
+      "size": [
+        150,
+        64
+      ],
+      "sources": [
+        {
+          "path": "bh_athir_integration/models/athir_external_mapping.py",
+          "line": 19,
+          "end_line": 38
+        }
+      ]
+    },
+    {
+      "id": "integration-log",
+      "type": "database",
+      "label": "Integration Log",
+      "sublabel": "athir.integration.log",
+      "pos": [
+        650,
+        544
+      ],
+      "size": [
+        160,
+        64
+      ],
+      "sources": [
+        {
+          "path": "bh_athir_integration/models/athir_integration_log.py",
+          "line": 4,
+          "end_line": 38
+        }
+      ]
+    },
+    {
+      "id": "draft-move",
+      "type": "database",
+      "label": "Draft Invoice",
+      "sublabel": "account.move out_invoice",
+      "tag": "never posted",
+      "pos": [
+        1080,
+        544
+      ],
+      "size": [
+        150,
+        70
+      ],
+      "sources": [
+        {
+          "path": "bh_athir_integration/gateways/accounting_gateway.py",
+          "line": 16,
+          "end_line": 80
+        }
+      ]
+    }
+  ],
+  "boundaries": [
+    {
+      "kind": "region",
+      "label": "bh_athir_integration \u00b7 Odoo 19",
+      "wraps": [
+        "controller",
+        "api-credential",
+        "facade",
+        "invoice-strategy",
+        "refund-strategy",
+        "adapt-validate",
+        "entity-mappers",
+        "accounting",
+        "processed-doc",
+        "external-mapping",
+        "integration-log",
+        "draft-move"
+      ]
+    },
+    {
+      "kind": "security-group",
+      "label": "Token auth gate",
+      "wraps": [
+        "controller",
+        "api-credential"
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "id": "athir-to-ctrl",
+      "from": "athir-client",
+      "to": "controller",
+      "label": "POST JSON",
+      "variant": "emphasis"
+    },
+    {
+      "id": "ctrl-auth",
+      "from": "controller",
+      "to": "api-credential",
+      "label": "authenticate",
+      "variant": "security"
+    },
+    {
+      "id": "ctrl-to-facade",
+      "from": "controller",
+      "to": "facade",
+      "label": "process()"
+    },
+    {
+      "id": "facade-to-invoice",
+      "from": "facade",
+      "to": "invoice-strategy",
+      "label": "operation=invoice"
+    },
+    {
+      "id": "facade-to-refund",
+      "from": "facade",
+      "to": "refund-strategy",
+      "label": "operation=refund",
+      "variant": "dashed"
+    },
+    {
+      "id": "inv-to-adapt",
+      "from": "invoice-strategy",
+      "to": "adapt-validate",
+      "label": "adapt + validate"
+    },
+    {
+      "id": "inv-idempotency",
+      "from": "invoice-strategy",
+      "to": "processed-doc",
+      "label": "begin_or_replay"
+    },
+    {
+      "id": "inv-log",
+      "from": "invoice-strategy",
+      "to": "integration-log",
+      "label": "status trail"
+    },
+    {
+      "id": "adapt-to-map",
+      "from": "adapt-validate",
+      "to": "entity-mappers",
+      "label": "canonical"
+    },
+    {
+      "id": "map-to-store",
+      "from": "entity-mappers",
+      "to": "external-mapping",
+      "label": "lookup"
+    },
+    {
+      "id": "map-to-acct",
+      "from": "entity-mappers",
+      "to": "accounting",
+      "label": "resolved refs"
+    },
+    {
+      "id": "acct-to-draft",
+      "from": "accounting",
+      "to": "draft-move",
+      "label": "create draft",
+      "variant": "emphasis"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "Main path",
+      "items": [
+        "Bearer auth \u2192 facade \u2192 invoice strategy",
+        "Flat Athir JSON becomes CanonicalInvoice",
+        "Mappings resolve company, partner, product, tax"
+      ]
+    },
+    {
+      "dot": "emerald",
+      "title": "Draft-only policy",
+      "items": [
+        "Creates out_invoice in draft only",
+        "No action_post or payment registration in v1",
+        "Financial mismatch rolls back via savepoint"
+      ]
+    },
+    {
+      "dot": "rose",
+      "title": "Refunds",
+      "items": [
+        "POST /refunds is wired but rejected",
+        "Returns UNSUPPORTED_CONTRACT (501)"
+      ]
+    }
+  ]
+}
