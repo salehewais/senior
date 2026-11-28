@@ -1,0 +1,44 @@
+{
+  "schema_version": 2,
+  "diagram_type": "workflow",
+  "meta": {
+    "title": "EIP Messaging & Delivery",
+    "output": "assets/diagrams/eip-messaging.html",
+    "quality_profile": "showcase",
+    "locale": "en"
+  },
+  "lanes": [
+    { "id": "main", "label": "Happy path" },
+    { "id": "reliability", "label": "Reliability", "variant": "exception" }
+  ],
+  "phases": [
+    { "id": "produce", "label": "Produce", "fromCol": 0, "toCol": 0 },
+    { "id": "channel", "label": "Channel", "fromCol": 1, "toCol": 1 },
+    { "id": "transform", "label": "Transform", "fromCol": 2, "toCol": 2 },
+    { "id": "deliver", "label": "Deliver", "fromCol": 3, "toCol": 4, "variant": "emphasis" },
+    { "id": "consume", "label": "Consume", "fromCol": 5, "toCol": 5 }
+  ],
+  "mainPath": ["app_a", "channel", "translator", "request_reply", "competing", "idempotent", "app_b"],
+  "nodes": [
+    { "id": "app_a", "lane": "main", "col": 0, "type": "backend", "label": "Application A", "sublabel": "producer" },
+    { "id": "channel", "lane": "main", "col": 1, "type": "messagebus", "label": "Message Channel", "sublabel": "transport" },
+    { "id": "translator", "lane": "main", "col": 2, "type": "backend", "label": "Translator", "sublabel": "format map" },
+    { "id": "request_reply", "lane": "main", "col": 3, "type": "cloud", "label": "Request–Reply", "sublabel": "correlated pair" },
+    { "id": "competing", "lane": "main", "col": 4, "type": "messagebus", "label": "Competing Consumers", "sublabel": "load share" },
+    { "id": "idempotent", "lane": "main", "col": 5, "type": "security", "label": "Idempotent Receiver", "sublabel": "dedupe handle" },
+    { "id": "app_b", "lane": "main", "col": 5, "type": "backend", "label": "Application B", "sublabel": "consumer", "yOffset": 72 },
+    { "id": "outbox", "lane": "reliability", "col": 0, "type": "database", "label": "Outbox", "sublabel": "transactional publish" },
+    { "id": "dead_letter", "lane": "reliability", "col": 4, "type": "security", "label": "Dead Letter", "sublabel": "poison / failed" }
+  ],
+  "edges": [
+    { "id": "app-to-channel", "from": "app_a", "to": "channel", "label": "publish", "variant": "emphasis" },
+    { "id": "channel-to-translator", "from": "channel", "to": "translator", "label": "message", "variant": "default" },
+    { "id": "translator-to-rr", "from": "translator", "to": "request_reply", "label": "request", "variant": "default" },
+    { "id": "rr-to-competing", "from": "request_reply", "to": "competing", "label": "dispatch", "variant": "emphasis" },
+    { "id": "competing-to-idempotent", "from": "competing", "to": "idempotent", "label": "deliver", "variant": "emphasis" },
+    { "id": "idempotent-to-appb", "from": "idempotent", "to": "app_b", "label": "handle", "variant": "default" },
+    { "id": "app-to-outbox", "from": "app_a", "to": "outbox", "label": "enqueue", "variant": "dashed", "role": "async" },
+    { "id": "outbox-to-channel", "from": "outbox", "to": "channel", "label": "relay", "variant": "dashed", "role": "async" },
+    { "id": "competing-to-dlc", "from": "competing", "to": "dead_letter", "label": "failed", "variant": "dashed", "role": "error" }
+  ]
+}

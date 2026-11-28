@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "tree",
+  "quality": "showcase",
+  "specification": {
+    "path": "/home/asm/senior/FULL/software-engineering-roadmap-v2/.archify/tree-poeaa-catalog-core-20261128-223028/candidate.json",
+    "sha256": "a533a9c1e8996292611dac1a116ec4a3122ad0c3def87ec711f52cb4ed06a75d",
+    "bytes": 2714
+  },
+  "artifact": {
+    "path": "/home/asm/senior/FULL/software-engineering-roadmap-v2/assets/diagrams/poeaa-catalog-core.html",
+    "sha256": "b0365bab4faeba3b61b67be8dca750cd79008ff7bdc7480afdf869428826baeb",
+    "bytes": 964764
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "pass"
+  },
+  "diagnostics": [],
+  "diagnosticSummary": {
+    "total": 0,
+    "shown": 0,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "/home/asm/senior/FULL/software-engineering-roadmap-v2/assets/diagrams/poeaa-catalog-core.finalize.json",
+    "summaryReceipt": "/home/asm/senior/FULL/software-engineering-roadmap-v2/assets/diagrams/poeaa-catalog-core.finalize-summary.json",
+    "browserCheckReceipt": "/home/asm/senior/FULL/software-engineering-roadmap-v2/assets/diagrams/poeaa-catalog-core.browser-check.json"
+  },
+  "update": {
+    "status": "current",
+    "installedVersion": "3.3.2",
+    "availableVersion": "3.3.2",
+    "releaseNotes": null,
+    "checkedAt": "2026-11-28T20:22:22.118Z",
+    "source": "cache",
+    "noticeRequired": false,
+    "noticeText": null
+  },
+  "visualReview": "not-requested",
+  "durationMs": 2058,
+  "browserCheck": {
+    "requested": true,
+    "ran": true
+  }
+}

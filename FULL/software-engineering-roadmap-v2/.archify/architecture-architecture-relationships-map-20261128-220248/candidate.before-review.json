@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Architecture Relationship Map",
+    "output": "assets/diagrams/architecture-relationships-map.html",
+    "quality_profile": "showcase",
+    "locale": "en",
+    "legend": {
+      "mode": "auto",
+      "entries": {
+        "backend": { "label": "Object & domain lenses" },
+        "frontend": { "label": "Application structure" },
+        "messagebus": { "label": "Integration" },
+        "cloud": { "label": "System composition" },
+        "external": { "label": "Related but distinct" }
+      }
+    }
+  },
+  "components": [
+    {
+      "id": "ood",
+      "type": "backend",
+      "label": "OOD",
+      "sublabel": "objects · responsibilities · GoF",
+      "pos": [60, 60],
+      "size": [150, 58]
+    },
+    {
+      "id": "gof",
+      "type": "external",
+      "label": "GoF patterns",
+      "sublabel": "inside OOD",
+      "pos": [60, 180],
+      "size": [140, 58]
+    },
+    {
+      "id": "poeaa",
+      "type": "backend",
+      "label": "PoEAA",
+      "sublabel": "enterprise app patterns",
+      "pos": [280, 60],
+      "size": [150, 58]
+    },
+    {
+      "id": "ddd-s",
+      "type": "backend",
+      "label": "DDD Strategic",
+      "sublabel": "contexts · maps",
+      "pos": [500, 60],
+      "size": [148, 58]
+    },
+    {
+      "id": "ddd-t",
+      "type": "backend",
+      "label": "DDD Tactical",
+      "sublabel": "aggregates · entities",
+      "pos": [500, 180],
+      "size": [148, 58]
+    },
+    {
+      "id": "apparch",
+      "type": "frontend",
+      "label": "Application Architecture",
+      "sublabel": "modules · layers · boundaries",
+      "pos": [260, 300],
+      "size": [180, 58]
+    },
+    {
+      "id": "presarch",
+      "type": "frontend",
+      "label": "Presentation Architecture",
+      "sublabel": "UI · state · interaction",
+      "pos": [40, 300],
+      "size": [180, 58]
+    },
+    {
+      "id": "eip",
+      "type": "messagebus",
+      "label": "EIP",
+      "sublabel": "message-based integration",
+      "pos": [260, 450],
+      "size": [150, 58]
+    },
+    {
+      "id": "rtc",
+      "type": "external",
+      "label": "Real-Time Comms",
+      "sublabel": "WS · SSE · polling",
+      "pos": [40, 450],
+      "size": [160, 58]
+    },
+    {
+      "id": "sd",
+      "type": "cloud",
+      "label": "System Design",
+      "sublabel": "composes many concerns",
+      "pos": [500, 380],
+      "size": [160, 58]
+    }
+  ],
+  "boundaries": [
+    {
+      "kind": "region",
+      "label": "Object & domain lenses",
+      "wraps": ["ood", "gof", "poeaa", "ddd-s", "ddd-t"]
+    },
+    {
+      "kind": "region",
+      "label": "Application structure",
+      "wraps": ["apparch", "presarch"]
+    },
+    {
+      "kind": "region",
+      "label": "Integration & composition",
+      "wraps": ["eip", "rtc", "sd"]
+    }
+  ],
+  "connections": [
+    {
+      "id": "ood-gof",
+      "from": "ood",
+      "to": "gof",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "ood-apparch",
+      "from": "ood",
+      "to": "apparch",
+      "label": "feeds object design",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "ood-poeaa",
+      "from": "ood",
+      "to": "poeaa",
+      "label": "complements"
+    },
+    {
+      "id": "ood-ddd-t",
+      "from": "ood",
+      "to": "ddd-t",
+      "label": "tactical modeling",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "poeaa-apparch",
+      "from": "poeaa",
+      "to": "apparch",
+      "label": "implements inside",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "poeaa-gof-distinct",
+      "from": "poeaa",
+      "to": "gof",
+      "label": "≠ GoF · different catalog",
+      "variant": "dashed",
+      "fromSide": "bottom",
+      "toSide": "right"
+    },
+    {
+      "id": "ddd-s-ddd-t",
+      "from": "ddd-s",
+      "to": "ddd-t",
+      "label": "bounds",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "ddd-s-apparch",
+      "from": "ddd-s",
+      "to": "apparch",
+      "label": "shapes",
+      "fromSide": "bottom",
+      "toSide": "right"
+    },
+    {
+      "id": "apparch-presarch",
+      "from": "apparch",
+      "to": "presarch",
+      "label": "hosts UI within"
+    },
+    {
+      "id": "presarch-apparch-distinct",
+      "from": "presarch",
+      "to": "apparch",
+      "label": "≠ Application Architecture",
+      "variant": "dashed",
+      "fromSide": "bottom",
+      "toSide": "left"
+    },
+    {
+      "id": "apparch-eip",
+      "from": "apparch",
+      "to": "eip",
+      "label": "integrates via",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "apparch-sd",
+      "from": "apparch",
+      "to": "sd",
+      "label": "used by",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "ddd-s-sd",
+      "from": "ddd-s",
+      "to": "sd",
+      "label": "used by",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "ddd-t-sd",
+      "from": "ddd-t",
+      "to": "sd",
+      "label": "used by",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "eip-sd",
+      "from": "eip",
+      "to": "sd",
+      "label": "used by",
+      "fromSide": "right",
+      "toSide": "bottom"
+    },
+    {
+      "id": "eip-rtc-distinct",
+      "from": "eip",
+      "to": "rtc",
+      "label": "≠ realtime transport patterns",
+      "variant": "dashed"
+    },
+    {
+      "id": "rtc-sd",
+      "from": "rtc",
+      "to": "sd",
+      "label": "part of",
+      "fromSide": "right",
+      "toSide": "bottom"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "Lenses",
+      "items": [
+        "Object & domain: OOD, GoF, PoEAA, DDD Strategic/Tactical",
+        "Application structure: App Arch hosts Presentation",
+        "Integration: EIP and Real-Time Comms feed System Design"
+      ]
+    },
+    {
+      "dot": "amber",
+      "title": "Dashed = keep distinct",
+      "items": [
+        "PoEAA ≠ GoF (different catalogs)",
+        "Presentation ≠ Application Architecture",
+        "EIP ≠ Real-Time transport patterns"
+      ]
+    }
+  ]
+}

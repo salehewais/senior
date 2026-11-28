@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "workflow",
+  "quality": "showcase",
+  "specification": {
+    "path": "/home/asm/senior/FULL/software-engineering-roadmap-v2/.archify/workflow-eip-messaging-20261128-220248/candidate.json",
+    "sha256": "d641fd6ffa7f013a6a40db9a9f9c83c661e793c725bad52fd0b8657d9ac38b71",
+    "bytes": 3157
+  },
+  "artifact": {
+    "path": "/home/asm/senior/FULL/software-engineering-roadmap-v2/assets/diagrams/eip-messaging.html",
+    "sha256": "c9ee8d965427ba8cf717a6c4f7cf4a48eaec5697931b16f0aea68e82e35fa3e1",
+    "bytes": 844557
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "pass"
+  },
+  "diagnostics": [],
+  "diagnosticSummary": {
+    "total": 0,
+    "shown": 0,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "/home/asm/senior/FULL/software-engineering-roadmap-v2/assets/diagrams/eip-messaging.finalize.json",
+    "summaryReceipt": "/home/asm/senior/FULL/software-engineering-roadmap-v2/assets/diagrams/eip-messaging.finalize-summary.json",
+    "browserCheckReceipt": "/home/asm/senior/FULL/software-engineering-roadmap-v2/assets/diagrams/eip-messaging.browser-check.json"
+  },
+  "update": {
+    "status": "update_available",
+    "installedVersion": "3.2.0",
+    "availableVersion": "3.3.2",
+    "releaseNotes": "https://github.com/tt-a1i/archify/releases/tag/v3.3.2",
+    "severity": "normal",
+    "summary": "Includes archify-pr in default installs, adds offline in-page update notices with Agent prompts, speeds slow update checks, and polishes PR diagrams.",
+    "checkedAt": "2026-11-28T18:04:29.587Z",
+    "source": "cache",
+    "noticeRequired": true,
+    "noticeText": "Archify update: 3.2.0 → 3.3.2. A previous check at 2026-11-28T18:04:29.587Z found a newer release. Release notes: https://github.com/tt-a1i/archify/releases/tag/v3.3.2. Would you like me to update Archify?",
+    "eventKey": "archify@sha256:932d915f83fdbf44796cc6b20b085455a763491306e1b8dee92047e11dddc0ea"
+  },
+  "visualReview": "not-requested",
+  "durationMs": 1817,
+  "browserCheck": {
+    "requested": true,
+    "ran": true
+  }
+}

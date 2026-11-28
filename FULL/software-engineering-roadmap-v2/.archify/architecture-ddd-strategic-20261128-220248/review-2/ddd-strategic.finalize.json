@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "ok": false,
+  "command": "finalize",
+  "status": "fail",
+  "type": "architecture",
+  "quality": "showcase",
+  "startedAt": "2026-11-28T20:11:33.418Z",
+  "specification": {
+    "path": "/home/asm/senior/FULL/software-engineering-roadmap-v2/.archify/architecture-ddd-strategic-20261128-220248/candidate.json",
+    "sha256": "ff48e2cf1c7b1522d0ad83461b82a5551a994faf712aaaa3634a8cb31e637b7b",
+    "bytes": 3560
+  },
+  "artifact": {
+    "path": "/home/asm/senior/FULL/software-engineering-roadmap-v2/assets/diagrams/ddd-strategic.html",
+    "sha256": "6035217c940c42d0fa4814dca39c6c1459602882ef4ebd4ef3197bd69ddc5ae7",
+    "bytes": 839205
+  },
+  "stages": {
+    "validate": {
+      "status": "pass",
+      "exitCode": 0,
+      "durationMs": null,
+      "execution": "embedded-in-deliver",
+      "command": [
+        "/home/asm/.nvm/versions/node/v24.14.1/bin/node",
+        "/home/asm/.agents/skills/archify/bin/archify.mjs",
+        "deliver",
+        "architecture",
+        "/home/asm/senior/FULL/software-engineering-roadmap-v2/.archify/architecture-ddd-strategic-20261128-220248/candidate.json",
+        "/home/asm/senior/FULL/software-engineering-roadmap-v2/assets/diagrams/ddd-strategic.html",
+        "--quality",
+        "showcase",
+        "--json"
+      ],
+      "receipt": {
+        "schemaVersion": 1,
+        "ok": true,
+        "command": "validate",
+        "specification": {
+          "sha256": "ff48e2cf1c7b1522d0ad83461b82a5551a994faf712aaaa3634a8cb31e637b7b",
+          "bytes": 3560
+        },
+        "validation": {
+          "checksPassed": 9,
+          "checkCount": 9,
+          "compositionProfile": "showcase",
+          "compositionStatus": "pass",
+          "errors": 0,
+          "warnings": 0
+        }
+      }
+    },
+    "deliver": {
+      "status": "pass",
+      "exitCode": 0,
+      "durationMs": 280,
+      "command": [
+        "/home/asm/.nvm/versions/node/v24.14.1/bin/node",
+        "/home/asm/.agents/skills/archify/bin/archify.mjs",
+        "deliver",
+        "architecture",
+        "/home/asm/senior/FULL/software-engineering-roadmap-v2/.archify/architecture-ddd-strategic-20261128-220248/candidate.json",
+        "/home/asm/senior/FULL/software-engineering-roadmap-v2/assets/diagrams/ddd-strategic.html",
+        "--quality",
+        "showcase",
+        "--json"
+      ],
+      "receipt": {
+        "schemaVersion": 1,
+        "receiptId": "c512cd0d-5b71-4d89-8b43-396b52aa9099",
+        "ok": true,
+        "command": "deliver",
+        "type": "architecture",
+        "input": "/home/asm/senior/FULL/software-engineering-roadmap-v2/.archify/architecture-ddd-strategic-20261128-220248/candidate.json",
+        "output": "/home/asm/senior/FULL/software-engineering-roadmap-v2/assets/diagrams/ddd-strategic.html",
+        "specification": {
+          "sha256": "ff48e2cf1c7b1522d0ad83461b82a5551a994faf712aaaa3634a8cb31e637b7b",
+          "bytes": 3560
+        },
+        "artifact": {
+          "sha256": "6035217c940c42d0fa4814dca39c6c1459602882ef4ebd4ef3197bd69ddc5ae7",
+          "bytes": 839205
+        },
+        "validation": {
+          "checksPassed": 9,
+          "checkCount": 9,
+          "compositionProfile": "showcase",
+          "compositionStatus": "pass",
+          "errors": 0,
+          "warnings": 0
+        },
+        "update": {
+          "status": "unavailable",
+          "installedVersion": null,
+          "availableVersion": null,
+          "releaseNotes": null,
+          "checkedAt": null,
+          "source": null,
+          "noticeRequired": false,
+          "noticeText": null,
+          "reason": "disabled"
+        }
+      }
+    },
+    "check": {
+      "status": "pass",
+      "exitCode": 0,
+      "durationMs": 114,
+      "command": [
+        "/home/asm/.nvm/versions/node/v24.14.1/bin/node",
+        "/home/asm/.agents/skills/archify/bin/archify.mjs",
+        "check",
+        "/home/asm/senior/FULL/software-engineering-roadmap-v2/assets/diagrams/ddd-strategic.html",
+        "--require-provenance"
+      ],
+      "receipt": {
+        "ok": true,
+        "file": "/home/asm/senior/FULL/software-engineering-roadmap-v2/assets/diagrams/ddd-strategic.html",
+        "artifact": {
+          "sha256": "6035217c940c42d0fa4814dca39c6c1459602882ef4ebd4ef3197bd69ddc5ae7",
+          "bytes": 839205
+        },
+        "checks": [
+          {
+            "name": "single_svg",
+            "ok": true,
+            "details": [
+              "found 1 <svg> block(s)"
+            ]
+          },
+          {
+            "name": "finite_svg",
+            "ok": true,
+            "details": []
+          },
+          {
+            "name": "orthogonal_arrows",
+            "ok": true,
+            "details": []
+          },
+          {
+            "name": "label_route_clearance",
+            "ok": true,
+            "details": []
+          },
+          {
+            "name": "relationship_crossings",
+            "ok": true,
+            "details": []
+          },
+          {
+            "name": "relationship_corridors",
+            "ok": true,
+            "details": []
+          },
+          {
+            "name": "container_border_runs",
+            "ok": true,
+            "details": []
+          },
+          {
+            "name": "route_rhythm",
+            "ok": true,
+            "details": []
+          },
+          {
+            "name": "legend_clearance",
+            "ok": true,
+            "details": []
+          }
+        ],
+        "composition": {
+          "schemaVersion": 1,
+          "profile": "showcase",
+          "status": "pass",
+          "summary": {
+            "errors": 0,
+            "warnings": 0
+          },
+          "metrics": {
+            "properCrossings": 0,
+            "resolvedCrossovers": 1,
+            "ambiguousCorridors": 0,
+            "arrowheadCollisions": 0,
+            "containerBorderRuns": 0,
+            "labelRouteClearanceIssues": 0,
+            "labelCanvasOverflowIssues": 0,
+            "minLabelRouteClearance": 30.9,
+            "desktopReadabilityIssues": 0,
+            "viewportHeightIssues": 0,
+            "minProjectedNodeTextPx": 8,
+            "maxBends": 4,
+            "routesOverSuggestedBends": 1,
+            "maxStretch": 1.25,
+            "routesOverSuggestedStretch": 0,
+            "minSegmentPx": 24,
+            "minInteriorSegmentPx": 32,
+            "shortSegmentCount": 0,
+            "shortEndpointSegmentCount": 0,
+            "shortInteriorSegmentCount": 0,
+            "microSegmentCount": 0
+          },
+          "suggestedLimits": {
+            "bendsPerRelationship": 2,
+            "stretch": 1.35,
+            "segmentPx": 16,
+            "microSegmentPx": 8
+          },
+          "routeReview": {
+            "crossings": [
+              {
+                "left": {
+                  "id": "orders-catalog",
+                  "from": "orders",
+                  "to": "catalog",
+                  "label": "Anti-Corruption Layer",
+                  "collectionIndex": 4,
+                  "artifactIndex": 5
+                },
+                "right": {
+                  "id": "payments-partner",
+                  "from": "payments",
+                  "to": "partner",
+                  "label": "Published Language / OHS",
+                  "collectionIndex": 5,
+                  "artifactIndex": 6
+                },
+                "point": [
+                  355,
+                  291
+                ]
+              }
+            ],
+            "detours": [
+              {
+                "relationship": {
+                  "id": "orders-catalog",
+                  "from": "orders",
+                  "to": "catalog",
+                  "label": "Anti-Corruption Layer",
+                  "collectionIndex": 4,
+                  "artifactIndex": 5
+                },
+                "bends": 4,
+                "stretch": 1.202,
+                "directCorridorBlockers": [
+                  {
+                    "id": "payments",
+                    "label": "Payments",
+                    "box": [
+                      280,
+                      230,
+                      150,
+                      58
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "leadingSpace": {
+            "measured": true,
+            "emptyTopPx": 30,
+            "emptyTopRatio": 0.057,
+            "occupiedTop": 30,
+            "viewBoxTop": 0,
+            "canvasHeight": 526,
+            "typicalNodeHeight": 58,
+            "reviewSuggested": false
+          },
+          "desktopReadability": {
+            "budgetBasis": "legacy-930",
+            "readerContract": "declared-wide-v1",
+            "availableDiagramWidth": 930,
+            "actualBudgetPx": 930,
+            "limit": "legacy",
+            "requestedTargetPx": 7.5,
+            "requestedTargetMet": true,
+            "hardFloorPx": 6,
+            "hardFloorMet": true,
+            "minimumOwner": {
+              "kind": "edge",
+              "id": "orders-payments",
+              "from": "orders",
+              "to": "payments"
+            },
+            "minimumSourceTextPx": 8,
+            "minimumProjectedTextPx": 8,
+            "semanticTextCount": 18
+          },
+          "issues": []
+        },
+        "provenance": "current",
+        "deliveryReceiptId": "c512cd0d-5b71-4d89-8b43-396b52aa9099"
+      }
+    },
+    "browser-check": {
+      "status": "fail",
+      "exitCode": 1,
+      "durationMs": 12,
+      "command": [
+        "/home/asm/.nvm/versions/node/v24.14.1/bin/node",
+        "/home/asm/.agents/skills/archify/bin/archify.mjs",
+        "browser-check",
+        "/home/asm/senior/FULL/software-engineering-roadmap-v2/assets/diagrams/ddd-strategic.html",
+        "--json",
+        "--require-provenance",
+        "--out-dir",
+        "/home/asm/senior/FULL/software-engineering-roadmap-v2/.archify/architecture-ddd-strategic-20261128-220248/review-2"
+      ],
+      "execution": "in-process",
+      "receipt": {
+        "schemaVersion": 1,
+        "ok": false,
+        "command": "browser-check",
+        "evidenceKind": "automated-browser",
+        "status": "fail",
+        "visualReview": "not-requested",
+        "provenance": "current",
+        "deliveryReceiptId": "c512cd0d-5b71-4d89-8b43-396b52aa9099",
+        "artifact": {
+          "path": "/home/asm/senior/FULL/software-engineering-roadmap-v2/assets/diagrams/ddd-strategic.html",
+          "sha256": "6035217c940c42d0fa4814dca39c6c1459602882ef4ebd4ef3197bd69ddc5ae7",
+          "bytes": 839205
+        },
+        "state": {
+          "detail": "read",
+          "motion": "still"
+        },
+        "chrome": {
+          "status": "not-checked",
+          "executable": null
+        },
+        "diagnostics": [
+          {
+            "code": "viewer/evidence-path-conflict",
+            "severity": "error",
+            "message": "browser-check will not replace the existing unowned evidence path \"/home/asm/senior/FULL/software-engineering-roadmap-v2/.archify/architecture-ddd-strategic-20261128-220248/review-2/ddd-strategic.browser-check.json\".",
+            "subject": {
+              "artifact": "/home/asm/senior/FULL/software-engineering-roadmap-v2/assets/diagrams/ddd-strategic.html",
+              "evidencePath": "/home/asm/senior/FULL/software-engineering-roadmap-v2/.archify/architecture-ddd-strategic-20261128-220248/review-2/ddd-strategic.browser-check.json"
+            },
+            "evidence": {
+              "reason": {
+                "code": "ownership-artifact-mismatch"
+              }
+            },
+            "supportedFixes": [
+              "move the conflicting file aside, or choose a separate --out-dir, then rerun browser-check"
+            ]
+          }
+        ],
+        "containment": {
+          "status": "fail",
+          "policy": "fit-or-reader-declared-readable-vertical-scroll",
+          "viewports": []
+        },
+        "themeStates": {
+          "status": "fail",
+          "viewports": []
+        },
+        "readability": {
+          "status": "fail",
+          "minimumProjectedNodeTextPx": 6,
+          "viewports": []
+        },
+        "viewerChrome": {
+          "status": "fail",
+          "viewports": []
+        },
+        "captures": {
+          "status": "not-requested",
+          "screenshots": [],
+          "contactSheet": null
+        },
+        "sidecars": {
+          "directory": "/home/asm/senior/FULL/software-engineering-roadmap-v2/.archify/architecture-ddd-strategic-20261128-220248/review-2",
+          "receipt": "ddd-strategic.browser-check.json",
+          "files": []
+        },
+        "error": "browser-check will not replace the existing unowned evidence path \"/home/asm/senior/FULL/software-engineering-roadmap-v2/.archify/architecture-ddd-strategic-20261128-220248/review-2/ddd-strategic.browser-check.json\"."
+      }
+    }
+  },
+  "browserCheck": {
+    "requested": true,
+    "ran": false
+  },
+  "diagnostics": [
+    {
+      "code": "viewer/evidence-path-conflict",
+      "severity": "error",
+      "message": "browser-check will not replace the existing unowned evidence path \"/home/asm/senior/FULL/software-engineering-roadmap-v2/.archify/architecture-ddd-strategic-20261128-220248/review-2/ddd-strategic.browser-check.json\".",
+      "subject": {
+        "artifact": "/home/asm/senior/FULL/software-engineering-roadmap-v2/assets/diagrams/ddd-strategic.html",
+        "evidencePath": "/home/asm/senior/FULL/software-engineering-roadmap-v2/.archify/architecture-ddd-strategic-20261128-220248/review-2/ddd-strategic.browser-check.json"
+      },
+      "evidence": {
+        "reason": {
+          "code": "ownership-artifact-mismatch"
+        }
+      },
+      "supportedFixes": [
+        "move the conflicting file aside, or choose a separate --out-dir, then rerun browser-check"
+      ]
+    }
+  ],
+  "evidence": {
+    "receipt": "/home/asm/senior/FULL/software-engineering-roadmap-v2/.archify/architecture-ddd-strategic-20261128-220248/review-2/ddd-strategic.finalize.json",
+    "summaryReceipt": "/home/asm/senior/FULL/software-engineering-roadmap-v2/.archify/architecture-ddd-strategic-20261128-220248/review-2/ddd-strategic.finalize-summary.json",
+    "browserCheckReceipt": "/home/asm/senior/FULL/software-engineering-roadmap-v2/.archify/architecture-ddd-strategic-20261128-220248/review-2/ddd-strategic.browser-check.json"
+  },
+  "visualReview": "not-requested",
+  "failedStage": "browser-check",
+  "finishedAt": "2026-11-28T20:11:33.881Z",
+  "durationMs": 463,
+  "update": {
+    "status": "update_available",
+    "installedVersion": "3.2.0",
+    "availableVersion": "3.3.2",
+    "releaseNotes": "https://github.com/tt-a1i/archify/releases/tag/v3.3.2",
+    "severity": "normal",
+    "summary": "Includes archify-pr in default installs, adds offline in-page update notices with Agent prompts, speeds slow update checks, and polishes PR diagrams.",
+    "checkedAt": "2026-11-28T18:04:29.587Z",
+    "source": "cache",
+    "noticeRequired": true,
+    "noticeText": "Archify update: 3.2.0 → 3.3.2. A previous check at 2026-11-28T18:04:29.587Z found a newer release. Release notes: https://github.com/tt-a1i/archify/releases/tag/v3.3.2. Would you like me to update Archify?",
+    "eventKey": "archify@sha256:932d915f83fdbf44796cc6b20b085455a763491306e1b8dee92047e11dddc0ea"
+  }
+}

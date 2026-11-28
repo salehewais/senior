@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "ab914aca-367e-4826-a874-4e745d1b7122",
+  "status": "current",
+  "command": "deliver",
+  "type": "architecture",
+  "input": "/home/asm/senior/FULL/software-engineering-roadmap-v2/.archify/architecture-app-layered-20261128-220248/candidate.json",
+  "output": "/home/asm/senior/FULL/software-engineering-roadmap-v2/assets/diagrams/app-layered.html",
+  "specification": {
+    "sha256": "f52c90ebdfffaa28b702009fa98a11ebed021d76a2b85d7dbe4c4d624f183d1f",
+    "bytes": 2076
+  },
+  "artifact": {
+    "sha256": "0c54f98d146cd9479e6135baf275fde9ffee28eb8b2e59dea90566caf1f2df6c",
+    "bytes": 832933
+  }
+}

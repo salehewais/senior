@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "cf47d7df-b44a-4b6d-baca-21a2ca631879",
+  "status": "current",
+  "command": "deliver",
+  "type": "architecture",
+  "input": "/home/asm/senior/FULL/software-engineering-roadmap-v2/.archify/architecture-system-design-stack-20261128-220248/candidate.json",
+  "output": "/home/asm/senior/FULL/software-engineering-roadmap-v2/assets/diagrams/system-design-stack.html",
+  "specification": {
+    "sha256": "3c1378007cc893bc771e5d59a25e2da93c236dcecc4136ca5c4b73164058d545",
+    "bytes": 3644
+  },
+  "artifact": {
+    "sha256": "a595173bec8bd05dd558f2d751d7d12aef5ef52f8eea335ea24d58c04fd67bc1",
+    "bytes": 843532
+  }
+}

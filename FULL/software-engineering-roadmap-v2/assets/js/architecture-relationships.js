@@ -6,59 +6,7 @@
 (function (global) {
   const PAGE_ID = "architecture-relationships";
 
-  const MERMAID_MAP = `flowchart TB
-  subgraph ObjectLens["Object & domain lenses"]
-    OOD["OOD<br/>objects · responsibilities · GoF"]
-    GoF["GoF patterns<br/>inside OOD"]
-    PoEAA["PoEAA<br/>enterprise app patterns"]
-    DDD_S["DDD Strategic<br/>contexts · maps"]
-    DDD_T["DDD Tactical<br/>aggregates · entities"]
-  end
-  subgraph AppLens["Application structure"]
-    AppArch["Application Architecture<br/>modules · layers · boundaries"]
-    PresArch["Presentation Architecture<br/>UI · state · interaction"]
-  end
-  subgraph IntegrationLens["Integration & composition"]
-    EIP["EIP<br/>message-based integration"]
-    RTC["Real-Time Comms<br/>WS · SSE · polling"]
-    SD["System Design<br/>composes many concerns"]
-  end
-
-  OOD --- GoF
-  OOD -->|"feeds object design"| AppArch
-  OOD -->|"complements"| PoEAA
-  OOD -->|"tactical modeling"| DDD_T
-  PoEAA -->|"implements inside"| AppArch
-  PoEAA -.->|"≠ GoF · different catalog"| GoF
-  DDD_S -->|"bounds"| DDD_T
-  DDD_S -->|"shapes"| AppArch
-  AppArch -->|"hosts UI within"| PresArch
-  AppArch -->|"integrates via"| EIP
-  AppArch -->|"used by"| SD
-  DDD_S -->|"used by"| SD
-  DDD_T -->|"used by"| SD
-  EIP -->|"used by"| SD
-  EIP -.->|"≠ realtime transport patterns"| RTC
-  RTC -->|"part of"| SD
-  PresArch -.->|"≠ Application Architecture"| AppArch
-
-  classDef core fill:#ccfbf1,stroke:#0d6e6e,color:#1a2332
-  classDef related fill:#e0f2fe,stroke:#0369a1,color:#1a2332
-  classDef distinct fill:#fef3c7,stroke:#9a6700,color:#1a2332
-  class OOD,PoEAA,DDD_S,DDD_T,AppArch,EIP,SD core
-  class GoF,PresArch,RTC related
-  class PresArch,RTC,GoF distinct
-
-  click OOD "#03-object-oriented-design-ood" "Open OOD"
-  click GoF "#34-gof-design-patterns" "Open GoF"
-  click PoEAA "#06-patterns-of-enterprise-application-architecture-poeaa" "Open PoEAA"
-  click DDD_S "#71-strategic-ddd" "Open Strategic DDD"
-  click DDD_T "#72-tactical-ddd" "Open Tactical DDD"
-  click AppArch "#04-application-architecture" "Open Application Architecture"
-  click PresArch "#05-presentation-architecture" "Open Presentation Architecture"
-  click EIP "#09-enterprise-integration-patterns-eip" "Open EIP"
-  click RTC "#102-networking-and-communication" "Open Networking & Communication"
-  click SD "#10-system-design" "Open System Design"`
+  const ARCH_MAP_SRC = "assets/diagrams/architecture-relationships-map.html";
 
   const NODES = [
     {
@@ -353,8 +301,8 @@
       <span class="diagram-tag">Visual / additional</span>
     </div>
     <div class="diagram-body">
-      <div class="diagram-zoom" data-zoom="1" data-mermaid-src="architecture-relationships-map">
-        <pre class="mermaid">${MERMAID_MAP}</pre>
+      <div class="diagram-zoom" data-zoom="1">
+        <iframe class="diagram-frame" title="Architecture Relationship Map" src="${ARCH_MAP_SRC}" loading="lazy"></iframe>
       </div>
     </div>
     <div class="diagram-actions">
@@ -534,7 +482,7 @@
 
   global.ArchitectureRelationships = {
     PAGE_ID,
-    MERMAID_MAP,
+    ARCH_MAP_SRC,
     NODES,
     EDGES,
     renderPage,

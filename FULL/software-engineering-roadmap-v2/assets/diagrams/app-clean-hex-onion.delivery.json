@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "23b63f67-79ab-44bb-8703-607d75ab1fb8",
+  "status": "current",
+  "command": "deliver",
+  "type": "architecture",
+  "input": "/home/asm/senior/FULL/software-engineering-roadmap-v2/.archify/architecture-app-clean-hex-onion-20261128-220248/candidate.json",
+  "output": "/home/asm/senior/FULL/software-engineering-roadmap-v2/assets/diagrams/app-clean-hex-onion.html",
+  "specification": {
+    "sha256": "715f4c99766a05633fe1da8c7a9a8c24a216cbae5f9cadcd8cd6f5fd02238b2d",
+    "bytes": 2889
+  },
+  "artifact": {
+    "sha256": "7f0685f343038689df5aa400a385132f6c3b987ee3d3e850beee73b7806d8c7f",
+    "bytes": 838332
+  }
+}

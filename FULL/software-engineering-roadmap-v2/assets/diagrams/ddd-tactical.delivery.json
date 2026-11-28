@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "4b04afb7-5846-41af-b3b5-db686a238500",
+  "status": "current",
+  "command": "deliver",
+  "type": "architecture",
+  "input": "/home/asm/senior/FULL/software-engineering-roadmap-v2/.archify/architecture-ddd-tactical-20261128-220248/candidate.json",
+  "output": "/home/asm/senior/FULL/software-engineering-roadmap-v2/assets/diagrams/ddd-tactical.html",
+  "specification": {
+    "sha256": "545bd56a52db684df84cd3ff0405e0c2436bd53d957a04edc0d45a22d77ef8a5",
+    "bytes": 3632
+  },
+  "artifact": {
+    "sha256": "cfca96ce8137e9623742481b2ee2e8b80fea5edaa4e252f442cd3bbe61089749",
+    "bytes": 842399
+  }
+}

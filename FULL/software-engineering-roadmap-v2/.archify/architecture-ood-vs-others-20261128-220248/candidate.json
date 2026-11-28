@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "OOD vs PoEAA vs DDD (Distinct Lenses)",
+    "locale": "en",
+    "output": "assets/diagrams/ood-vs-others.html",
+    "quality_profile": "showcase",
+    "legend": {
+      "mode": "auto",
+      "entries": {
+        "frontend": { "label": "OOD lens" },
+        "database": { "label": "PoEAA lens" },
+        "backend": { "label": "DDD lens" }
+      }
+    }
+  },
+  "components": [
+    {
+      "id": "ood",
+      "type": "frontend",
+      "label": "OOD",
+      "sublabel": "Objects, responsibilities, GoF reuse",
+      "pos": [40, 200],
+      "size": [200, 80]
+    },
+    {
+      "id": "poeaa",
+      "type": "database",
+      "label": "PoEAA",
+      "sublabel": "Enterprise app implementation patterns",
+      "pos": [480, 200],
+      "size": [220, 80]
+    },
+    {
+      "id": "ddd",
+      "type": "backend",
+      "label": "DDD",
+      "sublabel": "Domain understanding & boundaries",
+      "pos": [260, 40],
+      "size": [200, 80]
+    }
+  ],
+  "connections": [
+    {
+      "id": "ood-poeaa",
+      "from": "ood",
+      "to": "poeaa",
+      "label": "complements",
+      "variant": "dashed"
+    },
+    {
+      "id": "poeaa-ddd",
+      "from": "poeaa",
+      "to": "ddd",
+      "label": "complements",
+      "variant": "dashed"
+    },
+    {
+      "id": "ood-ddd",
+      "from": "ood",
+      "to": "ddd",
+      "label": "complements",
+      "variant": "dashed"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "amber",
+      "title": "Reminder",
+      "items": [
+        "Complementary lenses, not substitutes",
+        "Each answers a different design question"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": 2,
+  "diagram_type": "workflow",
+  "meta": {
+    "title": "Message Routing Patterns",
+    "output": "assets/diagrams/eip-routing.html",
+    "quality_profile": "showcase",
+    "locale": "en"
+  },
+  "lanes": [
+    { "id": "direct", "label": "Type A path" },
+    { "id": "split", "label": "Type B path" }
+  ],
+  "phases": [
+    { "id": "in", "label": "Incoming", "fromCol": 0, "toCol": 0 },
+    { "id": "route", "label": "Route", "fromCol": 1, "toCol": 1, "variant": "emphasis" },
+    { "id": "branch", "label": "Branch", "fromCol": 2, "toCol": 3 },
+    { "id": "out", "label": "Outbound", "fromCol": 4, "toCol": 5 }
+  ],
+  "mainPath": ["incoming", "cbr", "splitter", "worker1", "aggregator", "outbound"],
+  "nodes": [
+    { "id": "incoming", "lane": "direct", "col": 0, "type": "messagebus", "label": "Incoming", "sublabel": "payload + headers" },
+    { "id": "cbr", "lane": "direct", "col": 1, "type": "backend", "label": "Content Router", "sublabel": "content-based choose" },
+    { "id": "service_a", "lane": "direct", "col": 2, "type": "cloud", "label": "Service A", "sublabel": "type A" },
+    { "id": "outbound", "lane": "direct", "col": 5, "type": "cloud", "label": "Outbound", "sublabel": "result message" },
+    { "id": "splitter", "lane": "split", "col": 2, "type": "backend", "label": "Splitter", "sublabel": "type B" },
+    { "id": "worker1", "lane": "split", "col": 3, "type": "backend", "label": "Worker 1", "sublabel": "part" },
+    { "id": "worker2", "lane": "split", "col": 3, "type": "backend", "label": "Worker 2", "sublabel": "part", "yOffset": 72 },
+    { "id": "aggregator", "lane": "split", "col": 4, "type": "messagebus", "label": "Aggregator", "sublabel": "reassemble" }
+  ],
+  "edges": [
+    { "id": "in-to-cbr", "from": "incoming", "to": "cbr", "label": "route", "variant": "emphasis" },
+    { "id": "cbr-to-a", "from": "cbr", "to": "service_a", "label": "type A", "variant": "default", "role": "branch" },
+    { "id": "cbr-to-split", "from": "cbr", "to": "splitter", "label": "type B", "variant": "emphasis" },
+    { "id": "a-to-out", "from": "service_a", "to": "outbound", "label": "direct", "variant": "default" },
+    { "id": "split-w1", "from": "splitter", "to": "worker1", "label": "part", "variant": "default" },
+    { "id": "split-w2", "from": "splitter", "to": "worker2", "label": "part", "variant": "default", "role": "branch" },
+    { "id": "w1-agg", "from": "worker1", "to": "aggregator", "label": "result", "variant": "default" },
+    { "id": "w2-agg", "from": "worker2", "to": "aggregator", "label": "result", "variant": "default" },
+    { "id": "agg-out", "from": "aggregator", "to": "outbound", "label": "combined", "variant": "emphasis" }
+  ]
+}

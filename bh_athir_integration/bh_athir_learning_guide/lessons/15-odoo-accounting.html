@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>تكامل محاسبة Odoo · Athir Learning Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css">
+  
+</head>
+<body data-lesson-id="15" data-page-type="lesson" data-page-title="تكامل محاسبة Odoo">
+  <a class="skip-link" href="#main">تخطّى إلى المحتوى</a>
+  <div class="app">
+    <div data-inject-sidebar>
+      <noscript>
+        <aside class="sidebar">
+          <div class="sidebar-brand"><strong>Athir Learning Guide</strong></div>
+          <p style="padding:1rem;color:#8aa396">فعّل JavaScript للتنقل الكامل، أو افتح <a href="../index.html">index.html</a>.</p>
+        </aside>
+      </noscript>
+    </div>
+    <div class="main-wrap">
+      <div data-inject-topbar></div>
+      <main id="main" class="lesson">
+
+<header class="lesson-header">
+  <p class="lesson-kicker">الدرس 15 · Accounting</p>
+  <h1>تكامل محاسبة Odoo</h1>
+  <p class="lesson-meta">ماذا يُكتب في دفتر الأستاذ — وماذا لا يُكتب.</p>
+</header>
+<nav class="toc" data-toc aria-label="جدول المحتويات"><div class="callout-title">محتويات الدرس</div></nav>
+
+<h2 id="policy">سياسة Draft-only</h2>
+<div class="compare-grid">
+  <div class="compare-card actual">
+    <h3>يحدث</h3>
+    <ul>
+      <li>إنشاء <code>out_invoice</code> draft</li>
+      <li>أسطر بـ product/tax/price/discount%</li>
+      <li>مقارنة <code>amount_total</code> مع Athir</li>
+      <li>Payment traces</li>
+    </ul>
+  </div>
+  <div class="compare-card theory">
+    <h3>لا يحدث في v1</h3>
+    <ul>
+      <li><code>action_post()</code></li>
+      <li>تسجيل <code>account.payment</code></li>
+      <li>استخدام فعلي لـ <code>athir_auto_post</code> / <code>athir_register_payments</code></li>
+    </ul>
+  </div>
+</div>
+
+<h2 id="transform">التحويل Athir → Move</h2>
+<div class="mermaid">
+flowchart LR
+  price[Athir price] --> pu[price_unit]
+  disc[discount_amount] --> pct[discount %]
+  tax[mapped account.tax] --> tax_ids[tax_ids]
+  total[total_amount] --> cmp[compare amount_total]
+</div>
+
+<h2 id="audit">حقول التدقيق</h2>
+<p>على الحركة: مصدر، رقم فاتورة Athir، نوع الفاتورة، فرع/عيادة/أمين صندوق، MRN أو تأمين، payload hash. على الأسطر: خدمة، مجموعة، طبيب، ضريبة خارجية، مبالغ تأمين/نقد، وقت المعاملة.</p>
+
+<div class="quiz">
+  <h3>اختبر فهمك</h3>
+  <p>ماذا يحدث إن اختلف إجمالي Odoo عن Athir بأكثر من السماحية؟</p>
+  <button type="button" class="btn btn-secondary reveal-btn">أظهر الإجابة</button>
+  <div class="answer">يُرفع <code>FinancialDiscrepancyError</code> ويتراجع الـ savepoint عن المسودة.</div>
+</div>
+
+
+
+        <div class="complete-row">
+          <input type="checkbox" id="done-15" data-complete-lesson>
+          <label for="done-15">علّمتُ هذا الدرس كمكتمل</label>
+        </div>
+        <nav class="lesson-nav-footer" data-lesson-nav aria-label="التنقل بين الدروس"></nav>
+
+      </main>
+    </div>
+  </div>
+  <script src="../js/lessons-config.js"></script>
+  <script src="../js/shell.js"></script>
+  <script src="../js/navigation.js"></script>
+  <script src="../js/app.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-python.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-json.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-bash.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+</body>
+</html>

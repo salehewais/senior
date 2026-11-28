@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "command": "deliver",
+  "status": "pending",
+  "receiptId": "4d520a0a-9b8f-4904-ad8c-25040e2447fe",
+  "input": "/home/asm/senior/FULL/software-engineering-roadmap-v2/.archify/tree-poeaa-catalog-20261128-223028/candidate.json",
+  "output": "/home/asm/senior/FULL/software-engineering-roadmap-v2/assets/diagrams/poeaa-catalog.html"
+}

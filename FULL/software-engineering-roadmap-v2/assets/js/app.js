@@ -136,13 +136,26 @@
     return "Not Started";
   }
 
+  function trackForSection(section) {
+    const id = section.id || "";
+    if (/^0[123]-/.test(id)) return "foundations";
+    if (/^0[4567]-/.test(id)) return "design";
+    if (/^0[89]-/.test(id)) return "concurrency";
+    if (/^10-/.test(id)) return "systems";
+    if (id === "supporting-foundations") return "supporting";
+    return "";
+  }
+
   function renderTopic(section, index) {
     const ids = RoadmapProgress.collectIdsFromSection(section);
     const summary = RoadmapProgress.summarize(ids);
     const num = topicNumber(section.title);
+    const track = trackForSection(section);
     let html = `<article class="topic-section" id="${escapeHtml(
       section.id
-    )}" data-title="${escapeHtml(section.title)}" data-topic-index="${index}">`;
+    )}" data-title="${escapeHtml(section.title)}" data-topic-index="${index}"${
+      track ? ` data-track="${track}"` : ""
+    }>`;
     html += `<header class="topic-header">`;
     html += `<span class="topic-number">${escapeHtml(num)}</span>`;
     html += `<h2>${escapeHtml(section.title)}</h2>`;
@@ -164,7 +177,7 @@
   function renderIntro() {
     const meta = content.meta;
     let html = `<section class="intro-banner" id="top">`;
-    html += `<p class="paragraph" style="font-size:1.05rem;color:var(--text)">${escapeHtml(
+    html += `<p class="paragraph">${escapeHtml(
       meta.originalSubtitle || meta.subtitle
     )}</p>`;
     if (meta.introNote) {
@@ -178,6 +191,15 @@
     )} · ${content.stats.headingCount} headings · ${
       content.stats.conceptCount
     } trackable concepts</p>`;
+    html += `<div class="track-legend" aria-label="Roadmap legend">`;
+    html += `<p class="track-legend-title">Legend</p>`;
+    html += `<ul class="track-legend-list">`;
+    html += `<li><span class="track-swatch" style="--track-color:var(--track-foundations)"></span>Foundations</li>`;
+    html += `<li><span class="track-swatch" style="--track-color:var(--track-design)"></span>Design &amp; Architecture</li>`;
+    html += `<li><span class="track-swatch" style="--track-color:var(--track-concurrency)"></span>Concurrency &amp; Integration</li>`;
+    html += `<li><span class="track-swatch" style="--track-color:var(--track-systems)"></span>Distributed / System Design</li>`;
+    html += `<li class="is-dashed"><span class="track-swatch"></span>Supporting Foundations · Visual / additional</li>`;
+    html += `</ul></div>`;
     html += `</section>`;
     return html;
   }
@@ -491,26 +513,40 @@
 
   function wireTheme() {
     const saved = localStorage.getItem("se-roadmap-theme");
-    const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-    const theme = saved || (prefersDark ? "dark" : "light");
-    setTheme(theme);
+    if (saved === "dark" || saved === "light") {
+      setTheme(saved);
+    } else {
+      // No explicit preference: omit data-theme so CSS prefers-color-scheme drives chrome
+      document.documentElement.removeAttribute("data-theme");
+      syncThemeButton();
+    }
     document.getElementById("theme-toggle").addEventListener("click", async () => {
-      const next =
-        document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      const current = effectiveTheme();
+      const next = current === "dark" ? "light" : "dark";
       setTheme(next);
       localStorage.setItem("se-roadmap-theme", next);
       if (window.RoadmapDiagrams) await RoadmapDiagrams.rethemeDiagrams();
     });
   }
 
+  function effectiveTheme() {
+    const explicit = document.documentElement.getAttribute("data-theme");
+    if (explicit === "dark" || explicit === "light") return explicit;
+    return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+  }
+
+  function syncThemeButton() {
+    const theme = effectiveTheme();
+    const btn = document.getElementById("theme-toggle");
+    if (!btn) return;
+    btn.title = theme === "dark" ? "Switch to light mode" : "Switch to dark mode";
+    btn.setAttribute("aria-label", btn.title);
+    btn.textContent = theme === "dark" ? "☀" : "☾";
+  }
+
   function setTheme(theme) {
     document.documentElement.setAttribute("data-theme", theme);
-    const btn = document.getElementById("theme-toggle");
-    if (btn) {
-      btn.title = theme === "dark" ? "Switch to light mode" : "Switch to dark mode";
-      btn.setAttribute("aria-label", btn.title);
-      btn.textContent = theme === "dark" ? "☀" : "☾";
-    }
+    syncThemeButton();
   }
 
   function wireFilters() {

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "b1dc7615-9228-43c1-8478-cad15af9f2e6",
+  "status": "current",
+  "command": "deliver",
+  "type": "architecture",
+  "input": "/home/asm/senior/FULL/software-engineering-roadmap-v2/.archify/architecture-app-clean-layers-20261128-222137/candidate.json",
+  "output": "/home/asm/senior/FULL/software-engineering-roadmap-v2/assets/diagrams/app-clean-layers.html",
+  "specification": {
+    "sha256": "bd77f12f7f1722eae506e1b5a25ceb92d5b9374e49cbb48df53731c3997aae03",
+    "bytes": 4285
+  },
+  "artifact": {
+    "sha256": "84c86696cf13e6142cadb65343eada879f57281418909240f983f23f6ab52f54",
+    "bytes": 947543
+  }
+}

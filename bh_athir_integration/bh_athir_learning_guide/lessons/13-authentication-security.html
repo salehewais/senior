@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>المصادقة والأمان · Athir Learning Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css">
+  
+</head>
+<body data-lesson-id="13" data-page-type="lesson" data-page-title="المصادقة والأمان">
+  <a class="skip-link" href="#main">تخطّى إلى المحتوى</a>
+  <div class="app">
+    <div data-inject-sidebar>
+      <noscript>
+        <aside class="sidebar">
+          <div class="sidebar-brand"><strong>Athir Learning Guide</strong></div>
+          <p style="padding:1rem;color:#8aa396">فعّل JavaScript للتنقل الكامل، أو افتح <a href="../index.html">index.html</a>.</p>
+        </aside>
+      </noscript>
+    </div>
+    <div class="main-wrap">
+      <div data-inject-topbar></div>
+      <main id="main" class="lesson">
+
+<header class="lesson-header">
+  <p class="lesson-kicker">الدرس 13 · Auth &amp; Security</p>
+  <h1>المصادقة والأمان</h1>
+  <p class="lesson-meta">توكنات، مجموعات، وما يُخزَّن من بيانات حساسة.</p>
+</header>
+<nav class="toc" data-toc aria-label="جدول المحتويات"><div class="callout-title">محتويات الدرس</div></nav>
+
+<h2 id="http-auth">مصادقة الـ API</h2>
+<div class="mermaid">
+sequenceDiagram
+  participant C as Client
+  participant Ctrl as AthirController
+  participant M as athir.api.credential
+  C->>Ctrl: Authorization Bearer أو X-API-Key
+  Ctrl->>M: extract_token_from_headers
+  Ctrl->>M: authenticate_token
+  M->>M: SHA-256 + hmac.compare_digest
+  M-->>Ctrl: credential أو empty
+</div>
+<ul>
+  <li>التوكن يُولَّد بـ <code>secrets.token_urlsafe(32)</code>.</li>
+  <li>المقارنة ثابتة الزمن عبر <code>hmac.compare_digest</code>.</li>
+  <li>يحدّث <code>last_used_at</code> عند النجاح.</li>
+  <li>يتجاهل غير النشط أو <code>revoked</code>.</li>
+</ul>
+
+<h2 id="groups">الصلاحيات الداخلية</h2>
+<p><code>security/athir_security.xml</code> يعرّف privilege «Athir Integration» مع مجموعتي User و Manager (Odoo 19 privilege model). ACL في CSV: المستخدم يقرأ؛ المدير كامل الصلاحيات على نماذج Athir. حقل <code>token_hash</code> و <code>raw_payload</code> مقيّدان لمجموعة المدير.</p>
+
+<h2 id="payload">خصوصية البيانات</h2>
+<p><code>athir_store_raw_payload</code> افتراضياً <strong>False</strong> لأن الحمولة قد تضم بيانات مرضى. عند التفعيل تُحفظ في السجل لمجموعة المدير فقط.</p>
+
+<div class="callout warn">
+  <p class="callout-title">حدود أمنية يجب فهمها</p>
+  <p>الـ route عام؛ حماية السرّ تعتمد على قوة التوكن وسرية قناة HTTPS في النشر. لا يوجد rate limiting داخل هذا الـ addon.</p>
+</div>
+
+<div class="quiz">
+  <h3>اختبر فهمك</h3>
+  <p>لماذا <code>compare_digest</code> بدل <code>==</code>؟</p>
+  <button type="button" class="btn btn-secondary reveal-btn">أظهر الإجابة</button>
+  <div class="answer">لتقليل هجمات التوقيت عند مقارنة الـ hashes.</div>
+</div>
+
+
+
+        <div class="complete-row">
+          <input type="checkbox" id="done-13" data-complete-lesson>
+          <label for="done-13">علّمتُ هذا الدرس كمكتمل</label>
+        </div>
+        <nav class="lesson-nav-footer" data-lesson-nav aria-label="التنقل بين الدروس"></nav>
+
+      </main>
+    </div>
+  </div>
+  <script src="../js/lessons-config.js"></script>
+  <script src="../js/shell.js"></script>
+  <script src="../js/navigation.js"></script>
+  <script src="../js/app.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-python.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-json.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-bash.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "System Design Concern Stack",
+    "locale": "en",
+    "output": "assets/diagrams/system-design-stack.html",
+    "quality_profile": "showcase",
+    "legend": {
+      "mode": "auto",
+      "entries": {
+        "cloud": { "label": "Edge / delivery" },
+        "backend": { "label": "Compute / services" },
+        "database": { "label": "Data & cache" },
+        "messagebus": { "label": "Async messaging" },
+        "security": { "label": "Observability" }
+      }
+    }
+  },
+  "components": [
+    {
+      "id": "clients",
+      "type": "cloud",
+      "label": "Clients / CDN / DNS",
+      "sublabel": "Edge entry",
+      "pos": [40, 180],
+      "size": [160, 64]
+    },
+    {
+      "id": "edge",
+      "type": "cloud",
+      "label": "API Gateway / LB",
+      "sublabel": "Ingress & routing",
+      "pos": [260, 180],
+      "size": [160, 64]
+    },
+    {
+      "id": "services",
+      "type": "backend",
+      "label": "Stateless Services",
+      "sublabel": "Request handlers",
+      "pos": [480, 180],
+      "size": [160, 64]
+    },
+    {
+      "id": "cache",
+      "type": "database",
+      "label": "Cache Layer",
+      "sublabel": "Hot path reads",
+      "pos": [480, 40],
+      "size": [160, 64]
+    },
+    {
+      "id": "db",
+      "type": "database",
+      "label": "Primary DB",
+      "sublabel": "Source of truth",
+      "pos": [700, 180],
+      "size": [140, 64]
+    },
+    {
+      "id": "queue",
+      "type": "messagebus",
+      "label": "Async Messaging",
+      "sublabel": "Queues / topics",
+      "pos": [480, 320],
+      "size": [160, 64]
+    },
+    {
+      "id": "replicas",
+      "type": "database",
+      "label": "Read Replicas",
+      "sublabel": "Scale reads",
+      "pos": [900, 180],
+      "size": [140, 64]
+    },
+    {
+      "id": "workers",
+      "type": "backend",
+      "label": "Workers / Consumers",
+      "sublabel": "Background jobs",
+      "pos": [700, 320],
+      "size": [160, 64]
+    },
+    {
+      "id": "obs",
+      "type": "security",
+      "label": "Observability",
+      "sublabel": "Logs, metrics, traces",
+      "pos": [260, 320],
+      "size": [160, 64]
+    }
+  ],
+  "connections": [
+    {
+      "id": "clients-to-edge",
+      "from": "clients",
+      "to": "edge",
+      "label": "HTTPS",
+      "variant": "emphasis"
+    },
+    {
+      "id": "edge-to-services",
+      "from": "edge",
+      "to": "services",
+      "label": "route"
+    },
+    {
+      "id": "services-to-cache",
+      "from": "services",
+      "to": "cache",
+      "label": "read-through",
+      "fromSide": "top",
+      "toSide": "bottom"
+    },
+    {
+      "id": "services-to-queue",
+      "from": "services",
+      "to": "queue",
+      "label": "enqueue",
+      "variant": "dashed",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "services-to-db",
+      "from": "services",
+      "to": "db",
+      "label": "SQL"
+    },
+    {
+      "id": "db-to-replicas",
+      "from": "db",
+      "to": "replicas",
+      "label": "replicate"
+    },
+    {
+      "id": "queue-to-workers",
+      "from": "queue",
+      "to": "workers",
+      "label": "consume",
+      "variant": "dashed"
+    },
+    {
+      "id": "services-to-obs",
+      "from": "services",
+      "to": "obs",
+      "label": "emit",
+      "fromSide": "bottom",
+      "toSide": "right"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "Compose, don't replace",
+      "items": [
+        "Networking, storage, cache, scale, and ops stack together",
+        "Uses EIP, concurrency, and architecture patterns — does not replace them"
+      ]
+    }
+  ]
+}

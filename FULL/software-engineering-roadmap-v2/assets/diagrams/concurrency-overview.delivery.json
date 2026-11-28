@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "7e49da27-94bb-4c46-8350-1b38b140b138",
+  "status": "current",
+  "command": "deliver",
+  "type": "tree",
+  "input": "/home/asm/senior/FULL/software-engineering-roadmap-v2/.archify/tree-concurrency-overview-20261128-220248/candidate.json",
+  "output": "/home/asm/senior/FULL/software-engineering-roadmap-v2/assets/diagrams/concurrency-overview.html",
+  "specification": {
+    "sha256": "0477a81cc0e40039fe4ce5c622eb747afb5a51f1e8a117b464bd81ec12b0ad99",
+    "bytes": 1152
+  },
+  "artifact": {
+    "sha256": "942450b9bd9d5872a56d5f71aa553d74b93e75aa0ff5046e25079cce50ae824d",
+    "bytes": 837150
+  }
+}

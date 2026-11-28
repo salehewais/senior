@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "45123466-d1cb-42b2-a6f4-d556b98d50e9",
+  "status": "current",
+  "command": "deliver",
+  "type": "architecture",
+  "input": "/home/asm/senior/FULL/software-engineering-roadmap-v2/.archify/architecture-ddd-strategic-20261128-220248/candidate.json",
+  "output": "/home/asm/senior/FULL/software-engineering-roadmap-v2/assets/diagrams/ddd-strategic.html",
+  "specification": {
+    "sha256": "ff48e2cf1c7b1522d0ad83461b82a5551a994faf712aaaa3634a8cb31e637b7b",
+    "bytes": 3560
+  },
+  "artifact": {
+    "sha256": "6035217c940c42d0fa4814dca39c6c1459602882ef4ebd4ef3197bd69ddc5ae7",
+    "bytes": 839205
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "76e005c0-021b-4416-a705-3909f0f42083",
+  "status": "current",
+  "command": "deliver",
+  "type": "workflow",
+  "input": "/home/asm/senior/FULL/software-engineering-roadmap-v2/.archify/workflow-eip-routing-20261128-220248/candidate.json",
+  "output": "/home/asm/senior/FULL/software-engineering-roadmap-v2/assets/diagrams/eip-routing.html",
+  "specification": {
+    "sha256": "696cc102cd4b049fdd42db37470333c596c44543e8c4a1397c0e6168c461d152",
+    "bytes": 2709
+  },
+  "artifact": {
+    "sha256": "3b22cc55de1196d8ab13110990a2f8ded3a13e71a3fcb0a45ba9c6e04d6c8f1f",
+    "bytes": 840936
+  }
+}

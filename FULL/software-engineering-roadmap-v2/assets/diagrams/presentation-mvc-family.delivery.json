@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "29b0f30e-e401-4bd7-9f86-e3e17d93fcde",
+  "status": "current",
+  "command": "deliver",
+  "type": "workflow",
+  "input": "/home/asm/senior/FULL/software-engineering-roadmap-v2/.archify/workflow-presentation-mvc-family-20261128-220248/candidate.json",
+  "output": "/home/asm/senior/FULL/software-engineering-roadmap-v2/assets/diagrams/presentation-mvc-family.html",
+  "specification": {
+    "sha256": "047fd466292ae750870390ce06f9fd0f9cf739daf5a36da793e3c2b6453f37e0",
+    "bytes": 2961
+  },
+  "artifact": {
+    "sha256": "ba61a676a65bba57a7c7280bb1fc05b4cc62911a36bc8be986ca6c3b94e5fcba",
+    "bytes": 842327
+  }
+}

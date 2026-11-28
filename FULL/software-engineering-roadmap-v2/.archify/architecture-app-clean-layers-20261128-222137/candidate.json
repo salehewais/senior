@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Clean Architecture Layers — src/ Module Map",
+    "subtitle": "Dependency rule: code depends inward toward domain",
+    "output": "assets/diagrams/app-clean-layers.html",
+    "quality_profile": "showcase",
+    "locale": "en",
+    "legend": {
+      "mode": "auto",
+      "entries": {
+        "frontend": { "label": "Presentation" },
+        "backend": { "label": "Application / use cases" },
+        "database": { "label": "Domain entities" },
+        "cloud": { "label": "Infrastructure adapters" },
+        "messagebus": { "label": "Ports (interfaces)" }
+      }
+    }
+  },
+  "layout": { "mode": "auto" },
+  "components": [
+    {
+      "id": "controller",
+      "type": "frontend",
+      "label": "User Controller",
+      "sublabel": "presentation/api",
+      "tag": "user_controller.py"
+    },
+    {
+      "id": "create_user",
+      "type": "backend",
+      "label": "Create User",
+      "sublabel": "application/use_cases",
+      "tag": "create_user.py"
+    },
+    {
+      "id": "user_repo_port",
+      "type": "messagebus",
+      "label": "User Repository",
+      "sublabel": "application/interfaces",
+      "tag": "user_repository.py"
+    },
+    {
+      "id": "user_entity",
+      "type": "database",
+      "label": "User Entity",
+      "sublabel": "domain/entities",
+      "tag": "user.py"
+    },
+    {
+      "id": "postgres_repo",
+      "type": "cloud",
+      "label": "Postgres User Repository",
+      "sublabel": "infrastructure/persistence/repositories",
+      "tag": "postgres_user_repository.py"
+    },
+    {
+      "id": "user_mapper",
+      "type": "cloud",
+      "label": "User Mapper",
+      "sublabel": "infrastructure/persistence/mappers",
+      "tag": "user_mapper.py"
+    },
+    {
+      "id": "models",
+      "type": "cloud",
+      "label": "ORM Models",
+      "sublabel": "infrastructure/data_access",
+      "tag": "models.py"
+    },
+    {
+      "id": "database",
+      "type": "cloud",
+      "label": "Database Session",
+      "sublabel": "infrastructure/data_access",
+      "tag": "database.py"
+    }
+  ],
+  "boundaries": [
+    {
+      "kind": "region",
+      "label": "presentation/",
+      "wraps": ["controller"]
+    },
+    {
+      "kind": "region",
+      "label": "application/",
+      "wraps": ["create_user", "user_repo_port"]
+    },
+    {
+      "kind": "region",
+      "label": "domain/",
+      "wraps": ["user_entity"]
+    },
+    {
+      "kind": "region",
+      "label": "infrastructure/",
+      "wraps": ["postgres_repo", "user_mapper", "models", "database"]
+    }
+  ],
+  "connections": [
+    {
+      "id": "ctrl-usecase",
+      "from": "controller",
+      "to": "create_user",
+      "label": "invoke use case",
+      "variant": "emphasis"
+    },
+    {
+      "id": "usecase-port",
+      "from": "create_user",
+      "to": "user_repo_port",
+      "label": "depends on port"
+    },
+    {
+      "id": "usecase-entity",
+      "from": "create_user",
+      "to": "user_entity",
+      "label": "uses entity"
+    },
+    {
+      "id": "impl-port",
+      "from": "postgres_repo",
+      "to": "user_repo_port",
+      "label": "implements",
+      "variant": "dashed"
+    },
+    {
+      "id": "repo-mapper",
+      "from": "postgres_repo",
+      "to": "user_mapper",
+      "label": "map rows"
+    },
+    {
+      "id": "mapper-entity",
+      "from": "user_mapper",
+      "to": "user_entity",
+      "label": "to domain",
+      "variant": "dashed"
+    },
+    {
+      "id": "repo-models",
+      "from": "postgres_repo",
+      "to": "models",
+      "label": "ORM"
+    },
+    {
+      "id": "repo-db",
+      "from": "postgres_repo",
+      "to": "database",
+      "label": "session"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "emerald",
+      "title": "Dependency rule",
+      "items": [
+        "Presentation and infrastructure depend inward",
+        "Domain has no outward dependencies",
+        "Use cases talk to persistence only through ports"
+      ]
+    },
+    {
+      "dot": "cyan",
+      "title": "Folder → layer",
+      "items": [
+        "presentation/api — drivers (controllers)",
+        "application — use cases + interfaces (ports)",
+        "domain/entities — pure business model",
+        "infrastructure — adapters (Postgres, mappers, DB)"
+      ]
+    }
+  ]
+}

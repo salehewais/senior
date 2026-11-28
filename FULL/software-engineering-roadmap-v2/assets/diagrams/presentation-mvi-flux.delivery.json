@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "e4d9953f-1381-40e9-8f66-00838dc573f7",
+  "status": "current",
+  "command": "deliver",
+  "type": "workflow",
+  "input": "/home/asm/senior/FULL/software-engineering-roadmap-v2/.archify/workflow-presentation-mvi-flux-20261128-220248/candidate.json",
+  "output": "/home/asm/senior/FULL/software-engineering-roadmap-v2/assets/diagrams/presentation-mvi-flux.html",
+  "specification": {
+    "sha256": "0880c4aaa07cbede116449da247d9ea3be2f86702eb848736658610e2d02d5db",
+    "bytes": 1737
+  },
+  "artifact": {
+    "sha256": "0eb27468dd88c0dc34bc12f865aa72893c5dd68c9be3cd3509885f44b810eaf9",
+    "bytes": 833048
+  }
+}

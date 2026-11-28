@@ -1,0 +1,307 @@
+{
+  "schemaVersion": 1,
+  "ok": false,
+  "command": "finalize",
+  "status": "fail",
+  "type": "tree",
+  "quality": "showcase",
+  "startedAt": "2026-11-28T20:31:41.455Z",
+  "specification": {
+    "path": "/home/asm/senior/FULL/software-engineering-roadmap-v2/.archify/tree-poeaa-catalog-20261128-223028/candidate.json",
+    "sha256": "ea2414267b5afad88ddd32c07b84afb1bfe2bc9bfd1ce01def641f0e14afcf90",
+    "bytes": 5728
+  },
+  "artifact": {
+    "path": "/home/asm/senior/FULL/software-engineering-roadmap-v2/assets/diagrams/poeaa-catalog.html"
+  },
+  "stages": {
+    "validate": {
+      "status": "fail",
+      "exitCode": 1,
+      "durationMs": null,
+      "command": [
+        "/home/asm/.nvm/versions/node/v24.14.1/bin/node",
+        "/home/asm/.agents/skills/archify/bin/archify.mjs",
+        "deliver",
+        "tree",
+        "/home/asm/senior/FULL/software-engineering-roadmap-v2/.archify/tree-poeaa-catalog-20261128-223028/candidate.json",
+        "/home/asm/senior/FULL/software-engineering-roadmap-v2/assets/diagrams/poeaa-catalog.html",
+        "--quality",
+        "showcase",
+        "--json"
+      ],
+      "receipt": {
+        "schemaVersion": 1,
+        "ok": false,
+        "command": "deliver",
+        "receiptId": "4d520a0a-9b8f-4904-ad8c-25040e2447fe",
+        "stage": "check",
+        "type": "tree",
+        "input": "/home/asm/senior/FULL/software-engineering-roadmap-v2/.archify/tree-poeaa-catalog-20261128-223028/candidate.json",
+        "output": "/home/asm/senior/FULL/software-engineering-roadmap-v2/assets/diagrams/poeaa-catalog.html",
+        "error": "Final artifact check failed; the previous artifact was preserved.",
+        "diagnostics": [
+          {
+            "code": "composition/desktop-readability",
+            "severity": "error",
+            "message": "Final artifact failed composition/desktop-readability.",
+            "subject": {
+              "check": "composition",
+              "nodeId": "poeaa"
+            },
+            "evidence": {
+              "owner": {
+                "kind": "node",
+                "id": "poeaa"
+              },
+              "viewportWidth": 1440,
+              "viewportHeight": 900,
+              "availableDiagramWidth": 1346,
+              "budgetBasis": "recognized-declared-wide",
+              "readerContract": "declared-wide-v1",
+              "requestedTargetPx": 10,
+              "requestedTargetMet": false,
+              "budgetLimit": "viewport-cap",
+              "viewBoxWidth": 2735,
+              "scale": 0.49213893967093236,
+              "text": "Enterpriseapplication patterns",
+              "detail": "context",
+              "sourceFontPx": 11,
+              "projectedFontPx": 5.413528336380256,
+              "minimumProjectedFontPx": 6
+            },
+            "supportedFixes": [
+              "Preserve the semantic text and any supplied coordinates, routes, sides, channels, and labels. Compactly reflow automatic spacing and empty corridors so the complete viewBox width is at most 2467px (current 2735px; 11px source text at 1346px desktop budget). If supplied geometry fixes that width, use a renderer-supported semantic text-size setting or renderer-level fix instead. Position-only label controls cannot repair its projection. The declared Reader reports a viewport-cap limit and 1346px actual diagram budget; do not assume an uncapped viewport."
+            ]
+          }
+        ],
+        "provenance": "absent",
+        "checker": {
+          "ok": false,
+          "file": "/home/asm/senior/FULL/software-engineering-roadmap-v2/assets/diagrams/poeaa-catalog.html",
+          "artifact": {
+            "sha256": "4e7d61a0571af5c729d1d1b2978b1f5f7935fc42dc464f02e135aedf8fc68849",
+            "bytes": 1015714
+          },
+          "checks": [
+            {
+              "name": "single_svg",
+              "ok": true,
+              "details": [
+                "found 1 <svg> block(s)"
+              ]
+            },
+            {
+              "name": "finite_svg",
+              "ok": true,
+              "details": []
+            },
+            {
+              "name": "orthogonal_arrows",
+              "ok": true,
+              "details": []
+            },
+            {
+              "name": "label_route_clearance",
+              "ok": true,
+              "details": []
+            },
+            {
+              "name": "relationship_crossings",
+              "ok": true,
+              "details": []
+            },
+            {
+              "name": "relationship_corridors",
+              "ok": true,
+              "details": []
+            },
+            {
+              "name": "container_border_runs",
+              "ok": true,
+              "details": []
+            },
+            {
+              "name": "route_rhythm",
+              "ok": true,
+              "details": []
+            },
+            {
+              "name": "legend_clearance",
+              "ok": true,
+              "details": [
+                "no legend marker found"
+              ]
+            }
+          ],
+          "composition": {
+            "schemaVersion": 1,
+            "profile": "showcase",
+            "status": "fail",
+            "summary": {
+              "errors": 1,
+              "warnings": 0
+            },
+            "metrics": {
+              "properCrossings": 0,
+              "resolvedCrossovers": 0,
+              "ambiguousCorridors": 0,
+              "arrowheadCollisions": 0,
+              "containerBorderRuns": 0,
+              "labelRouteClearanceIssues": 0,
+              "labelCanvasOverflowIssues": 0,
+              "minLabelRouteClearance": null,
+              "desktopReadabilityIssues": 1,
+              "viewportHeightIssues": 0,
+              "minProjectedNodeTextPx": 5.413528336380256,
+              "maxBends": 0,
+              "routesOverSuggestedBends": 0,
+              "maxStretch": null,
+              "routesOverSuggestedStretch": 0,
+              "minSegmentPx": null,
+              "minInteriorSegmentPx": null,
+              "shortSegmentCount": 0,
+              "shortEndpointSegmentCount": 0,
+              "shortInteriorSegmentCount": 0,
+              "microSegmentCount": 0
+            },
+            "suggestedLimits": {
+              "bendsPerRelationship": 2,
+              "stretch": 1.35,
+              "segmentPx": 16,
+              "microSegmentPx": 8
+            },
+            "routeReview": {
+              "crossings": [],
+              "detours": []
+            },
+            "leadingSpace": {
+              "measured": false,
+              "reviewSuggested": false
+            },
+            "desktopReadability": {
+              "budgetBasis": "recognized-declared-wide",
+              "readerContract": "declared-wide-v1",
+              "availableDiagramWidth": 1346,
+              "actualBudgetPx": 1346,
+              "actualReaderWidth": 1376,
+              "desiredReaderWidth": 2516.3636363636365,
+              "viewportCap": 1376,
+              "limit": "viewport-cap",
+              "requestedTargetPx": 10,
+              "requestedTargetMet": false,
+              "hardFloorPx": 6,
+              "hardFloorMet": false,
+              "minimumOwner": {
+                "kind": "node",
+                "id": "poeaa"
+              },
+              "minimumSourceTextPx": 11,
+              "minimumProjectedTextPx": 5.413528336380256,
+              "semanticTextCount": 70
+            },
+            "issues": [
+              {
+                "severity": "error",
+                "code": "composition/desktop-readability",
+                "nodeId": "poeaa",
+                "owner": {
+                  "kind": "node",
+                  "id": "poeaa"
+                },
+                "viewportWidth": 1440,
+                "viewportHeight": 900,
+                "availableDiagramWidth": 1346,
+                "budgetBasis": "recognized-declared-wide",
+                "readerContract": "declared-wide-v1",
+                "requestedTargetPx": 10,
+                "requestedTargetMet": false,
+                "budgetLimit": "viewport-cap",
+                "viewBoxWidth": 2735,
+                "scale": 0.49213893967093236,
+                "text": "Enterpriseapplication patterns",
+                "detail": "context",
+                "sourceFontPx": 11,
+                "projectedFontPx": 5.413528336380256,
+                "minimumProjectedFontPx": 6
+              }
+            ]
+          }
+        },
+        "update": {
+          "status": "unavailable",
+          "installedVersion": null,
+          "availableVersion": null,
+          "releaseNotes": null,
+          "checkedAt": null,
+          "source": null,
+          "noticeRequired": false,
+          "noticeText": null,
+          "reason": "disabled"
+        }
+      },
+      "execution": "embedded-in-deliver"
+    },
+    "deliver": {
+      "status": "not-run",
+      "execution": "blocked-by-validate"
+    }
+  },
+  "browserCheck": {
+    "requested": true,
+    "ran": false
+  },
+  "diagnostics": [
+    {
+      "code": "composition/desktop-readability",
+      "severity": "error",
+      "message": "Final artifact failed composition/desktop-readability.",
+      "subject": {
+        "check": "composition",
+        "nodeId": "poeaa"
+      },
+      "evidence": {
+        "owner": {
+          "kind": "node",
+          "id": "poeaa"
+        },
+        "viewportWidth": 1440,
+        "viewportHeight": 900,
+        "availableDiagramWidth": 1346,
+        "budgetBasis": "recognized-declared-wide",
+        "readerContract": "declared-wide-v1",
+        "requestedTargetPx": 10,
+        "requestedTargetMet": false,
+        "budgetLimit": "viewport-cap",
+        "viewBoxWidth": 2735,
+        "scale": 0.49213893967093236,
+        "text": "Enterpriseapplication patterns",
+        "detail": "context",
+        "sourceFontPx": 11,
+        "projectedFontPx": 5.413528336380256,
+        "minimumProjectedFontPx": 6
+      },
+      "supportedFixes": [
+        "Preserve the semantic text and any supplied coordinates, routes, sides, channels, and labels. Compactly reflow automatic spacing and empty corridors so the complete viewBox width is at most 2467px (current 2735px; 11px source text at 1346px desktop budget). If supplied geometry fixes that width, use a renderer-supported semantic text-size setting or renderer-level fix instead. Position-only label controls cannot repair its projection. The declared Reader reports a viewport-cap limit and 1346px actual diagram budget; do not assume an uncapped viewport."
+      ]
+    }
+  ],
+  "evidence": {
+    "receipt": "/home/asm/senior/FULL/software-engineering-roadmap-v2/assets/diagrams/poeaa-catalog.finalize.json",
+    "summaryReceipt": "/home/asm/senior/FULL/software-engineering-roadmap-v2/assets/diagrams/poeaa-catalog.finalize-summary.json"
+  },
+  "visualReview": "not-requested",
+  "failedStage": "validate",
+  "finishedAt": "2026-11-28T20:31:41.750Z",
+  "durationMs": 295,
+  "update": {
+    "status": "current",
+    "installedVersion": "3.3.2",
+    "availableVersion": "3.3.2",
+    "releaseNotes": null,
+    "checkedAt": "2026-11-28T20:22:22.118Z",
+    "source": "cache",
+    "noticeRequired": false,
+    "noticeText": null
+  }
+}

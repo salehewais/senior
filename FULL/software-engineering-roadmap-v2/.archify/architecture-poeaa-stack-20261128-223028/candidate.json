@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "PoEAA — How Pattern Families Fit a Request",
+    "subtitle": "Representative stack: presentation → domain logic → data source → OR helpers → database",
+    "output": "assets/diagrams/poeaa-stack.html",
+    "quality_profile": "showcase",
+    "locale": "en",
+    "legend": {
+      "mode": "auto",
+      "entries": {
+        "frontend": { "label": "Web presentation" },
+        "backend": { "label": "Domain logic" },
+        "messagebus": { "label": "Data source / mapping" },
+        "database": { "label": "Persistence & state" },
+        "security": { "label": "Concurrency / session" },
+        "cloud": { "label": "Distribution" }
+      }
+    }
+  },
+  "layout": { "mode": "auto" },
+  "components": [
+    {
+      "id": "browser",
+      "type": "external",
+      "label": "Browser / Client",
+      "sublabel": "HTTP request"
+    },
+    {
+      "id": "front_controller",
+      "type": "frontend",
+      "label": "Front / Page Controller",
+      "sublabel": "Web Presentation",
+      "tag": "MVC · Template View"
+    },
+    {
+      "id": "app_controller",
+      "type": "frontend",
+      "label": "Application Controller",
+      "sublabel": "navigation / flow",
+      "tag": "optional"
+    },
+    {
+      "id": "service_layer",
+      "type": "backend",
+      "label": "Service Layer",
+      "sublabel": "Domain Logic boundary",
+      "tag": "Transaction Script · Domain Model"
+    },
+    {
+      "id": "domain_model",
+      "type": "backend",
+      "label": "Domain Model",
+      "sublabel": "rich objects / rules"
+    },
+    {
+      "id": "data_mapper",
+      "type": "messagebus",
+      "label": "Data Mapper / Repository",
+      "sublabel": "Data Source + Metadata",
+      "tag": "vs Active Record"
+    },
+    {
+      "id": "unit_of_work",
+      "type": "messagebus",
+      "label": "Unit of Work",
+      "sublabel": "OR Behavioral",
+      "tag": "Identity Map · Lazy Load"
+    },
+    {
+      "id": "remote_facade",
+      "type": "cloud",
+      "label": "Remote Facade + DTO",
+      "sublabel": "Distribution",
+      "tag": "coarse API"
+    },
+    {
+      "id": "offline_lock",
+      "type": "security",
+      "label": "Offline Lock",
+      "sublabel": "Offline Concurrency",
+      "tag": "Optimistic · Pessimistic"
+    },
+    {
+      "id": "session_state",
+      "type": "security",
+      "label": "Session State",
+      "sublabel": "Client · Server · Database"
+    },
+    {
+      "id": "db",
+      "type": "database",
+      "label": "Relational Database",
+      "sublabel": "rows / tables",
+      "tag": "OR Structural maps"
+    }
+  ],
+  "boundaries": [
+    {
+      "kind": "region",
+      "label": "Presentation concern",
+      "wraps": ["front_controller", "app_controller"]
+    },
+    {
+      "kind": "region",
+      "label": "Domain logic concern",
+      "wraps": ["service_layer", "domain_model"]
+    },
+    {
+      "kind": "region",
+      "label": "Persistence concern",
+      "wraps": ["data_mapper", "unit_of_work", "db"]
+    }
+  ],
+  "connections": [
+    {
+      "id": "client-front",
+      "from": "browser",
+      "to": "front_controller",
+      "label": "HTTP",
+      "variant": "emphasis"
+    },
+    {
+      "id": "front-app",
+      "from": "front_controller",
+      "to": "app_controller",
+      "label": "route / flow",
+      "variant": "dashed"
+    },
+    {
+      "id": "front-service",
+      "from": "front_controller",
+      "to": "service_layer",
+      "label": "invoke application API",
+      "variant": "emphasis"
+    },
+    {
+      "id": "service-domain",
+      "from": "service_layer",
+      "to": "domain_model",
+      "label": "coordinates"
+    },
+    {
+      "id": "domain-mapper",
+      "from": "domain_model",
+      "to": "data_mapper",
+      "label": "load / save"
+    },
+    {
+      "id": "mapper-uow",
+      "from": "data_mapper",
+      "to": "unit_of_work",
+      "label": "track changes"
+    },
+    {
+      "id": "uow-db",
+      "from": "unit_of_work",
+      "to": "db",
+      "label": "commit SQL",
+      "variant": "emphasis"
+    },
+    {
+      "id": "service-remote",
+      "from": "service_layer",
+      "to": "remote_facade",
+      "label": "expose remotely",
+      "variant": "dashed"
+    },
+    {
+      "id": "remote-dto",
+      "from": "remote_facade",
+      "to": "browser",
+      "label": "DTO payload",
+      "variant": "dashed"
+    },
+    {
+      "id": "domain-lock",
+      "from": "domain_model",
+      "to": "offline_lock",
+      "label": "guard edit",
+      "variant": "security"
+    },
+    {
+      "id": "front-session",
+      "from": "front_controller",
+      "to": "session_state",
+      "label": "read / write session",
+      "variant": "dashed"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "amber",
+      "title": "PoEAA ≠ GoF",
+      "items": [
+        "PoEAA catalogs enterprise app implementation patterns",
+        "GoF patterns live under OOD and solve object-structure problems"
+      ]
+    },
+    {
+      "dot": "emerald",
+      "title": "Choose inside each family",
+      "items": [
+        "Domain Logic: Transaction Script vs Domain Model vs Table Module",
+        "Data Source: Data Mapper vs Active Record vs Gateways",
+        "Presentation: Front Controller vs Page Controller"
+      ]
+    }
+  ]
+}

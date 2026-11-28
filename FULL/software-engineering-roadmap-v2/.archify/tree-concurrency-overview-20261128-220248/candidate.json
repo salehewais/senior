@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "diagram_type": "tree",
+  "meta": {
+    "title": "Curated Concurrency Patterns",
+    "output": "assets/diagrams/concurrency-overview.html",
+    "quality_profile": "showcase",
+    "locale": "en"
+  },
+  "layout": {
+    "direction": "down"
+  },
+  "nodes": [
+    { "id": "root", "label": "Concurrency Patterns", "sublabel": "Task execution · sync · safety" },
+    { "id": "producer_consumer", "label": "Producer–Consumer", "parent": "root" },
+    { "id": "thread_pool", "label": "Thread Pool", "parent": "root" },
+    { "id": "future_promise", "label": "Future/Promise", "parent": "root" },
+    { "id": "rw_lock", "label": "Read–Write Lock", "parent": "root" },
+    { "id": "monitor_cv", "label": "Monitor/Condition Variable", "parent": "root" },
+    { "id": "thread_confinement", "label": "Thread Confinement", "parent": "root" },
+    { "id": "fork_join", "label": "Fork–Join", "parent": "root" },
+    { "id": "reactor", "label": "Reactor", "parent": "root" },
+    { "id": "barrier", "label": "Barrier Synchronization", "parent": "root" },
+    { "id": "active_object", "label": "Active Object", "parent": "root" }
+  ]
+}

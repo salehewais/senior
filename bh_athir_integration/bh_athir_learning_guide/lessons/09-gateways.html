@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gateways · Athir Learning Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css">
+  
+</head>
+<body data-lesson-id="09" data-page-type="lesson" data-page-title="Gateways">
+  <a class="skip-link" href="#main">تخطّى إلى المحتوى</a>
+  <div class="app">
+    <div data-inject-sidebar>
+      <noscript>
+        <aside class="sidebar">
+          <div class="sidebar-brand"><strong>Athir Learning Guide</strong></div>
+          <p style="padding:1rem;color:#8aa396">فعّل JavaScript للتنقل الكامل، أو افتح <a href="../index.html">index.html</a>.</p>
+        </aside>
+      </noscript>
+    </div>
+    <div class="main-wrap">
+      <div data-inject-topbar></div>
+      <main id="main" class="lesson">
+
+<header class="lesson-header">
+  <p class="lesson-kicker">الدرس 09 · Gateways</p>
+  <h1>Gateways</h1>
+  <p class="lesson-meta">كيف يكتب المشروع إلى Odoo بأمان نسبي.</p>
+</header>
+<nav class="toc" data-toc aria-label="جدول المحتويات"><div class="callout-title">محتويات الدرس</div></nav>
+
+<h2 id="problem">المشكلة</h2>
+<p>الـ ORM منتشر؛ إن دخلت تفاصيل <code>invoice_line_ids</code> في كل مكان يصعب ضبط سياسة draft-only.</p>
+
+<h2 id="accounting">AccountingGateway — الأهم</h2>
+<p class="file-ref">gateways/accounting_gateway.py</p>
+<ul>
+  <li><code>create_draft_customer_invoice(canonical, resolved)</code> يبني أوامر أسطر <code>(0,0,{...})</code> مع حقول تدقيق Athir.</li>
+  <li><code>move_type='out_invoice'</code>، <code>ref</code> و <code>athir_invoice_id</code> = المعرّف الخارجي.</li>
+  <li>بعد الإنشاء: يرفض أي حالة غير <code>draft</code>.</li>
+  <li><code>_assert_financials</code>: إن وُجد <code>total_amount</code> يقارن <code>move.amount_total</code> ضمن السماحية.</li>
+  <li><code>create_payment_traces</code>: يخزّن أثر الدفع؛ لا يسجّل <code>account.payment</code>.</li>
+  <li>يحسب خصم Odoo كنسبة مئوية من مبلغ الخصم ÷ السعر.</li>
+</ul>
+
+<div class="mermaid">
+flowchart TD
+  R[resolved company/partner/lines] --> G[AccountingGateway]
+  C[CanonicalInvoice] --> G
+  G --> M[account.move out_invoice draft]
+  G --> T[athir.invoice.payment.trace]
+  G -->|mismatch totals| E[FinancialDiscrepancyError]
+</div>
+
+<h2 id="others">بوّابات أخرى</h2>
+<table>
+  <thead><tr><th>Gateway</th><th>السلوك الفعلي</th></tr></thead>
+  <tbody>
+    <tr><td><code>ProductGateway</code></td><td>تطبيع mapping إلى <code>product.product</code> (أو variant من template)</td></tr>
+    <tr><td><code>CustomerGateway</code> / <code>CompanyGateway</code> / <code>TaxGateway</code> / <code>PaymentMethodGateway</code></td><td>wrappers رفيعة لـ <code>browse().exists()</code> — الاستخدام الأساسي للحل عبر Mappers</td></tr>
+  </tbody>
+</table>
+
+<div class="callout theory">
+  <p class="callout-title"><span class="badge theory">نظرية</span> Gateway Pattern</p>
+  <p>في Fowler، Gateway يغلف وصولاً خارجياً. هنا «الخارج» هو Odoo ORM/Accounting من منظور طبقة التطبيق — تسمية مبرَّرة، مع ملاحظة أن بعض البوّابات رفيعة جداً.</p>
+</div>
+
+<div class="quiz">
+  <h3>اختبر فهمك</h3>
+  <p>أين تُخزَّن <code>pay_methods</code> في v1؟</p>
+  <button type="button" class="btn btn-secondary reveal-btn">أظهر الإجابة</button>
+  <div class="answer">في <code>athir.invoice.payment.trace</code> عبر <code>create_payment_traces</code> — ليس كتسيح دفع محاسبي.</div>
+</div>
+
+
+
+        <div class="complete-row">
+          <input type="checkbox" id="done-09" data-complete-lesson>
+          <label for="done-09">علّمتُ هذا الدرس كمكتمل</label>
+        </div>
+        <nav class="lesson-nav-footer" data-lesson-nav aria-label="التنقل بين الدروس"></nav>
+
+      </main>
+    </div>
+  </div>
+  <script src="../js/lessons-config.js"></script>
+  <script src="../js/shell.js"></script>
+  <script src="../js/navigation.js"></script>
+  <script src="../js/app.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-python.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-json.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-bash.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Layered Architecture — Dependency Direction",
+    "locale": "en",
+    "output": "assets/diagrams/app-layered.html",
+    "quality_profile": "showcase",
+    "legend": {
+      "mode": "auto",
+      "entries": {
+        "frontend": { "label": "Presentation / UI" },
+        "backend": { "label": "Application / Service" },
+        "security": { "label": "Domain / Business" },
+        "database": { "label": "Infrastructure / Data" }
+      }
+    }
+  },
+  "components": [
+    {
+      "id": "ui",
+      "type": "frontend",
+      "label": "Presentation / UI",
+      "sublabel": "Views, controllers, API clients",
+      "pos": [200, 40],
+      "size": [220, 64]
+    },
+    {
+      "id": "app",
+      "type": "backend",
+      "label": "Application / Service",
+      "sublabel": "Use-case orchestration",
+      "pos": [200, 160],
+      "size": [220, 64]
+    },
+    {
+      "id": "domain",
+      "type": "security",
+      "label": "Domain / Business",
+      "sublabel": "Rules, entities, policies",
+      "pos": [200, 280],
+      "size": [220, 64]
+    },
+    {
+      "id": "infra",
+      "type": "database",
+      "label": "Infrastructure / Data",
+      "sublabel": "DB, messaging, external I/O",
+      "pos": [200, 400],
+      "size": [220, 64]
+    }
+  ],
+  "boundaries": [
+    {
+      "kind": "region",
+      "label": "Dependency direction: downward only",
+      "wraps": ["ui", "app", "domain", "infra"]
+    }
+  ],
+  "connections": [
+    {
+      "id": "ui-to-app",
+      "from": "ui",
+      "to": "app",
+      "label": "depends on",
+      "variant": "emphasis"
+    },
+    {
+      "id": "app-to-domain",
+      "from": "app",
+      "to": "domain",
+      "label": "depends on"
+    },
+    {
+      "id": "domain-to-infra",
+      "from": "domain",
+      "to": "infra",
+      "label": "depends on"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "Rule",
+      "items": [
+        "Upper layers may depend on lower ones",
+        "Lower layers must not depend upward"
+      ]
+    }
+  ]
+}

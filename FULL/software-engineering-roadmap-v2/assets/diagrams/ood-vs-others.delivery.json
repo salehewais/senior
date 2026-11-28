@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "4b5f5f3e-3734-4ec3-a0a7-137093d1f4ff",
+  "status": "current",
+  "command": "deliver",
+  "type": "architecture",
+  "input": "/home/asm/senior/FULL/software-engineering-roadmap-v2/.archify/architecture-ood-vs-others-20261128-220248/candidate.json",
+  "output": "/home/asm/senior/FULL/software-engineering-roadmap-v2/assets/diagrams/ood-vs-others.html",
+  "specification": {
+    "sha256": "5b8ce19697667e773e80e8e8cdbd474f37ad3f4f5079eaf7d3c1184e1dc019ce",
+    "bytes": 1658
+  },
+  "artifact": {
+    "sha256": "091d0808d5a46a6e1e19e39b244f8d3aa2146693e55923ab11accb8b4835c558",
+    "bytes": 830343
+  }
+}

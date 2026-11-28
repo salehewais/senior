@@ -4,12 +4,37 @@
 (function (global) {
   const STORAGE_KEY = "se-roadmap-progress-v1";
 
+  /** One-time remap: EIP curated Outbox → canonical 10.7 Outbox/Inbox (idempotent). */
+  const ID_REMAP = {
+    "09-enterprise-integration-patterns-eip--transactional-outbox":
+      "107-messaging-and-async-processing--transactional-outbox-inbox-801",
+  };
+
   function load() {
     try {
       const raw = localStorage.getItem(STORAGE_KEY);
       if (!raw) return { completed: {} };
       const parsed = JSON.parse(raw);
-      return { completed: parsed.completed || {} };
+      const completed = parsed.completed || {};
+      let changed = false;
+      for (const [from, to] of Object.entries(ID_REMAP)) {
+        if (completed[from]) {
+          completed[to] = true;
+          delete completed[from];
+          changed = true;
+        }
+      }
+      if (changed) {
+        try {
+          localStorage.setItem(
+            STORAGE_KEY,
+            JSON.stringify({ completed, updatedAt: Date.now() })
+          );
+        } catch (e) {
+          console.warn("Could not persist progress remap", e);
+        }
+      }
+      return { completed };
     } catch {
       return { completed: {} };
     }

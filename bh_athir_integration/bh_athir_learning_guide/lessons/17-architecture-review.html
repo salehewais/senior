@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>مراجعة معمارية نقدية · Athir Learning Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css">
+  
+</head>
+<body data-lesson-id="17" data-page-type="lesson" data-page-title="مراجعة معمارية نقدية">
+  <a class="skip-link" href="#main">تخطّى إلى المحتوى</a>
+  <div class="app">
+    <div data-inject-sidebar>
+      <noscript>
+        <aside class="sidebar">
+          <div class="sidebar-brand"><strong>Athir Learning Guide</strong></div>
+          <p style="padding:1rem;color:#8aa396">فعّل JavaScript للتنقل الكامل، أو افتح <a href="../index.html">index.html</a>.</p>
+        </aside>
+      </noscript>
+    </div>
+    <div class="main-wrap">
+      <div data-inject-topbar></div>
+      <main id="main" class="lesson">
+
+<header class="lesson-header">
+  <p class="lesson-kicker">الدرس 17 · Critical Review</p>
+  <h1>مراجعة معمارية نقدية</h1>
+  <p class="lesson-meta">Educational Architecture مقابل Pragmatic Odoo — مقارنة فقط بلا استبدال.</p>
+</header>
+<nav class="toc" data-toc aria-label="جدول المحتويات"><div class="callout-title">محتويات الدرس</div></nav>
+
+<h2 id="frame">إطار المقارنة</h2>
+<p>هذا الدرس لا يقترح إعادة كتابة. يقيّم المعمارية الحالية متعددة الطبقات مقابل أسلوب Odoo الشائع (منطق أثقل داخل models + controller رفيع).</p>
+
+<h2 id="dims">الأبعاد</h2>
+<table>
+  <thead><tr><th>البعد</th><th>المعمارية التعليمية الحالية</th><th>أسلوب Odoo عملي نموذجي</th></tr></thead>
+  <tbody>
+    <tr><td>التعقيد</td><td>ملفات/طبقات أكثر؛ منحنى أعلى للمبتدئ</td><td>أقل ملفات؛ منطق يتركّز في model methods</td></tr>
+    <tr><td>القابلية للصيانة</td><td>حدود واضحة عند تغيّر عقد Athir (Adapter)</td><td>صيانة أسرع إن عرف الفريق ORM جيداً</td></tr>
+    <tr><td>الاختبار</td><td>domain/adapter قابلان لاختبار بدون DB جزئياً؛ بقية الطبقات تُختبر بـ HttpCase/TransactionCase كما في <code>tests/</code></td><td>اختبارات Odoo تقليدية تلمس DB مبكراً</td></tr>
+    <tr><td>الامتداد</td><td>Factory+Strategy تسهّل operation جديدة؛ Refund جاهز كهيكل فارغ</td><td>امتداد عبر override/inherit مألوف لأودو</td></tr>
+    <tr><td>القراءة</td><td>ممتازة لمسار الفاتورة إن اتبعت الطبقات</td><td>أقل قفزاً بين الملفات لميزة صغيرة</td></tr>
+    <tr><td>قيمة التعلّم</td><td>عالية: أنماط حقيقية + حدود تكامل</td><td>عالية لتعلّم إطار Odoo نفسه</td></tr>
+    <tr><td>تكلفة التطوير</td><td>أعلى في البداية (boilerplate طبقات)</td><td>أقل للـ CRUD؛ أعلى عند تشابك عقد خارجي مع المحاسبة</td></tr>
+  </tbody>
+</table>
+
+<h2 id="fit">متى تناسب الحالية؟</h2>
+<ul>
+  <li>عقد خارجي غير مستقر (Athir wire لم يُثبت بعد).</li>
+  <li>حاجة لأكواد أخطاء مستقرة وidempotency صارم.</li>
+  <li>فريق يريد عزل المحاسبة draft-only عن تفاصيل JSON.</li>
+</ul>
+
+<h2 id="fit2">متى قد يُفضَّل أسلوب أودو أنحف؟</h2>
+<ul>
+  <li>تكامل داخلي صغير بحقول قليلة وفريق Odoo فقط.</li>
+  <li>لا حاجة لتعليم الأنماط أو لاستبدال الطرف الخارجي لاحقاً.</li>
+</ul>
+
+<div class="callout actual">
+  <p class="callout-title">خلاصة نقدية من الكود كما هو</p>
+  <p>المعمارية تبرّر نفسها في هذا المستودع بسبب حدود Athir↔Canonical↔Accounting ووجود اختبارات لكل محور (auth, mapping, idempotency, accounting, refund rejection). الثمن: طبقات إضافية وبوّابات رفيعة قد تبدو مبالغاً فيها لو نُقلت حرفياً لكل ميزة Odoo عادية. Refund يوضح صدقاً هندسياً: الهيكل موجود، العقد غير موجود، لذلك 501 أفضل من تخمين.</p>
+</div>
+
+<div class="quiz">
+  <h3>اختبر فهمك</h3>
+  <p>هل المراجعة تطلب استبدال الطبقات بنماذج فقط؟</p>
+  <button type="button" class="btn btn-secondary reveal-btn">أظهر الإجابة</button>
+  <div class="answer">لا. الدرس مقارنة تعليمية فقط حسب متطلبات الدليل — بلا تصميم بديل للتنفيذ.</div>
+</div>
+
+
+
+        <div class="complete-row">
+          <input type="checkbox" id="done-17" data-complete-lesson>
+          <label for="done-17">علّمتُ هذا الدرس كمكتمل</label>
+        </div>
+        <nav class="lesson-nav-footer" data-lesson-nav aria-label="التنقل بين الدروس"></nav>
+
+      </main>
+    </div>
+  </div>
+  <script src="../js/lessons-config.js"></script>
+  <script src="../js/shell.js"></script>
+  <script src="../js/navigation.js"></script>
+  <script src="../js/app.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-python.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-json.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-bash.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+</body>
+</html>

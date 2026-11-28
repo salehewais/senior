@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Real-Time Communication Options",
+    "locale": "en",
+    "output": "assets/diagrams/realtime-comms.html",
+    "quality_profile": "showcase",
+    "legend": {
+      "mode": "auto",
+      "entries": {
+        "external": { "label": "Client" },
+        "backend": { "label": "Request / push channel" },
+        "cloud": { "label": "Realtime hub" },
+        "frontend": { "label": "WebSockets path" }
+      }
+    }
+  },
+  "components": [
+    {
+      "id": "client",
+      "type": "external",
+      "label": "Client",
+      "sublabel": "Browser / app",
+      "pos": [40, 200],
+      "size": [130, 64]
+    },
+    {
+      "id": "rest",
+      "type": "backend",
+      "label": "HTTP REST / gRPC",
+      "sublabel": "Request / response",
+      "pos": [300, 40],
+      "size": [170, 56]
+    },
+    {
+      "id": "lp",
+      "type": "backend",
+      "label": "Long Polling",
+      "sublabel": "Hold until event",
+      "pos": [300, 140],
+      "size": [170, 56]
+    },
+    {
+      "id": "ws",
+      "type": "frontend",
+      "label": "WebSockets",
+      "sublabel": "Full-duplex",
+      "pos": [300, 240],
+      "size": [170, 56]
+    },
+    {
+      "id": "sse",
+      "type": "backend",
+      "label": "SSE-style push",
+      "sublabel": "Server push",
+      "pos": [300, 340],
+      "size": [170, 56]
+    },
+    {
+      "id": "hub",
+      "type": "cloud",
+      "label": "Realtime Hub / Gateway",
+      "sublabel": "Connection fan-out",
+      "pos": [540, 240],
+      "size": [180, 56]
+    },
+    {
+      "id": "svc",
+      "type": "backend",
+      "label": "Backend Services",
+      "sublabel": "Domain / APIs",
+      "pos": [790, 240],
+      "size": [160, 56]
+    }
+  ],
+  "connections": [
+    {
+      "id": "client-rest",
+      "from": "client",
+      "to": "rest",
+      "label": "request/response",
+      "fromSide": "top",
+      "toSide": "left"
+    },
+    {
+      "id": "client-lp",
+      "from": "client",
+      "to": "lp",
+      "label": "hold until event",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "client-ws",
+      "from": "client",
+      "to": "ws",
+      "label": "full-duplex",
+      "variant": "emphasis",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "client-sse",
+      "from": "client",
+      "to": "sse",
+      "label": "server push",
+      "fromSide": "bottom",
+      "toSide": "left"
+    },
+    {
+      "id": "ws-to-hub",
+      "from": "ws",
+      "to": "hub",
+      "label": "upgrade",
+      "variant": "emphasis"
+    },
+    {
+      "id": "hub-to-svc",
+      "from": "hub",
+      "to": "svc",
+      "label": "fan-out"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "Choose by push model",
+      "items": [
+        "REST/gRPC: short request/response",
+        "Long poll / SSE / WS: different hold and duplex trade-offs"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "diagram_type": "tree",
+  "meta": {
+    "title": "PoEAA Catalog — Domain, Data & Mapping",
+    "subtitle": "Families 6.1–6.5. Containment only — not runtime calls.",
+    "output": "assets/diagrams/poeaa-catalog-core.html",
+    "quality_profile": "showcase",
+    "locale": "en"
+  },
+  "layout": { "direction": "down" },
+  "nodes": [
+    { "id": "root", "label": "PoEAA Core", "sublabel": "Domain · data · OR mapping" },
+
+    { "id": "domain_logic", "parent": "root", "label": "Domain Logic", "sublabel": "6.1" },
+    { "id": "data_source", "parent": "root", "label": "Data Source", "sublabel": "6.2" },
+    { "id": "or_behavioral", "parent": "root", "label": "OR Behavioral", "sublabel": "6.3" },
+    { "id": "or_structural", "parent": "root", "label": "OR Structural", "sublabel": "6.4" },
+    { "id": "or_metadata", "parent": "root", "label": "OR Metadata", "sublabel": "6.5" },
+
+    { "id": "transaction_script", "parent": "domain_logic", "label": "Transaction Script" },
+    { "id": "domain_model", "parent": "domain_logic", "label": "Domain Model" },
+    { "id": "table_module", "parent": "domain_logic", "label": "Table Module" },
+    { "id": "service_layer", "parent": "domain_logic", "label": "Service Layer" },
+
+    { "id": "table_data_gateway", "parent": "data_source", "label": "Table Data Gateway" },
+    { "id": "row_data_gateway", "parent": "data_source", "label": "Row Data Gateway" },
+    { "id": "active_record", "parent": "data_source", "label": "Active Record" },
+    { "id": "data_mapper", "parent": "data_source", "label": "Data Mapper" },
+
+    { "id": "unit_of_work", "parent": "or_behavioral", "label": "Unit of Work" },
+    { "id": "identity_map", "parent": "or_behavioral", "label": "Identity Map" },
+    { "id": "lazy_load", "parent": "or_behavioral", "label": "Lazy Load" },
+
+    { "id": "identity_field", "parent": "or_structural", "label": "Identity Field" },
+    { "id": "fk_mapping", "parent": "or_structural", "label": "Foreign Key Mapping" },
+    { "id": "assoc_table", "parent": "or_structural", "label": "Association Table Mapping" },
+    { "id": "dependent_mapping", "parent": "or_structural", "label": "Dependent Mapping" },
+    { "id": "embedded_value", "parent": "or_structural", "label": "Embedded Value" },
+    { "id": "serialized_lob", "parent": "or_structural", "label": "Serialized LOB" },
+    { "id": "inheritance_mappers", "parent": "or_structural", "label": "Inheritance Mappers" },
+
+    { "id": "metadata_mapping", "parent": "or_metadata", "label": "Metadata Mapping" },
+    { "id": "query_object", "parent": "or_metadata", "label": "Query Object" },
+    { "id": "repository", "parent": "or_metadata", "label": "Repository" }
+  ]
+}

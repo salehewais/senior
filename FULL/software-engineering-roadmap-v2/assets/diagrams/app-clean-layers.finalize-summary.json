@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "architecture",
+  "quality": "showcase",
+  "specification": {
+    "path": "/home/asm/senior/FULL/software-engineering-roadmap-v2/.archify/architecture-app-clean-layers-20261128-222137/candidate.json",
+    "sha256": "bd77f12f7f1722eae506e1b5a25ceb92d5b9374e49cbb48df53731c3997aae03",
+    "bytes": 4285
+  },
+  "artifact": {
+    "path": "/home/asm/senior/FULL/software-engineering-roadmap-v2/assets/diagrams/app-clean-layers.html",
+    "sha256": "84c86696cf13e6142cadb65343eada879f57281418909240f983f23f6ab52f54",
+    "bytes": 947543
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "pass"
+  },
+  "diagnostics": [],
+  "diagnosticSummary": {
+    "total": 0,
+    "shown": 0,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "/home/asm/senior/FULL/software-engineering-roadmap-v2/assets/diagrams/app-clean-layers.finalize.json",
+    "summaryReceipt": "/home/asm/senior/FULL/software-engineering-roadmap-v2/assets/diagrams/app-clean-layers.finalize-summary.json",
+    "browserCheckReceipt": "/home/asm/senior/FULL/software-engineering-roadmap-v2/assets/diagrams/app-clean-layers.browser-check.json"
+  },
+  "update": {
+    "status": "current",
+    "installedVersion": "3.3.2",
+    "availableVersion": "3.3.2",
+    "releaseNotes": null,
+    "checkedAt": "2026-11-28T20:22:22.118Z",
+    "source": "network",
+    "noticeRequired": false,
+    "noticeText": null
+  },
+  "visualReview": "not-requested",
+  "durationMs": 2462,
+  "browserCheck": {
+    "requested": true,
+    "ran": true
+  }
+}

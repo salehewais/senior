@@ -1713,6 +1713,19 @@ window.ROADMAP_CONTENT = {
                       "ordered": false,
                       "children": [],
                       "id": "relational-databases-sql--oracle-database-221"
+                    },
+                    {
+                      "text": "PostgreSQL Extensions / Time-Series",
+                      "ordered": false,
+                      "children": [
+                        {
+                          "text": "TimescaleDB — PostgreSQL extension for time-series data",
+                          "ordered": false,
+                          "children": [],
+                          "id": "non-relational-databases-nosql--timescaledb-233"
+                        }
+                      ],
+                      "id": "relational-databases-sql--postgresql-extensions-time-series"
                     }
                   ]
                 }
@@ -1793,12 +1806,6 @@ window.ROADMAP_CONTENT = {
                           "ordered": false,
                           "children": [],
                           "id": "non-relational-databases-nosql--influxdb-232"
-                        },
-                        {
-                          "text": "TimescaleDB",
-                          "ordered": false,
-                          "children": [],
-                          "id": "non-relational-databases-nosql--timescaledb-233"
                         }
                       ],
                       "id": "non-relational-databases-nosql--time-series-databases-231"
@@ -1827,12 +1834,6 @@ window.ROADMAP_CONTENT = {
                       "ordered": false,
                       "children": [
                         {
-                          "text": "db4o",
-                          "ordered": false,
-                          "children": [],
-                          "id": "non-relational-databases-nosql--db4o-238"
-                        },
-                        {
                           "text": "ObjectDB",
                           "ordered": false,
                           "children": [],
@@ -1840,6 +1841,25 @@ window.ROADMAP_CONTENT = {
                         }
                       ],
                       "id": "non-relational-databases-nosql--object-oriented-dbms-237"
+                    }
+                  ]
+                }
+              ],
+              "children": []
+            },
+            {
+              "id": "historical-legacy-object-databases",
+              "title": "Historical / Legacy Object Databases",
+              "level": 3,
+              "blocks": [
+                {
+                  "type": "list",
+                  "items": [
+                    {
+                      "text": "db4o — Actian no longer actively pursues or promotes the commercial offering for new customers (historical announcement)",
+                      "ordered": false,
+                      "children": [],
+                      "id": "non-relational-databases-nosql--db4o-238"
                     }
                   ]
                 }
@@ -1877,7 +1897,7 @@ window.ROADMAP_CONTENT = {
                   "id": "31-oop-fundamentals--abstraction-241"
                 },
                 {
-                  "text": "Inheritance",
+                  "text": "Inheritance (principle)",
                   "ordered": false,
                   "children": [
                     {
@@ -1988,7 +2008,7 @@ window.ROADMAP_CONTENT = {
                   "id": "31-oop-fundamentals--classes-and-objects-259"
                 },
                 {
-                  "text": "Composition",
+                  "text": "Composition (principle)",
                   "ordered": false,
                   "children": [],
                   "id": "31-oop-fundamentals--composition-260"
@@ -2019,13 +2039,13 @@ window.ROADMAP_CONTENT = {
                   "id": "32-object-relationships--aggregation-262"
                 },
                 {
-                  "text": "Composition",
+                  "text": "Composition (relationship)",
                   "ordered": false,
                   "children": [],
                   "id": "32-object-relationships--composition-263"
                 },
                 {
-                  "text": "Inheritance",
+                  "text": "Inheritance (relationship)",
                   "ordered": false,
                   "children": [],
                   "id": "32-object-relationships--inheritance-264"
@@ -2489,10 +2509,16 @@ window.ROADMAP_CONTENT = {
                   "ordered": false,
                   "children": [
                     {
-                      "text": "Layered Architecture (N-Tier)",
+                      "text": "Layered Architecture",
                       "ordered": false,
                       "children": [],
                       "id": "41-architectural-styles--layered-architecture"
+                    },
+                    {
+                      "text": "N-Tier / Multi-Tier Deployment — physical tiers vs logical layers",
+                      "ordered": false,
+                      "children": [],
+                      "id": "41-architectural-styles--n-tier-multi-tier-deployment"
                     },
                     {
                       "text": "Pipe-and-Filter Architecture",
@@ -2921,22 +2947,16 @@ window.ROADMAP_CONTENT = {
                   "ordered": false,
                   "children": [
                     {
-                      "text": "Redux",
+                      "text": "Redux — Flux-inspired library",
                       "ordered": false,
                       "children": [],
                       "id": "53-modern-frontend-and-component-architectures--redux-374"
                     },
                     {
-                      "text": "NgRx",
+                      "text": "NgRx — Flux-inspired library",
                       "ordered": false,
                       "children": [],
                       "id": "53-modern-frontend-and-component-architectures--ngrx-375"
-                    },
-                    {
-                      "text": "Pinia",
-                      "ordered": false,
-                      "children": [],
-                      "id": "53-modern-frontend-and-component-architectures--pinia-376"
                     }
                   ],
                   "id": "53-modern-frontend-and-component-architectures--flux-pattern-373"
@@ -3013,6 +3033,12 @@ window.ROADMAP_CONTENT = {
                   "ordered": false,
                   "children": [],
                   "id": "54-state-management-and-reactive-patterns--signals-386"
+                },
+                {
+                  "text": "Pinia — Vue store (not a Flux implementation)",
+                  "ordered": false,
+                  "children": [],
+                  "id": "53-modern-frontend-and-component-architectures--pinia-376"
                 }
               ]
             }
@@ -3921,7 +3947,7 @@ window.ROADMAP_CONTENT = {
       "blocks": [
         {
           "type": "blockquote",
-          "text": "A curated set of ten enterprise integration patterns for messaging, routing, and reliable delivery — not the full EIP catalog."
+          "text": "A curated set of ten classic enterprise integration patterns for messaging, routing, and reliable delivery — not the full EIP catalog. For complementary reliability patterns (Transactional Outbox / Inbox), see 10.7 Messaging & Async Processing."
         },
         {
           "type": "list",
@@ -3981,10 +4007,10 @@ window.ROADMAP_CONTENT = {
               "id": "09-enterprise-integration-patterns-eip--idempotent-receiver"
             },
             {
-              "text": "Transactional Outbox",
+              "text": "Transactional Client",
               "ordered": false,
               "children": [],
-              "id": "09-enterprise-integration-patterns-eip--transactional-outbox"
+              "id": "09-enterprise-integration-patterns-eip--transactional-client"
             }
           ]
         }
@@ -4170,10 +4196,22 @@ window.ROADMAP_CONTENT = {
                   "id": "102-networking-and-communication--connection-lifecycle-707"
                 },
                 {
-                  "text": "REST vs SOAP",
+                  "text": "REST (architectural style) vs SOAP (protocol)",
                   "ordered": false,
                   "children": [],
                   "id": "102-networking-and-communication--rest-vs-soap-708"
+                },
+                {
+                  "text": "GraphQL",
+                  "ordered": false,
+                  "children": [],
+                  "id": "102-networking-and-communication--graphql-979"
+                },
+                {
+                  "text": "API Versioning & Contracts",
+                  "ordered": false,
+                  "children": [],
+                  "id": "102-networking-and-communication--api-versioning-and-contracts-981"
                 },
                 {
                   "text": "gRPC",
@@ -4192,6 +4230,12 @@ window.ROADMAP_CONTENT = {
                   "ordered": false,
                   "children": [],
                   "id": "102-networking-and-communication--long-polling-711"
+                },
+                {
+                  "text": "Server-Sent Events (SSE)",
+                  "ordered": false,
+                  "children": [],
+                  "id": "102-networking-and-communication--server-sent-events-sse-980"
                 },
                 {
                   "text": "DNS",
@@ -4224,7 +4268,7 @@ window.ROADMAP_CONTENT = {
                   "id": "102-networking-and-communication--nat-716"
                 },
                 {
-                  "text": "API Gateway",
+                  "text": "API Gateway (networking)",
                   "ordered": false,
                   "children": [],
                   "id": "102-networking-and-communication--api-gateway-717"
@@ -4236,7 +4280,7 @@ window.ROADMAP_CONTENT = {
                   "id": "102-networking-and-communication--connection-pooling-718"
                 },
                 {
-                  "text": "Rate Limiting",
+                  "text": "Rate Limiting (networking)",
                   "ordered": false,
                   "children": [],
                   "id": "102-networking-and-communication--rate-limiting-719"
@@ -4426,7 +4470,7 @@ window.ROADMAP_CONTENT = {
                       "id": "database-design--oltp-vs-olap-740"
                     },
                     {
-                      "text": "Data Warehouse",
+                      "text": "Data Warehouse (database design)",
                       "ordered": false,
                       "children": [],
                       "id": "database-design--data-warehouse-741"
@@ -4887,7 +4931,7 @@ window.ROADMAP_CONTENT = {
                   "id": "108-microservices-architecture--inter-service-communication-805"
                 },
                 {
-                  "text": "API Gateway",
+                  "text": "API Gateway (microservices)",
                   "ordered": false,
                   "children": [],
                   "id": "108-microservices-architecture--api-gateway-806"
@@ -4911,7 +4955,7 @@ window.ROADMAP_CONTENT = {
                   "id": "108-microservices-architecture--retry-and-timeout-809"
                 },
                 {
-                  "text": "Bulkhead",
+                  "text": "Bulkhead (microservices)",
                   "ordered": false,
                   "children": [],
                   "id": "108-microservices-architecture--bulkhead-810"
@@ -4947,13 +4991,13 @@ window.ROADMAP_CONTENT = {
                   "id": "108-microservices-architecture--microservices-anti-patterns-815"
                 },
                 {
-                  "text": "Strangler Fig Pattern",
+                  "text": "Strangler Fig Pattern (microservices)",
                   "ordered": false,
                   "children": [],
                   "id": "108-microservices-architecture--strangler-fig-pattern-816"
                 },
                 {
-                  "text": "Service Mesh",
+                  "text": "Service Mesh (microservices)",
                   "ordered": false,
                   "children": [],
                   "id": "108-microservices-architecture--service-mesh-817"
@@ -4982,6 +5026,12 @@ window.ROADMAP_CONTENT = {
                   "ordered": false,
                   "children": [],
                   "id": "109-security--authentication-819"
+                },
+                {
+                  "text": "Session vs Token Auth flows",
+                  "ordered": false,
+                  "children": [],
+                  "id": "109-security--session-vs-token-auth-flows-984"
                 },
                 {
                   "text": "Authorization",
@@ -5026,7 +5076,7 @@ window.ROADMAP_CONTENT = {
                   "id": "109-security--encryption-at-rest-in-transit-826"
                 },
                 {
-                  "text": "Rate Limiting",
+                  "text": "Rate Limiting (security)",
                   "ordered": false,
                   "children": [],
                   "id": "109-security--rate-limiting-827"
@@ -5060,6 +5110,18 @@ window.ROADMAP_CONTENT = {
                   "ordered": false,
                   "children": [],
                   "id": "109-security--least-privilege-832"
+                },
+                {
+                  "text": "OWASP Top 10 — common web vulnerabilities",
+                  "ordered": false,
+                  "children": [],
+                  "id": "109-security--owasp-top-10-982"
+                },
+                {
+                  "text": "Input Validation & Output Encoding",
+                  "ordered": false,
+                  "children": [],
+                  "id": "109-security--input-validation-and-output-encoding-983"
                 }
               ]
             }
@@ -5269,7 +5331,7 @@ window.ROADMAP_CONTENT = {
                   "id": "1012-design-patterns-system-level--event-sourcing-860"
                 },
                 {
-                  "text": "Bulkhead",
+                  "text": "Bulkhead (pattern catalog)",
                   "ordered": false,
                   "children": [],
                   "id": "1012-design-patterns-system-level--bulkhead-861"
@@ -5287,7 +5349,7 @@ window.ROADMAP_CONTENT = {
                   "id": "1012-design-patterns-system-level--ambassador-863"
                 },
                 {
-                  "text": "Strangler Fig Pattern",
+                  "text": "Strangler Fig Pattern (pattern catalog)",
                   "ordered": false,
                   "children": [],
                   "id": "1012-design-patterns-system-level--strangler-fig-pattern-864"
@@ -5366,7 +5428,7 @@ window.ROADMAP_CONTENT = {
                   "id": "1013-data-processing--data-pipelines-874"
                 },
                 {
-                  "text": "Data Warehouse",
+                  "text": "Data Warehouse (data processing)",
                   "ordered": false,
                   "children": [],
                   "id": "1013-data-processing--data-warehouse-875"
@@ -5427,7 +5489,7 @@ window.ROADMAP_CONTENT = {
                   "id": "1014-cloud-and-infrastructure--terraform-882"
                 },
                 {
-                  "text": "Service Mesh",
+                  "text": "Service Mesh (cloud / infrastructure)",
                   "ordered": false,
                   "children": [],
                   "id": "1014-cloud-and-infrastructure--service-mesh-883"
@@ -5437,6 +5499,12 @@ window.ROADMAP_CONTENT = {
                   "ordered": false,
                   "children": [],
                   "id": "1014-cloud-and-infrastructure--container-orchestration-884"
+                },
+                {
+                  "text": "Rolling / Blue-Green / Canary Deployments",
+                  "ordered": false,
+                  "children": [],
+                  "id": "1014-cloud-and-infrastructure--rolling-blue-green-canary-deployments-985"
                 }
               ]
             }
@@ -5634,6 +5702,18 @@ window.ROADMAP_CONTENT = {
                   "id": "a-software-engineering-practices--end-to-end-testing-910"
                 },
                 {
+                  "text": "Contract Testing",
+                  "ordered": false,
+                  "children": [],
+                  "id": "a-software-engineering-practices--contract-testing-987"
+                },
+                {
+                  "text": "Load / Performance Testing",
+                  "ordered": false,
+                  "children": [],
+                  "id": "a-software-engineering-practices--load-performance-testing-988"
+                },
+                {
                   "text": "Test-Driven Development (TDD)",
                   "ordered": false,
                   "children": [],
@@ -5679,7 +5759,14 @@ window.ROADMAP_CONTENT = {
                 {
                   "text": "Version Control (Git)",
                   "ordered": false,
-                  "children": [],
+                  "children": [
+                    {
+                      "text": "Git Branching, PRs & Trunk-Based Development",
+                      "ordered": false,
+                      "children": [],
+                      "id": "a-software-engineering-practices--git-branching-prs-trunk-based-development-986"
+                    }
+                  ],
                   "id": "a-software-engineering-practices--version-control-git-918"
                 },
                 {
@@ -6100,6 +6187,33 @@ window.ROADMAP_CONTENT = {
         {
           "type": "paragraph",
           "text": "For every topic or pattern, document:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Recommended learning sequence (do not reorder the roadmap H1s — study Supporting Foundations B/C alongside or before 10.2 Networking; keep Practices continuous throughout):"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "text": "Foundations B/C (OS & Networking) alongside or before 10.2",
+              "ordered": false,
+              "children": [],
+              "id": "recommended-study-strategy--learning-sequence-foundations-bc-989"
+            },
+            {
+              "text": "Practices (testing, Git, reviews) continuous across all phases",
+              "ordered": false,
+              "children": [],
+              "id": "recommended-study-strategy--learning-sequence-practices-990"
+            },
+            {
+              "text": "System Design 10.x after messaging/concurrency foundations are familiar",
+              "ordered": false,
+              "children": [],
+              "id": "recommended-study-strategy--learning-sequence-system-design-991"
+            }
+          ]
         },
         {
           "type": "list",
@@ -8375,6 +8489,27 @@ window.ROADMAP_CONTENT = {
       "hasChildren": false
     },
     {
+      "id": "relational-databases-sql--postgresql-extensions-time-series",
+      "title": "PostgreSQL Extensions / Time-Series",
+      "path": [
+        "02 — DBMS & Data Management",
+        "2.6 Database Types & Engines",
+        "Relational Databases (SQL)"
+      ],
+      "hasChildren": true
+    },
+    {
+      "id": "non-relational-databases-nosql--timescaledb-233",
+      "title": "TimescaleDB — PostgreSQL extension for time-series data",
+      "path": [
+        "02 — DBMS & Data Management",
+        "2.6 Database Types & Engines",
+        "Relational Databases (SQL)",
+        "PostgreSQL Extensions / Time-Series"
+      ],
+      "hasChildren": false
+    },
+    {
       "id": "non-relational-databases-nosql--document-stores-222",
       "title": "Document Stores",
       "path": [
@@ -8492,17 +8627,6 @@ window.ROADMAP_CONTENT = {
       "hasChildren": false
     },
     {
-      "id": "non-relational-databases-nosql--timescaledb-233",
-      "title": "TimescaleDB",
-      "path": [
-        "02 — DBMS & Data Management",
-        "2.6 Database Types & Engines",
-        "Non-Relational Databases (NoSQL)",
-        "Time-Series Databases"
-      ],
-      "hasChildren": false
-    },
-    {
       "id": "non-relational-databases-nosql--column-family-wide-column-stores-234",
       "title": "Column-Family / Wide-Column Stores",
       "path": [
@@ -8545,8 +8669,8 @@ window.ROADMAP_CONTENT = {
       "hasChildren": true
     },
     {
-      "id": "non-relational-databases-nosql--db4o-238",
-      "title": "db4o",
+      "id": "non-relational-databases-nosql--objectdb-239",
+      "title": "ObjectDB",
       "path": [
         "02 — DBMS & Data Management",
         "2.6 Database Types & Engines",
@@ -8556,13 +8680,12 @@ window.ROADMAP_CONTENT = {
       "hasChildren": false
     },
     {
-      "id": "non-relational-databases-nosql--objectdb-239",
-      "title": "ObjectDB",
+      "id": "non-relational-databases-nosql--db4o-238",
+      "title": "db4o — Actian no longer actively pursues or promotes the commercial offering for new customers (historical announcement)",
       "path": [
         "02 — DBMS & Data Management",
         "2.6 Database Types & Engines",
-        "Non-Relational Databases (NoSQL)",
-        "Object-Oriented DBMS"
+        "Historical / Legacy Object Databases"
       ],
       "hasChildren": false
     },
@@ -8586,7 +8709,7 @@ window.ROADMAP_CONTENT = {
     },
     {
       "id": "31-oop-fundamentals--inheritance-242",
-      "title": "Inheritance",
+      "title": "Inheritance (principle)",
       "path": [
         "03 — Object-Oriented Design (OOD)",
         "3.1 OOP Fundamentals"
@@ -8599,7 +8722,7 @@ window.ROADMAP_CONTENT = {
       "path": [
         "03 — Object-Oriented Design (OOD)",
         "3.1 OOP Fundamentals",
-        "Inheritance"
+        "Inheritance (principle)"
       ],
       "hasChildren": false
     },
@@ -8609,7 +8732,7 @@ window.ROADMAP_CONTENT = {
       "path": [
         "03 — Object-Oriented Design (OOD)",
         "3.1 OOP Fundamentals",
-        "Inheritance"
+        "Inheritance (principle)"
       ],
       "hasChildren": false
     },
@@ -8619,7 +8742,7 @@ window.ROADMAP_CONTENT = {
       "path": [
         "03 — Object-Oriented Design (OOD)",
         "3.1 OOP Fundamentals",
-        "Inheritance"
+        "Inheritance (principle)"
       ],
       "hasChildren": false
     },
@@ -8629,7 +8752,7 @@ window.ROADMAP_CONTENT = {
       "path": [
         "03 — Object-Oriented Design (OOD)",
         "3.1 OOP Fundamentals",
-        "Inheritance"
+        "Inheritance (principle)"
       ],
       "hasChildren": false
     },
@@ -8639,7 +8762,7 @@ window.ROADMAP_CONTENT = {
       "path": [
         "03 — Object-Oriented Design (OOD)",
         "3.1 OOP Fundamentals",
-        "Inheritance"
+        "Inheritance (principle)"
       ],
       "hasChildren": false
     },
@@ -8762,7 +8885,7 @@ window.ROADMAP_CONTENT = {
     },
     {
       "id": "31-oop-fundamentals--composition-260",
-      "title": "Composition",
+      "title": "Composition (principle)",
       "path": [
         "03 — Object-Oriented Design (OOD)",
         "3.1 OOP Fundamentals"
@@ -8789,7 +8912,7 @@ window.ROADMAP_CONTENT = {
     },
     {
       "id": "32-object-relationships--composition-263",
-      "title": "Composition",
+      "title": "Composition (relationship)",
       "path": [
         "03 — Object-Oriented Design (OOD)",
         "3.2 Object Relationships"
@@ -8798,7 +8921,7 @@ window.ROADMAP_CONTENT = {
     },
     {
       "id": "32-object-relationships--inheritance-264",
-      "title": "Inheritance",
+      "title": "Inheritance (relationship)",
       "path": [
         "03 — Object-Oriented Design (OOD)",
         "3.2 Object Relationships"
@@ -9368,7 +9491,17 @@ window.ROADMAP_CONTENT = {
     },
     {
       "id": "41-architectural-styles--layered-architecture",
-      "title": "Layered Architecture (N-Tier)",
+      "title": "Layered Architecture",
+      "path": [
+        "04 — Application Architecture",
+        "4.1 Architectural Styles",
+        "Internal Organization"
+      ],
+      "hasChildren": false
+    },
+    {
+      "id": "41-architectural-styles--n-tier-multi-tier-deployment",
+      "title": "N-Tier / Multi-Tier Deployment — physical tiers vs logical layers",
       "path": [
         "04 — Application Architecture",
         "4.1 Architectural Styles",
@@ -9873,7 +10006,7 @@ window.ROADMAP_CONTENT = {
     },
     {
       "id": "53-modern-frontend-and-component-architectures--redux-374",
-      "title": "Redux",
+      "title": "Redux — Flux-inspired library",
       "path": [
         "05 — Presentation Architecture",
         "5.3 Modern Frontend & Component Architectures",
@@ -9883,17 +10016,7 @@ window.ROADMAP_CONTENT = {
     },
     {
       "id": "53-modern-frontend-and-component-architectures--ngrx-375",
-      "title": "NgRx",
-      "path": [
-        "05 — Presentation Architecture",
-        "5.3 Modern Frontend & Component Architectures",
-        "Flux Pattern"
-      ],
-      "hasChildren": false
-    },
-    {
-      "id": "53-modern-frontend-and-component-architectures--pinia-376",
-      "title": "Pinia",
+      "title": "NgRx — Flux-inspired library",
       "path": [
         "05 — Presentation Architecture",
         "5.3 Modern Frontend & Component Architectures",
@@ -9985,6 +10108,15 @@ window.ROADMAP_CONTENT = {
     {
       "id": "54-state-management-and-reactive-patterns--signals-386",
       "title": "Signals",
+      "path": [
+        "05 — Presentation Architecture",
+        "5.4 State Management & Reactive Patterns"
+      ],
+      "hasChildren": false
+    },
+    {
+      "id": "53-modern-frontend-and-component-architectures--pinia-376",
+      "title": "Pinia — Vue store (not a Flux implementation)",
       "path": [
         "05 — Presentation Architecture",
         "5.4 State Management & Reactive Patterns"
@@ -11033,8 +11165,8 @@ window.ROADMAP_CONTENT = {
       "hasChildren": false
     },
     {
-      "id": "09-enterprise-integration-patterns-eip--transactional-outbox",
-      "title": "Transactional Outbox",
+      "id": "09-enterprise-integration-patterns-eip--transactional-client",
+      "title": "Transactional Client",
       "path": [
         "09 — Enterprise Integration Patterns (EIP)"
       ],
@@ -11273,7 +11405,25 @@ window.ROADMAP_CONTENT = {
     },
     {
       "id": "102-networking-and-communication--rest-vs-soap-708",
-      "title": "REST vs SOAP",
+      "title": "REST (architectural style) vs SOAP (protocol)",
+      "path": [
+        "10 — System Design",
+        "10.2 Networking & Communication"
+      ],
+      "hasChildren": false
+    },
+    {
+      "id": "102-networking-and-communication--graphql-979",
+      "title": "GraphQL",
+      "path": [
+        "10 — System Design",
+        "10.2 Networking & Communication"
+      ],
+      "hasChildren": false
+    },
+    {
+      "id": "102-networking-and-communication--api-versioning-and-contracts-981",
+      "title": "API Versioning & Contracts",
       "path": [
         "10 — System Design",
         "10.2 Networking & Communication"
@@ -11301,6 +11451,15 @@ window.ROADMAP_CONTENT = {
     {
       "id": "102-networking-and-communication--long-polling-711",
       "title": "Long Polling",
+      "path": [
+        "10 — System Design",
+        "10.2 Networking & Communication"
+      ],
+      "hasChildren": false
+    },
+    {
+      "id": "102-networking-and-communication--server-sent-events-sse-980",
+      "title": "Server-Sent Events (SSE)",
       "path": [
         "10 — System Design",
         "10.2 Networking & Communication"
@@ -11354,7 +11513,7 @@ window.ROADMAP_CONTENT = {
     },
     {
       "id": "102-networking-and-communication--api-gateway-717",
-      "title": "API Gateway",
+      "title": "API Gateway (networking)",
       "path": [
         "10 — System Design",
         "10.2 Networking & Communication"
@@ -11372,7 +11531,7 @@ window.ROADMAP_CONTENT = {
     },
     {
       "id": "102-networking-and-communication--rate-limiting-719",
-      "title": "Rate Limiting",
+      "title": "Rate Limiting (networking)",
       "path": [
         "10 — System Design",
         "10.2 Networking & Communication"
@@ -11589,7 +11748,7 @@ window.ROADMAP_CONTENT = {
     },
     {
       "id": "database-design--data-warehouse-741",
-      "title": "Data Warehouse",
+      "title": "Data Warehouse (database design)",
       "path": [
         "10 — System Design",
         "10.3 Data Storage (Databases)",
@@ -12188,7 +12347,7 @@ window.ROADMAP_CONTENT = {
     },
     {
       "id": "108-microservices-architecture--api-gateway-806",
-      "title": "API Gateway",
+      "title": "API Gateway (microservices)",
       "path": [
         "10 — System Design",
         "10.8 Microservices Architecture"
@@ -12224,7 +12383,7 @@ window.ROADMAP_CONTENT = {
     },
     {
       "id": "108-microservices-architecture--bulkhead-810",
-      "title": "Bulkhead",
+      "title": "Bulkhead (microservices)",
       "path": [
         "10 — System Design",
         "10.8 Microservices Architecture"
@@ -12278,7 +12437,7 @@ window.ROADMAP_CONTENT = {
     },
     {
       "id": "108-microservices-architecture--strangler-fig-pattern-816",
-      "title": "Strangler Fig Pattern",
+      "title": "Strangler Fig Pattern (microservices)",
       "path": [
         "10 — System Design",
         "10.8 Microservices Architecture"
@@ -12287,7 +12446,7 @@ window.ROADMAP_CONTENT = {
     },
     {
       "id": "108-microservices-architecture--service-mesh-817",
-      "title": "Service Mesh",
+      "title": "Service Mesh (microservices)",
       "path": [
         "10 — System Design",
         "10.8 Microservices Architecture"
@@ -12306,6 +12465,15 @@ window.ROADMAP_CONTENT = {
     {
       "id": "109-security--authentication-819",
       "title": "Authentication",
+      "path": [
+        "10 — System Design",
+        "10.9 Security"
+      ],
+      "hasChildren": false
+    },
+    {
+      "id": "109-security--session-vs-token-auth-flows-984",
+      "title": "Session vs Token Auth flows",
       "path": [
         "10 — System Design",
         "10.9 Security"
@@ -12377,7 +12545,7 @@ window.ROADMAP_CONTENT = {
     },
     {
       "id": "109-security--rate-limiting-827",
-      "title": "Rate Limiting",
+      "title": "Rate Limiting (security)",
       "path": [
         "10 — System Design",
         "10.9 Security"
@@ -12423,6 +12591,24 @@ window.ROADMAP_CONTENT = {
     {
       "id": "109-security--least-privilege-832",
       "title": "Least Privilege",
+      "path": [
+        "10 — System Design",
+        "10.9 Security"
+      ],
+      "hasChildren": false
+    },
+    {
+      "id": "109-security--owasp-top-10-982",
+      "title": "OWASP Top 10 — common web vulnerabilities",
+      "path": [
+        "10 — System Design",
+        "10.9 Security"
+      ],
+      "hasChildren": false
+    },
+    {
+      "id": "109-security--input-validation-and-output-encoding-983",
+      "title": "Input Validation & Output Encoding",
       "path": [
         "10 — System Design",
         "10.9 Security"
@@ -12683,7 +12869,7 @@ window.ROADMAP_CONTENT = {
     },
     {
       "id": "1012-design-patterns-system-level--bulkhead-861",
-      "title": "Bulkhead",
+      "title": "Bulkhead (pattern catalog)",
       "path": [
         "10 — System Design",
         "10.12 Design Patterns (System Level)"
@@ -12710,7 +12896,7 @@ window.ROADMAP_CONTENT = {
     },
     {
       "id": "1012-design-patterns-system-level--strangler-fig-pattern-864",
-      "title": "Strangler Fig Pattern",
+      "title": "Strangler Fig Pattern (pattern catalog)",
       "path": [
         "10 — System Design",
         "10.12 Design Patterns (System Level)"
@@ -12809,7 +12995,7 @@ window.ROADMAP_CONTENT = {
     },
     {
       "id": "1013-data-processing--data-warehouse-875",
-      "title": "Data Warehouse",
+      "title": "Data Warehouse (data processing)",
       "path": [
         "10 — System Design",
         "10.13 Data Processing"
@@ -12881,7 +13067,7 @@ window.ROADMAP_CONTENT = {
     },
     {
       "id": "1014-cloud-and-infrastructure--service-mesh-883",
-      "title": "Service Mesh",
+      "title": "Service Mesh (cloud / infrastructure)",
       "path": [
         "10 — System Design",
         "10.14 Cloud & Infrastructure"
@@ -12891,6 +13077,15 @@ window.ROADMAP_CONTENT = {
     {
       "id": "1014-cloud-and-infrastructure--container-orchestration-884",
       "title": "Container Orchestration",
+      "path": [
+        "10 — System Design",
+        "10.14 Cloud & Infrastructure"
+      ],
+      "hasChildren": false
+    },
+    {
+      "id": "1014-cloud-and-infrastructure--rolling-blue-green-canary-deployments-985",
+      "title": "Rolling / Blue-Green / Canary Deployments",
       "path": [
         "10 — System Design",
         "10.14 Cloud & Infrastructure"
@@ -13132,6 +13327,24 @@ window.ROADMAP_CONTENT = {
       "hasChildren": false
     },
     {
+      "id": "a-software-engineering-practices--contract-testing-987",
+      "title": "Contract Testing",
+      "path": [
+        "Supporting Foundations",
+        "A. Software Engineering Practices"
+      ],
+      "hasChildren": false
+    },
+    {
+      "id": "a-software-engineering-practices--load-performance-testing-988",
+      "title": "Load / Performance Testing",
+      "path": [
+        "Supporting Foundations",
+        "A. Software Engineering Practices"
+      ],
+      "hasChildren": false
+    },
+    {
       "id": "a-software-engineering-practices--test-driven-development-tdd-911",
       "title": "Test-Driven Development (TDD)",
       "path": [
@@ -13203,6 +13416,16 @@ window.ROADMAP_CONTENT = {
       "path": [
         "Supporting Foundations",
         "A. Software Engineering Practices"
+      ],
+      "hasChildren": true
+    },
+    {
+      "id": "a-software-engineering-practices--git-branching-prs-trunk-based-development-986",
+      "title": "Git Branching, PRs & Trunk-Based Development",
+      "path": [
+        "Supporting Foundations",
+        "A. Software Engineering Practices",
+        "Version Control (Git)"
       ],
       "hasChildren": false
     },
@@ -13657,6 +13880,30 @@ window.ROADMAP_CONTENT = {
       "hasChildren": false
     },
     {
+      "id": "recommended-study-strategy--learning-sequence-foundations-bc-989",
+      "title": "Foundations B/C (OS & Networking) alongside or before 10.2",
+      "path": [
+        "Recommended Study Strategy"
+      ],
+      "hasChildren": false
+    },
+    {
+      "id": "recommended-study-strategy--learning-sequence-practices-990",
+      "title": "Practices (testing, Git, reviews) continuous across all phases",
+      "path": [
+        "Recommended Study Strategy"
+      ],
+      "hasChildren": false
+    },
+    {
+      "id": "recommended-study-strategy--learning-sequence-system-design-991",
+      "title": "System Design 10.x after messaging/concurrency foundations are familiar",
+      "path": [
+        "Recommended Study Strategy"
+      ],
+      "hasChildren": false
+    },
+    {
       "id": "recommended-study-strategy--what-is-it-969",
       "title": "**What is it?**",
       "path": [
@@ -13753,8 +14000,8 @@ window.ROADMAP_CONTENT = {
     {
       "id": "02-dbms-and-data-management",
       "title": "02 — DBMS & Data Management",
-      "childCount": 8,
-      "conceptCount": 100
+      "childCount": 9,
+      "conceptCount": 101
     },
     {
       "id": "03-object-oriented-design-ood",
@@ -13766,7 +14013,7 @@ window.ROADMAP_CONTENT = {
       "id": "04-application-architecture",
       "title": "04 — Application Architecture",
       "childCount": 5,
-      "conceptCount": 51
+      "conceptCount": 52
     },
     {
       "id": "05-presentation-architecture",
@@ -13802,13 +14049,13 @@ window.ROADMAP_CONTENT = {
       "id": "10-system-design",
       "title": "10 — System Design",
       "childCount": 19,
-      "conceptCount": 218
+      "conceptCount": 225
     },
     {
       "id": "supporting-foundations",
       "title": "Supporting Foundations",
       "childCount": 3,
-      "conceptCount": 46
+      "conceptCount": 49
     },
     {
       "id": "cross-topic-relationships-and-study-notes",
@@ -13820,12 +14067,12 @@ window.ROADMAP_CONTENT = {
       "id": "recommended-study-strategy",
       "title": "Recommended Study Strategy",
       "childCount": 0,
-      "conceptCount": 10
+      "conceptCount": 13
     }
   ],
   "stats": {
     "sectionCount": 14,
-    "conceptCount": 801,
-    "headingCount": 107
+    "conceptCount": 816,
+    "headingCount": 108
   }
 };

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Adapters والنموذج Canonical · Athir Learning Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css">
+  
+</head>
+<body data-lesson-id="04" data-page-type="lesson" data-page-title="Adapters والنموذج Canonical">
+  <a class="skip-link" href="#main">تخطّى إلى المحتوى</a>
+  <div class="app">
+    <div data-inject-sidebar>
+      <noscript>
+        <aside class="sidebar">
+          <div class="sidebar-brand"><strong>Athir Learning Guide</strong></div>
+          <p style="padding:1rem;color:#8aa396">فعّل JavaScript للتنقل الكامل، أو افتح <a href="../index.html">index.html</a>.</p>
+        </aside>
+      </noscript>
+    </div>
+    <div class="main-wrap">
+      <div data-inject-topbar></div>
+      <main id="main" class="lesson">
+
+<header class="lesson-header">
+  <p class="lesson-kicker">الدرس 04 · Adapters &amp; Canonical</p>
+  <h1>Adapters والنموذج Canonical</h1>
+  <p class="lesson-meta">الحدود بين سلك Athir والعالم الداخلي.</p>
+</header>
+<nav class="toc" data-toc aria-label="جدول المحتويات"><div class="callout-title">محتويات الدرس</div></nav>
+
+<h2 id="problem">المشكلة</h2>
+<p>لو انتشرت أسماء حقول Athir في الـ strategies والـ gateways، أي تغيير بسيط في الـ JSON الخارجي يكسر نصف المشروع.</p>
+
+<h2 id="why">لماذا Adapter؟</h2>
+<p><code>AthirInvoiceAdapter</code> معلّق صراحة: «Athir flat JSON → CanonicalInvoice. No ORM access.» هذا يعزل الترجمة النوعية (strings/numbers/dates) عن قاعدة البيانات.</p>
+
+<h2 id="canonical">النموذج Canonical</h2>
+<p class="file-ref">domain/canonical.py</p>
+<ul>
+  <li><code>CanonicalServiceLine</code> — سطر خدمة مجمّد (<code>frozen=True</code>)</li>
+  <li><code>CanonicalPayment</code> — <code>pay_method_id</code> + <code>amount</code></li>
+  <li><code>CanonicalInvoice</code> — الرأس + الخطوط + المدفوعات + <code>source_payload_hash</code></li>
+</ul>
+
+<h2 id="adapt">ماذا يفعل <code>adapt</code>؟</h2>
+<ul>
+  <li>يرفض غير-dict ويفرض <code>invoice_id</code>, <code>bill_type ∈ {B2B,B2C}</code>, <code>organization</code> كنص (يرفض object متداخل).</li>
+  <li>B2C يفرض <code>mrn</code>؛ B2B يفرض <code>insurance_company_id</code>.</li>
+  <li>يحيل <code>services[]</code> و <code>pay_methods[]</code> مع تحويل Decimal وتواريخ ISO أو date-only.</li>
+  <li><code>invoice_date</code> = تاريخ أول سطر <code>transaction_created_at</code>.</li>
+  <li>يحسب <code>source_payload_hash</code> عبر SHA-256 لـ JSON مرتّب المفاتيح.</li>
+</ul>
+
+<div class="mermaid">
+flowchart LR
+  JSON[Athir flat JSON] --> A[AthirInvoiceAdapter.adapt]
+  A --> CI[CanonicalInvoice]
+  A --> CSL[CanonicalServiceLine list]
+  A --> CP[CanonicalPayment list]
+  A --> H[source_payload_hash]
+</div>
+
+<h2 id="refund-adapter">Refund adapter</h2>
+<div class="callout danger">
+  <p class="callout-title">نقطة توسعة — ليست ميزة مكتملة</p>
+  <p><code>AthirRefundAdapter.adapt</code> يرمي دائماً <code>UnsupportedContractError</code>. لا يوجد تحويل payload للمرتجعات في v1.</p>
+</div>
+
+<details class="expandable">
+  <summary>مقتطف: رفض organization المتداخل</summary>
+  <div class="expandable-body">
+<pre><code class="language-python">if isinstance(organization, dict):
+    raise ValidationError(
+        'organization must be a string (flat contract)',
+        code='INVALID_TYPE',
+        details={'field': 'organization'},
+    )
+</code></pre>
+  </div>
+</details>
+
+<div class="quiz">
+  <h3>اختبر فهمك</h3>
+  <p>هل يلمس الـ Adapter نموذج <code>account.move</code>؟</p>
+  <button type="button" class="btn btn-secondary reveal-btn">أظهر الإجابة</button>
+  <div class="answer">لا. لا يوجد استيراد ORM داخل <code>athir_invoice_adapter.py</code> — يخرج Canonical فقط.</div>
+</div>
+
+
+
+        <div class="complete-row">
+          <input type="checkbox" id="done-04" data-complete-lesson>
+          <label for="done-04">علّمتُ هذا الدرس كمكتمل</label>
+        </div>
+        <nav class="lesson-nav-footer" data-lesson-nav aria-label="التنقل بين الدروس"></nav>
+
+      </main>
+    </div>
+  </div>
+  <script src="../js/lessons-config.js"></script>
+  <script src="../js/shell.js"></script>
+  <script src="../js/navigation.js"></script>
+  <script src="../js/app.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-python.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-json.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-bash.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+</body>
+</html>

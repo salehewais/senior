@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "6c0a38fd-22ba-4ea9-9da4-20ac619f24ea",
+  "status": "current",
+  "command": "deliver",
+  "type": "architecture",
+  "input": "/home/asm/senior/FULL/software-engineering-roadmap-v2/.archify/architecture-realtime-comms-20261128-220248/candidate.json",
+  "output": "/home/asm/senior/FULL/software-engineering-roadmap-v2/assets/diagrams/realtime-comms.html",
+  "specification": {
+    "sha256": "db9f4b4e76187e1c319e074cd54d7c3ae7de2252bc5195651dd819cbb2fd7186",
+    "bytes": 2920
+  },
+  "artifact": {
+    "sha256": "5c62a03e8e769bfe455d138ed56945625ef2c0a69a58eee06154ecdbe1a7b398",
+    "bytes": 838491
+  }
+}

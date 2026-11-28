@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Tactical DDD Building Blocks",
+    "output": "assets/diagrams/ddd-tactical.html",
+    "quality_profile": "showcase",
+    "locale": "en",
+    "legend": {
+      "mode": "auto",
+      "entries": {
+        "backend": { "label": "Domain model" },
+        "database": { "label": "Persistence access" },
+        "frontend": { "label": "Application layer" },
+        "messagebus": { "label": "Domain events" },
+        "security": { "label": "Consistency rules" },
+        "cloud": { "label": "Creation" }
+      }
+    }
+  },
+  "components": [
+    {
+      "id": "app-service",
+      "type": "frontend",
+      "label": "Application Service",
+      "sublabel": "Use-case orchestration",
+      "pos": [40, 40],
+      "size": [170, 58]
+    },
+    {
+      "id": "factory",
+      "type": "cloud",
+      "label": "Factory",
+      "sublabel": "Create aggregates",
+      "pos": [280, 40],
+      "size": [140, 58]
+    },
+    {
+      "id": "entity",
+      "type": "backend",
+      "label": "Entity",
+      "sublabel": "Identity + lifecycle",
+      "pos": [540, 40],
+      "size": [130, 58]
+    },
+    {
+      "id": "repo",
+      "type": "database",
+      "label": "Repository",
+      "sublabel": "Load / save aggregates",
+      "pos": [40, 200],
+      "size": [150, 58]
+    },
+    {
+      "id": "ar",
+      "type": "backend",
+      "label": "Aggregate Root",
+      "sublabel": "Consistency boundary",
+      "pos": [300, 180],
+      "size": [150, 90],
+      "tag": "hub"
+    },
+    {
+      "id": "vo",
+      "type": "backend",
+      "label": "Value Objects",
+      "sublabel": "Immutable attributes",
+      "pos": [540, 160],
+      "size": [140, 58]
+    },
+    {
+      "id": "domain-service",
+      "type": "backend",
+      "label": "Domain Service",
+      "sublabel": "Cross-entity domain logic",
+      "pos": [40, 360],
+      "size": [160, 58]
+    },
+    {
+      "id": "invariants",
+      "type": "security",
+      "label": "Invariants",
+      "sublabel": "Always-true rules",
+      "pos": [540, 280],
+      "size": [130, 58]
+    },
+    {
+      "id": "events",
+      "type": "messagebus",
+      "label": "Domain Events",
+      "sublabel": "Something happened",
+      "pos": [540, 400],
+      "size": [140, 58]
+    }
+  ],
+  "connections": [
+    {
+      "id": "ar-entity",
+      "from": "ar",
+      "to": "entity"
+    },
+    {
+      "id": "ar-vo",
+      "from": "ar",
+      "to": "vo"
+    },
+    {
+      "id": "ar-invariants",
+      "from": "ar",
+      "to": "invariants"
+    },
+    {
+      "id": "ar-events",
+      "from": "ar",
+      "to": "events"
+    },
+    {
+      "id": "repo-ar",
+      "from": "repo",
+      "to": "ar"
+    },
+    {
+      "id": "factory-ar",
+      "from": "factory",
+      "to": "ar"
+    },
+    {
+      "id": "ds-ar",
+      "from": "domain-service",
+      "to": "ar"
+    },
+    {
+      "id": "as-repo",
+      "from": "app-service",
+      "to": "repo"
+    },
+    {
+      "id": "as-ds",
+      "from": "app-service",
+      "to": "domain-service"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "emerald",
+      "title": "Inside a bounded context",
+      "items": [
+        "Aggregate Root owns entities, VOs, invariants, and events",
+        "Repository and Factory manage aggregate lifecycle",
+        "Domain Service collaborates when logic spans aggregates"
+      ]
+    },
+    {
+      "dot": "cyan",
+      "title": "Application layer",
+      "items": [
+        "Application Service orchestrates use cases",
+        "It depends on Repository and Domain Service",
+        "Strategic ≠ tactical — both are required for full DDD"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>أنماط التصميم والأساليب المعمارية · Athir Learning Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css">
+  
+</head>
+<body data-lesson-id="16" data-page-type="lesson" data-page-title="أنماط التصميم والأساليب المعمارية">
+  <a class="skip-link" href="#main">تخطّى إلى المحتوى</a>
+  <div class="app">
+    <div data-inject-sidebar>
+      <noscript>
+        <aside class="sidebar">
+          <div class="sidebar-brand"><strong>Athir Learning Guide</strong></div>
+          <p style="padding:1rem;color:#8aa396">فعّل JavaScript للتنقل الكامل، أو افتح <a href="../index.html">index.html</a>.</p>
+        </aside>
+      </noscript>
+    </div>
+    <div class="main-wrap">
+      <div data-inject-topbar></div>
+      <main id="main" class="lesson">
+
+<header class="lesson-header">
+  <p class="lesson-kicker">الدرس 16 · Patterns</p>
+  <h1>أنماط التصميم والأساليب المعمارية</h1>
+  <p class="lesson-meta">نسمّي فقط ما يدعمه التنفيذ.</p>
+</header>
+<nav class="toc" data-toc aria-label="جدول المحتويات"><div class="callout-title">محتويات الدرس</div></nav>
+
+<h2 id="gof">مقارنة GoF / أسلوبية</h2>
+<table>
+  <thead><tr><th>النمط</th><th>الدعم في الكود</th><th>تحفّظ</th></tr></thead>
+  <tbody>
+    <tr><td>Facade</td><td><code>IntegrationFacade</code></td><td>رفيع لكن مطابق للنية</td></tr>
+    <tr><td>Simple Factory / Registry</td><td><code>ProcessorFactory</code></td><td>ليس Abstract Factory</td></tr>
+    <tr><td>Strategy</td><td>Invoice/Refund strategies</td><td>بدون ABC رسمي</td></tr>
+    <tr><td>Adapter</td><td><code>AthirInvoiceAdapter</code></td><td>واضح وقوي</td></tr>
+    <tr><td>Gateway</td><td><code>AccountingGateway</code> وغيره</td><td>بعضها رفيع جداً</td></tr>
+    <tr><td>Layered / ports-ish</td><td>مجلدات الفصل</td><td>ليست Hexagonal كاملة بالمنافذ المجردة</td></tr>
+  </tbody>
+</table>
+
+<h2 id="not">ما لا ننسبه جزافاً</h2>
+<ul>
+  <li>لا Unit of Work منفصل عن معاملة Postgres/Odoo.</li>
+  <li>لا Repository عام — الـ MappingService يقترب جزئياً لبحث mappings فقط.</li>
+  <li>لا Event-driven / message bus داخل الـ addon.</li>
+</ul>
+
+<div class="quiz">
+  <h3>اختبر فهمك</h3>
+  <p>هل وجود مجلدات adapters/gateways يعني تلقائياً Clean Architecture كاملة؟</p>
+  <button type="button" class="btn btn-secondary reveal-btn">أظهر الإجابة</button>
+  <div class="answer">لا. هناك فصل مفيد، لكن الاعتماديات ليست كلها عبر interfaces، وطبقة التطبيق تعرف تفاصيل Odoo env.</div>
+</div>
+
+
+
+        <div class="complete-row">
+          <input type="checkbox" id="done-16" data-complete-lesson>
+          <label for="done-16">علّمتُ هذا الدرس كمكتمل</label>
+        </div>
+        <nav class="lesson-nav-footer" data-lesson-nav aria-label="التنقل بين الدروس"></nav>
+
+      </main>
+    </div>
+  </div>
+  <script src="../js/lessons-config.js"></script>
+  <script src="../js/shell.js"></script>
+  <script src="../js/navigation.js"></script>
+  <script src="../js/app.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-python.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-json.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-bash.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+</body>
+</html>

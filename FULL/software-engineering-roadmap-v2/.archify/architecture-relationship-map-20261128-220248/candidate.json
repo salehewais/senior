@@ -1,0 +1,274 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Roadmap Topic Relationship Map",
+    "output": "assets/diagrams/relationship-map.html",
+    "quality_profile": "showcase",
+    "locale": "en",
+    "legend": {
+      "mode": "auto",
+      "entries": {
+        "backend": { "label": "Design / domain topics" },
+        "frontend": { "label": "Presentation" },
+        "database": { "label": "Data foundations" },
+        "messagebus": { "label": "Concurrency & integration" },
+        "cloud": { "label": "System composition" },
+        "external": { "label": "Supporting foundations" }
+      }
+    }
+  },
+  "components": [
+    {
+      "id": "dsa",
+      "type": "backend",
+      "label": "01 DSA",
+      "sublabel": "Algorithms & structures",
+      "pos": [60, 60],
+      "size": [128, 58]
+    },
+    {
+      "id": "dbms",
+      "type": "database",
+      "label": "02 DBMS",
+      "sublabel": "Data & transactions",
+      "pos": [250, 60],
+      "size": [128, 58]
+    },
+    {
+      "id": "ood",
+      "type": "backend",
+      "label": "03 OOD / GoF",
+      "sublabel": "Objects & patterns",
+      "pos": [440, 60],
+      "size": [140, 58]
+    },
+    {
+      "id": "presarch",
+      "type": "frontend",
+      "label": "05 Presentation Arch",
+      "sublabel": "UI · state · interaction",
+      "pos": [60, 230],
+      "size": [148, 58]
+    },
+    {
+      "id": "apparch",
+      "type": "backend",
+      "label": "04 Application Arch",
+      "sublabel": "Modules · layers",
+      "pos": [250, 230],
+      "size": [148, 58]
+    },
+    {
+      "id": "poeaa",
+      "type": "backend",
+      "label": "06 PoEAA",
+      "sublabel": "Enterprise patterns",
+      "pos": [460, 230],
+      "size": [128, 58]
+    },
+    {
+      "id": "ddd",
+      "type": "backend",
+      "label": "07 DDD",
+      "sublabel": "Domain design",
+      "pos": [650, 230],
+      "size": [120, 58]
+    },
+    {
+      "id": "conc",
+      "type": "messagebus",
+      "label": "08 Concurrency",
+      "sublabel": "App concurrency patterns",
+      "pos": [250, 400],
+      "size": [148, 58]
+    },
+    {
+      "id": "eip",
+      "type": "messagebus",
+      "label": "09 EIP",
+      "sublabel": "Message integration",
+      "pos": [460, 400],
+      "size": [128, 58]
+    },
+    {
+      "id": "sd",
+      "type": "cloud",
+      "label": "10 System Design",
+      "sublabel": "Composes many concerns",
+      "pos": [460, 560],
+      "size": [148, 58]
+    },
+    {
+      "id": "support",
+      "type": "external",
+      "label": "Supporting Foundations",
+      "sublabel": "SE · OS · Networking",
+      "pos": [60, 480],
+      "size": [160, 58]
+    }
+  ],
+  "boundaries": [
+    {
+      "kind": "region",
+      "label": "Phase 1 — Foundations",
+      "wraps": ["dsa", "dbms", "ood"]
+    },
+    {
+      "kind": "region",
+      "label": "Phase 2 — Design & Architecture",
+      "wraps": ["presarch", "apparch", "poeaa", "ddd"]
+    },
+    {
+      "kind": "region",
+      "label": "Phase 3 — Concurrency & Integration",
+      "wraps": ["conc", "eip"]
+    },
+    {
+      "kind": "region",
+      "label": "Phase 4 — Distribution",
+      "wraps": ["sd"]
+    }
+  ],
+  "connections": [
+    {
+      "id": "dsa-ood",
+      "from": "dsa",
+      "to": "ood",
+      "variant": "dashed"
+    },
+    {
+      "id": "dbms-poeaa",
+      "from": "dbms",
+      "to": "poeaa",
+      "variant": "dashed",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "ood-apparch",
+      "from": "ood",
+      "to": "apparch",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "ood-poeaa",
+      "from": "ood",
+      "to": "poeaa",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "apparch-presarch",
+      "from": "apparch",
+      "to": "presarch"
+    },
+    {
+      "id": "apparch-ddd",
+      "from": "apparch",
+      "to": "ddd"
+    },
+    {
+      "id": "poeaa-ddd",
+      "from": "poeaa",
+      "to": "ddd"
+    },
+    {
+      "id": "apparch-conc",
+      "from": "apparch",
+      "to": "conc",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "dbms-conc",
+      "from": "dbms",
+      "to": "conc",
+      "label": "DB concurrency ≠ app concurrency",
+      "variant": "dashed",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "conc-eip",
+      "from": "conc",
+      "to": "eip"
+    },
+    {
+      "id": "eip-sd",
+      "from": "eip",
+      "to": "sd",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "apparch-sd",
+      "from": "apparch",
+      "to": "sd",
+      "fromSide": "bottom",
+      "toSide": "left"
+    },
+    {
+      "id": "ddd-sd",
+      "from": "ddd",
+      "to": "sd",
+      "fromSide": "bottom",
+      "toSide": "right"
+    },
+    {
+      "id": "support-foundations",
+      "from": "support",
+      "to": "dsa",
+      "label": "supports",
+      "variant": "dashed",
+      "fromSide": "top",
+      "toSide": "bottom"
+    },
+    {
+      "id": "support-design",
+      "from": "support",
+      "to": "presarch",
+      "label": "supports",
+      "variant": "dashed",
+      "fromSide": "top",
+      "toSide": "bottom"
+    },
+    {
+      "id": "support-concint",
+      "from": "support",
+      "to": "conc",
+      "label": "supports",
+      "variant": "dashed"
+    },
+    {
+      "id": "support-dist",
+      "from": "support",
+      "to": "sd",
+      "label": "supports",
+      "variant": "dashed",
+      "fromSide": "right",
+      "toSide": "left"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "How to read",
+      "items": [
+        "Solid edges are strong study dependencies",
+        "Dashed edges are weak links or distinctions",
+        "Support underpins every phase without replacing it"
+      ]
+    },
+    {
+      "dot": "amber",
+      "title": "Keep distinct",
+      "items": [
+        "DB concurrency ≠ application concurrency",
+        "OOD ≠ Application Architecture ≠ Presentation",
+        "System Design connects pillars; it does not replace them"
+      ]
+    }
+  ]
+}

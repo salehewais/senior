@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "ba87b459-dc5a-495e-8bce-47fde2ba397a",
+  "status": "current",
+  "command": "deliver",
+  "type": "architecture",
+  "input": "/home/asm/senior/FULL/software-engineering-roadmap-v2/.archify/architecture-relationship-map-20261128-220248/candidate.json",
+  "output": "/home/asm/senior/FULL/software-engineering-roadmap-v2/assets/diagrams/relationship-map.html",
+  "specification": {
+    "sha256": "30e2ef8f77a59599c254f79f687d86f197ffc4f2bd1eb07f8861ac150a49be81",
+    "bytes": 6042
+  },
+  "artifact": {
+    "sha256": "ef25d5794c71659a729581019421bb8a5b43ea46f3bbe0632538f87bb845e2c7",
+    "bytes": 856471
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "diagram_type": "tree",
+  "meta": {
+    "title": "PoEAA Pattern Catalog",
+    "subtitle": "All curated families from Fowler’s Patterns of Enterprise Application Architecture — containment only, not runtime calls.",
+    "output": "assets/diagrams/poeaa-catalog.html",
+    "quality_profile": "showcase",
+    "locale": "en"
+  },
+  "layout": { "direction": "down" },
+  "nodes": [
+    { "id": "poeaa", "label": "PoEAA", "sublabel": "Enterprise application patterns" },
+
+    { "id": "domain_logic", "parent": "poeaa", "label": "Domain Logic", "sublabel": "6.1 · 4 patterns" },
+    { "id": "data_source", "parent": "poeaa", "label": "Data Source", "sublabel": "6.2 · 4 patterns" },
+    { "id": "or_behavioral", "parent": "poeaa", "label": "OR Behavioral", "sublabel": "6.3 · 3 patterns" },
+    { "id": "or_structural", "parent": "poeaa", "label": "OR Structural", "sublabel": "6.4 · mapping shapes" },
+    { "id": "or_metadata", "parent": "poeaa", "label": "OR Metadata", "sublabel": "6.5 · 3 patterns" },
+    { "id": "web_presentation", "parent": "poeaa", "label": "Web Presentation", "sublabel": "6.6 · 7 patterns" },
+    { "id": "distribution", "parent": "poeaa", "label": "Distribution", "sublabel": "6.7 · 2 patterns" },
+    { "id": "offline_concurrency", "parent": "poeaa", "label": "Offline Concurrency", "sublabel": "6.8 · 4 patterns" },
+    { "id": "session_state", "parent": "poeaa", "label": "Session State", "sublabel": "6.9 · 3 patterns" },
+    { "id": "base_patterns", "parent": "poeaa", "label": "Base Patterns", "sublabel": "6.10 · 11 patterns" },
+
+    { "id": "transaction_script", "parent": "domain_logic", "label": "Transaction Script" },
+    { "id": "domain_model", "parent": "domain_logic", "label": "Domain Model" },
+    { "id": "table_module", "parent": "domain_logic", "label": "Table Module" },
+    { "id": "service_layer", "parent": "domain_logic", "label": "Service Layer" },
+
+    { "id": "table_data_gateway", "parent": "data_source", "label": "Table Data Gateway" },
+    { "id": "row_data_gateway", "parent": "data_source", "label": "Row Data Gateway" },
+    { "id": "active_record", "parent": "data_source", "label": "Active Record" },
+    { "id": "data_mapper", "parent": "data_source", "label": "Data Mapper" },
+
+    { "id": "unit_of_work", "parent": "or_behavioral", "label": "Unit of Work" },
+    { "id": "identity_map", "parent": "or_behavioral", "label": "Identity Map" },
+    { "id": "lazy_load", "parent": "or_behavioral", "label": "Lazy Load" },
+
+    { "id": "identity_field", "parent": "or_structural", "label": "Identity Field" },
+    { "id": "fk_mapping", "parent": "or_structural", "label": "Foreign Key Mapping" },
+    { "id": "assoc_table", "parent": "or_structural", "label": "Association Table Mapping" },
+    { "id": "dependent_mapping", "parent": "or_structural", "label": "Dependent Mapping" },
+    { "id": "embedded_value", "parent": "or_structural", "label": "Embedded Value" },
+    { "id": "serialized_lob", "parent": "or_structural", "label": "Serialized LOB" },
+    { "id": "inheritance_mappers", "parent": "or_structural", "label": "Inheritance Mappers" },
+
+    { "id": "metadata_mapping", "parent": "or_metadata", "label": "Metadata Mapping" },
+    { "id": "query_object", "parent": "or_metadata", "label": "Query Object" },
+    { "id": "repository", "parent": "or_metadata", "label": "Repository" },
+
+    { "id": "mvc", "parent": "web_presentation", "label": "Model View Controller" },
+    { "id": "page_controller", "parent": "web_presentation", "label": "Page Controller" },
+    { "id": "front_controller", "parent": "web_presentation", "label": "Front Controller" },
+    { "id": "template_view", "parent": "web_presentation", "label": "Template View" },
+    { "id": "transform_view", "parent": "web_presentation", "label": "Transform View" },
+    { "id": "two_step_view", "parent": "web_presentation", "label": "Two-Step View" },
+    { "id": "application_controller", "parent": "web_presentation", "label": "Application Controller" },
+
+    { "id": "remote_facade", "parent": "distribution", "label": "Remote Facade" },
+    { "id": "dto", "parent": "distribution", "label": "Data Transfer Object" },
+
+    { "id": "optimistic_lock", "parent": "offline_concurrency", "label": "Optimistic Offline Lock" },
+    { "id": "pessimistic_lock", "parent": "offline_concurrency", "label": "Pessimistic Offline Lock" },
+    { "id": "coarse_lock", "parent": "offline_concurrency", "label": "Coarse-Grained Lock" },
+    { "id": "implicit_lock", "parent": "offline_concurrency", "label": "Implicit Lock" },
+
+    { "id": "client_session", "parent": "session_state", "label": "Client Session State" },
+    { "id": "server_session", "parent": "session_state", "label": "Server Session State" },
+    { "id": "db_session", "parent": "session_state", "label": "Database Session State" },
+
+    { "id": "gateway", "parent": "base_patterns", "label": "Gateway" },
+    { "id": "service_stub", "parent": "base_patterns", "label": "Service Stub" },
+    { "id": "mapper", "parent": "base_patterns", "label": "Mapper" },
+    { "id": "layer_supertype", "parent": "base_patterns", "label": "Layer Supertype" },
+    { "id": "separated_interface", "parent": "base_patterns", "label": "Separated Interface" },
+    { "id": "registry", "parent": "base_patterns", "label": "Registry" },
+    { "id": "value_object", "parent": "base_patterns", "label": "Value Object" },
+    { "id": "money", "parent": "base_patterns", "label": "Money" },
+    { "id": "special_case", "parent": "base_patterns", "label": "Special Case" },
+    { "id": "plugin", "parent": "base_patterns", "label": "Plugin" },
+    { "id": "record_set", "parent": "base_patterns", "label": "Record Set" }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": 2,
+  "diagram_type": "workflow",
+  "meta": {
+    "title": "MVC · MVP · MVVM Interaction Flows",
+    "output": "assets/diagrams/presentation-mvc-family.html",
+    "quality_profile": "showcase",
+    "locale": "en"
+  },
+  "lanes": [
+    { "id": "mvc", "label": "MVC" },
+    { "id": "mvp", "label": "MVP" },
+    { "id": "mvvm", "label": "MVVM" }
+  ],
+  "phases": [
+    { "id": "view_phase", "label": "View", "fromCol": 0, "toCol": 0 },
+    { "id": "mediator_phase", "label": "Mediator", "fromCol": 1, "toCol": 1, "variant": "emphasis" },
+    { "id": "model_phase", "label": "Model", "fromCol": 2, "toCol": 2 }
+  ],
+  "mainPath": ["mvc_view", "mvc_controller", "mvc_model"],
+  "nodes": [
+    { "id": "mvc_view", "lane": "mvc", "col": 0, "type": "frontend", "label": "View", "sublabel": "user surface" },
+    { "id": "mvc_controller", "lane": "mvc", "col": 1, "type": "backend", "label": "Controller", "sublabel": "handles input" },
+    { "id": "mvc_model", "lane": "mvc", "col": 2, "type": "database", "label": "Model", "sublabel": "domain state" },
+    { "id": "mvp_view", "lane": "mvp", "col": 0, "type": "frontend", "label": "View", "sublabel": "passive UI" },
+    { "id": "mvp_presenter", "lane": "mvp", "col": 1, "type": "backend", "label": "Presenter", "sublabel": "drives view" },
+    { "id": "mvp_model", "lane": "mvp", "col": 2, "type": "database", "label": "Model", "sublabel": "domain state" },
+    { "id": "mvvm_view", "lane": "mvvm", "col": 0, "type": "frontend", "label": "View", "sublabel": "bound UI" },
+    { "id": "mvvm_viewmodel", "lane": "mvvm", "col": 1, "type": "backend", "label": "ViewModel", "sublabel": "bindable state" },
+    { "id": "mvvm_model", "lane": "mvvm", "col": 2, "type": "database", "label": "Model", "sublabel": "domain state" }
+  ],
+  "edges": [
+    { "id": "mvc-action", "from": "mvc_view", "to": "mvc_controller", "label": "user action", "variant": "emphasis" },
+    { "id": "mvc-update-model", "from": "mvc_controller", "to": "mvc_model", "label": "update", "variant": "default" },
+    { "id": "mvc-notify-view", "from": "mvc_model", "to": "mvc_view", "label": "notify", "variant": "dashed", "role": "return", "route": "bottom-channel" },
+    { "id": "mvp-to-presenter", "from": "mvp_view", "to": "mvp_presenter", "label": "events", "variant": "emphasis" },
+    { "id": "mvp-to-view", "from": "mvp_presenter", "to": "mvp_view", "label": "update UI", "variant": "dashed", "role": "return" },
+    { "id": "mvp-to-model", "from": "mvp_presenter", "to": "mvp_model", "label": "query / mutate", "variant": "default" },
+    { "id": "mvvm-bind-out", "from": "mvvm_view", "to": "mvvm_viewmodel", "label": "commands", "variant": "emphasis" },
+    { "id": "mvvm-bind-in", "from": "mvvm_viewmodel", "to": "mvvm_view", "label": "binding", "variant": "dashed", "role": "return" },
+    { "id": "mvvm-to-model", "from": "mvvm_viewmodel", "to": "mvvm_model", "label": "query / mutate", "variant": "default" }
+  ]
+}

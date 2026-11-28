@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>نظرة عامة على العمل · Athir Learning Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css">
+  
+</head>
+<body data-lesson-id="01" data-page-type="lesson" data-page-title="نظرة عامة على العمل">
+  <a class="skip-link" href="#main">تخطّى إلى المحتوى</a>
+  <div class="app">
+    <div data-inject-sidebar>
+      <noscript>
+        <aside class="sidebar">
+          <div class="sidebar-brand"><strong>Athir Learning Guide</strong></div>
+          <p style="padding:1rem;color:#8aa396">فعّل JavaScript للتنقل الكامل، أو افتح <a href="../index.html">index.html</a>.</p>
+        </aside>
+      </noscript>
+    </div>
+    <div class="main-wrap">
+      <div data-inject-topbar></div>
+      <main id="main" class="lesson">
+
+<header class="lesson-header">
+  <p class="lesson-kicker">الدرس 01 · Business Overview</p>
+  <h1>نظرة عامة على العمل</h1>
+  <p class="lesson-meta">لماذا وُجد الـ addon؟ وما الذي يفعله فعلياً في v1؟</p>
+</header>
+<nav class="toc" data-toc aria-label="جدول المحتويات"><div class="callout-title">محتويات الدرس</div></nav>
+
+<h2 id="problem">المشكلة</h2>
+<p>نظام Athir يُصدر فواتير طبية/خدمية (B2C بمريض عبر <code>mrn</code> أو B2B عبر شركة تأمين). المحاسبة تحتاج هذه الفواتير داخل Odoo كـ <code>account.move</code> من نوع <code>out_invoice</code> — لكن بدون ترحيل أعمى أو إنشاء كيانات تلقائياً.</p>
+
+<h2 id="why">لماذا الحل بهذه الصورة؟</h2>
+<p>الفريق اختار تكاملاً <strong>وارداً (inbound)</strong> عبر HTTP API: Athir يدفع الفاتورة إلى Odoo. السياسة المحاسبية في v1 صريحة في الـ README والكود:</p>
+<ul>
+  <li>إنشاء <strong>مسودة (draft)</strong> فقط — لا استدعاء لـ <code>action_post()</code>.</li>
+  <li>لا تسجيل دفعات؛ طرق الدفع تُحفظ كـ <code>athir.invoice.payment.trace</code>.</li>
+  <li>لا auto-create للشركاء/المنتجات/الضرائب — mapping صريح أو رفض.</li>
+</ul>
+
+<div class="callout actual">
+  <p class="callout-title"><span class="badge actual">تنفيذ فعلي</span> نطاق المنتج</p>
+  <p>من <code>__manifest__.py</code>: الاسم <em>Athir Integration</em>، الإصدار <code>19.0.1.0.0</code>، يعتمد على <code>base</code> + <code>account</code> + <code>contacts</code>، وملخصه: inbound Athir invoices → draft Odoo customer invoices.</p>
+</div>
+
+<h2 id="mental">النموذج الذهني</h2>
+<p>تخيّل «ممر استقبال»: Athir يطرق الباب بتوكن، يُسلّم JSON مسطّح، Odoo يتحقق ويعيد استخدام نفس المعرّف بأمان (idempotency)، ثم يترك فاتورة مسودة للمحاسب يراجعها.</p>
+<div class="step-flow">
+  <div class="step"><div class="step-num">1</div><div>Athir يرسل POST مع Bearer / X-API-Key</div></div>
+  <div class="step"><div class="step-num">2</div><div>Odoo يحوّل الحمولة إلى شكل داخلي ثابت (Canonical)</div></div>
+  <div class="step"><div class="step-num">3</div><div>يحلّ الشركة/العميل/المنتج/الضريبة عبر mappings</div></div>
+  <div class="step"><div class="step-num">4</div><div>ينشئ <code>out_invoice</code> draft ويقارن المجاميع</div></div>
+</div>
+
+<h2 id="endpoints">أين في المشروع؟</h2>
+<table>
+  <thead><tr><th>المسار</th><th>السلوك الفعلي</th></tr></thead>
+  <tbody>
+    <tr><td class="ltr"><code>POST /api/athir/v1/invoices</code></td><td>مسار كامل لإنشاء مسودة فاتورة</td></tr>
+    <tr><td class="ltr"><code>POST /api/athir/v1/refunds</code></td><td><span class="badge warn">غير مكتمل</span> يعيد <code>501 UNSUPPORTED_CONTRACT</code> ولا ينشئ شيئاً</td></tr>
+  </tbody>
+</table>
+
+<h2 id="b2b-b2c">B2C مقابل B2B</h2>
+<table>
+  <thead><tr><th></th><th>B2C</th><th>B2B</th></tr></thead>
+  <tbody>
+    <tr><td>معرّف العميل</td><td><code>mrn</code></td><td><code>insurance_company_id</code></td></tr>
+    <tr><td>حقل الشريك</td><td><code>res.partner.athir_mrn</code></td><td><code>athir_insurance_company_id</code></td></tr>
+    <tr><td><code>organization</code></td><td colspan="2">ليست العميل — تُحلّ إلى <code>res.company</code> عبر mapping من نوع <code>company</code></td></tr>
+  </tbody>
+</table>
+
+<h2 id="uncertain">غير مؤكّد / غير مكتمل</h2>
+<div class="callout warn">
+  <p class="callout-title">من README والكود</p>
+  <ul>
+    <li>لا توجد عيّنة wire JSON مؤكَّدة من Athir الإنتاجي — الـ adapter يعتمد الشكل المسطّح المتفق عليه حالياً.</li>
+    <li>هل <code>organization</code> معرّف ثابت أم اسم عرض؟ الـ mapping يستخدم القيمة كما هي.</li>
+    <li>Refunds: نقطة توسعة فقط (<code>AthirRefundAdapter</code> / <code>RefundProcessingStrategy</code>).</li>
+    <li><code>athir_auto_post</code> و <code>athir_register_payments</code> موجودان في الإعدادات لكنهما <strong>غير مستخدمين</strong> في مسارات v1.</li>
+  </ul>
+</div>
+
+<div class="quiz">
+  <h3>اختبر فهمك</h3>
+  <p>هل إنشاء فاتورة Athir في v1 يرحّل القيد تلقائياً؟</p>
+  <button type="button" class="btn btn-secondary reveal-btn">أظهر الإجابة</button>
+  <div class="answer">لا. <code>AccountingGateway.create_draft_customer_invoice</code> ينشئ <code>out_invoice</code> ويتحقق أن <code>state == 'draft'</code>، ولا يستدعي <code>action_post()</code>.</div>
+</div>
+
+
+
+        <div class="complete-row">
+          <input type="checkbox" id="done-01" data-complete-lesson>
+          <label for="done-01">علّمتُ هذا الدرس كمكتمل</label>
+        </div>
+        <nav class="lesson-nav-footer" data-lesson-nav aria-label="التنقل بين الدروس"></nav>
+
+      </main>
+    </div>
+  </div>
+  <script src="../js/lessons-config.js"></script>
+  <script src="../js/shell.js"></script>
+  <script src="../js/navigation.js"></script>
+  <script src="../js/app.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-python.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-json.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-bash.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "diagram_type": "tree",
+  "meta": {
+    "title": "PoEAA Catalog — Presentation, Distribution & Base",
+    "subtitle": "Families 6.6–6.10. Containment only — not runtime calls.",
+    "output": "assets/diagrams/poeaa-catalog-support.html",
+    "quality_profile": "showcase",
+    "locale": "en"
+  },
+  "layout": { "direction": "down" },
+  "nodes": [
+    { "id": "root", "label": "PoEAA Support", "sublabel": "UI · distribution · state · base" },
+
+    { "id": "web_presentation", "parent": "root", "label": "Web Presentation", "sublabel": "6.6" },
+    { "id": "distribution", "parent": "root", "label": "Distribution", "sublabel": "6.7" },
+    { "id": "offline_concurrency", "parent": "root", "label": "Offline Concurrency", "sublabel": "6.8" },
+    { "id": "session_state", "parent": "root", "label": "Session State", "sublabel": "6.9" },
+    { "id": "base_patterns", "parent": "root", "label": "Base Patterns", "sublabel": "6.10" },
+
+    { "id": "mvc", "parent": "web_presentation", "label": "Model View Controller" },
+    { "id": "page_controller", "parent": "web_presentation", "label": "Page Controller" },
+    { "id": "front_controller", "parent": "web_presentation", "label": "Front Controller" },
+    { "id": "template_view", "parent": "web_presentation", "label": "Template View" },
+    { "id": "transform_view", "parent": "web_presentation", "label": "Transform View" },
+    { "id": "two_step_view", "parent": "web_presentation", "label": "Two-Step View" },
+    { "id": "application_controller", "parent": "web_presentation", "label": "Application Controller" },
+
+    { "id": "remote_facade", "parent": "distribution", "label": "Remote Facade" },
+    { "id": "dto", "parent": "distribution", "label": "Data Transfer Object" },
+
+    { "id": "optimistic_lock", "parent": "offline_concurrency", "label": "Optimistic Offline Lock" },
+    { "id": "pessimistic_lock", "parent": "offline_concurrency", "label": "Pessimistic Offline Lock" },
+    { "id": "coarse_lock", "parent": "offline_concurrency", "label": "Coarse-Grained Lock" },
+    { "id": "implicit_lock", "parent": "offline_concurrency", "label": "Implicit Lock" },
+
+    { "id": "client_session", "parent": "session_state", "label": "Client Session State" },
+    { "id": "server_session", "parent": "session_state", "label": "Server Session State" },
+    { "id": "db_session", "parent": "session_state", "label": "Database Session State" },
+
+    { "id": "gateway", "parent": "base_patterns", "label": "Gateway" },
+    { "id": "service_stub", "parent": "base_patterns", "label": "Service Stub" },
+    { "id": "mapper", "parent": "base_patterns", "label": "Mapper" },
+    { "id": "layer_supertype", "parent": "base_patterns", "label": "Layer Supertype" },
+    { "id": "separated_interface", "parent": "base_patterns", "label": "Separated Interface" },
+    { "id": "registry", "parent": "base_patterns", "label": "Registry" },
+    { "id": "value_object", "parent": "base_patterns", "label": "Value Object" },
+    { "id": "money", "parent": "base_patterns", "label": "Money" },
+    { "id": "special_case", "parent": "base_patterns", "label": "Special Case" },
+    { "id": "plugin", "parent": "base_patterns", "label": "Plugin" },
+    { "id": "record_set", "parent": "base_patterns", "label": "Record Set" }
+  ]
+}

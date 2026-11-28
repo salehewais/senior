@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "c9682e78-893e-41ee-9c88-039e634a9c26",
+  "status": "current",
+  "command": "deliver",
+  "type": "workflow",
+  "input": "/home/asm/senior/FULL/software-engineering-roadmap-v2/.archify/workflow-eip-messaging-20261128-220248/candidate.json",
+  "output": "/home/asm/senior/FULL/software-engineering-roadmap-v2/assets/diagrams/eip-messaging.html",
+  "specification": {
+    "sha256": "d641fd6ffa7f013a6a40db9a9f9c83c661e793c725bad52fd0b8657d9ac38b71",
+    "bytes": 3157
+  },
+  "artifact": {
+    "sha256": "c9ee8d965427ba8cf717a6c4f7cf4a48eaec5697931b16f0aea68e82e35fa3e1",
+    "bytes": 844557
+  }
+}

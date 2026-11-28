@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "4c64661c-1f36-4497-934b-77be9ef0e368",
+  "status": "current",
+  "command": "deliver",
+  "type": "tree",
+  "input": "/home/asm/senior/FULL/software-engineering-roadmap-v2/.archify/tree-poeaa-catalog-core-20261128-223028/candidate.json",
+  "output": "/home/asm/senior/FULL/software-engineering-roadmap-v2/assets/diagrams/poeaa-catalog-core.html",
+  "specification": {
+    "sha256": "a533a9c1e8996292611dac1a116ec4a3122ad0c3def87ec711f52cb4ed06a75d",
+    "bytes": 2714
+  },
+  "artifact": {
+    "sha256": "b0365bab4faeba3b61b67be8dca750cd79008ff7bdc7480afdf869428826baeb",
+    "bytes": 964764
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 2,
+  "diagram_type": "workflow",
+  "meta": {
+    "title": "MVI & Flux / Redux Unidirectional Flow",
+    "output": "assets/diagrams/presentation-mvi-flux.html",
+    "quality_profile": "showcase",
+    "locale": "en"
+  },
+  "lanes": [
+    { "id": "loop", "label": "Unidirectional cycle" }
+  ],
+  "phases": [
+    { "id": "intent_phase", "label": "Intent", "fromCol": 0, "toCol": 0 },
+    { "id": "reduce_phase", "label": "Reduce", "fromCol": 1, "toCol": 1, "variant": "emphasis" },
+    { "id": "state_phase", "label": "State", "fromCol": 2, "toCol": 2 },
+    { "id": "view_phase", "label": "Render", "fromCol": 3, "toCol": 3 }
+  ],
+  "mainPath": ["intent", "reducer", "state", "view"],
+  "nodes": [
+    { "id": "intent", "lane": "loop", "col": 0, "type": "frontend", "label": "Intent / Action", "sublabel": "user or system event" },
+    { "id": "reducer", "lane": "loop", "col": 1, "type": "backend", "label": "Reducer / Processor", "sublabel": "pure transition" },
+    { "id": "state", "lane": "loop", "col": 2, "type": "database", "label": "Immutable State", "sublabel": "single source of truth" },
+    { "id": "view", "lane": "loop", "col": 3, "type": "frontend", "label": "View / UI", "sublabel": "render from state" }
+  ],
+  "edges": [
+    { "id": "dispatch", "from": "intent", "to": "reducer", "label": "dispatch", "variant": "emphasis" },
+    { "id": "produce-state", "from": "reducer", "to": "state", "label": "new state", "variant": "default" },
+    { "id": "render", "from": "state", "to": "view", "label": "subscribe / render", "variant": "default" },
+    { "id": "next-intent", "from": "view", "to": "intent", "label": "next intent", "variant": "dashed", "role": "return", "route": "bottom-channel" }
+  ]
+}

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Athir Learning Guide · Athir Learning Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css">
+  
+</head>
+<body data-page-type="home" data-page-title="Athir Learning Guide">
+  <a class="skip-link" href="#main">تخطّى إلى المحتوى</a>
+  <div class="app">
+    <div data-inject-sidebar>
+      <noscript>
+        <aside class="sidebar">
+          <div class="sidebar-brand"><strong>Athir Learning Guide</strong></div>
+          <p style="padding:1rem;color:#8aa396">فعّل JavaScript للتنقل الكامل، أو افتح <a href="./index.html">index.html</a>.</p>
+        </aside>
+      </noscript>
+    </div>
+    <div class="main-wrap">
+      <div data-inject-topbar></div>
+      <main id="main" class="page-content">
+
+<section class="hero">
+  <p class="lesson-kicker">Odoo 19 · bh_athir_integration</p>
+  <h1>دليل تعلّم تفاعلي لتكامل Athir</h1>
+  <p class="lead">شرح بالمصري الميسّط للمفاهيم، مع الإبقاء على المصطلحات التقنية وأسماء الملفات والأصناف بالإنجليزية — مبني من الكود الفعلي فقط.</p>
+  <div class="hero-actions">
+    <a class="btn btn-primary" href="lessons/01-business-overview.html">ابدأ من الدرس 1</a>
+    <a class="btn btn-secondary" href="checklist.html">قائمة التعلّم</a>
+    <a class="btn btn-secondary" href="glossary.html">القاموس</a>
+    <button type="button" class="btn btn-secondary" data-open-search>بحث سريع (Ctrl+K)</button>
+  </div>
+</section>
+
+<div class="card-grid">
+  <div class="stat-card"><h3>17 درساً</h3><p>من نظرة العمل حتى المراجعة النقدية للمعمارية.</p></div>
+  <div class="stat-card"><h3>من الكود فقط</h3><p>لا اختراع لمسارات غير موجودة — المرتجعات معلَّمة كغير مكتملة.</p></div>
+  <div class="stat-card"><h3>تتبع تقدّمك</h3><p>localStorage للإنجاز والسمة؛ ابحث وصفِّ الدروس.</p></div>
+</div>
+
+<h2 id="how">كيف تستخدم الدليل؟</h2>
+<ol>
+  <li>افتح هذا الملف في المتصفح (<code>index.html</code>).</li>
+  <li>اتبع الدروس بالترتيب؛ علّم كل درس كمكتمل.</li>
+  <li>استخدم الفهارس والقاموس عند الرجوع السريع.</li>
+  <li>للرسوم والتظليل: يُفضّل اتصال إنترنت (CDN).</li>
+</ol>
+
+<div class="callout warn">
+  <p class="callout-title">مهم</p>
+  <p>هذا المجلد تعليمي مستقل تحت <code>bh_athir_learning_guide/</code>. ملفات الـ addon الأصلية لم تُعدَّل لبناء الدليل.</p>
+</div>
+
+<h2 id="map">خريطة سريعة</h2>
+<div class="mermaid">
+flowchart LR
+  A[HTTP Controller] --> B[Facade / Factory]
+  B --> C[Strategy]
+  C --> D[Adapter + Domain]
+  C --> E[Mappers]
+  C --> F[Gateways]
+  F --> G[Odoo Models]
+</div>
+
+<h2 id="lessons">قائمة الدروس</h2>
+<ol id="lesson-index-static">
+  <li><a href="lessons/01-business-overview.html">نظرة عامة على العمل</a></li>
+  <li><a href="lessons/02-architecture-overview.html">نظرة عامة على المعمارية</a></li>
+  <li><a href="lessons/03-http-request-flow.html">مسار تنفيذ طلب HTTP</a></li>
+  <li><a href="lessons/04-adapters-canonical.html">Adapters و Canonical</a></li>
+  <li><a href="lessons/05-application-services.html">طبقة التطبيق</a></li>
+  <li><a href="lessons/06-factory-facade.html">Factory و Facade</a></li>
+  <li><a href="lessons/07-strategy-pattern.html">Strategy</a></li>
+  <li><a href="lessons/08-domain-layer.html">Domain</a></li>
+  <li><a href="lessons/09-gateways.html">Gateways</a></li>
+  <li><a href="lessons/10-mappers.html">Mappers</a></li>
+  <li><a href="lessons/11-custom-odoo-models.html">نماذج Odoo المخصصة</a></li>
+  <li><a href="lessons/12-odoo-orm-concepts.html">Odoo ORM</a></li>
+  <li><a href="lessons/13-authentication-security.html">المصادقة والأمان</a></li>
+  <li><a href="lessons/14-idempotency-transactions.html">Idempotency</a></li>
+  <li><a href="lessons/15-odoo-accounting.html">المحاسبة</a></li>
+  <li><a href="lessons/16-design-patterns.html">أنماط التصميم</a></li>
+  <li><a href="lessons/17-architecture-review.html">مراجعة معمارية نقدية</a></li>
+</ol>
+
+
+
+      </main>
+    </div>
+  </div>
+  <script src="./js/lessons-config.js"></script>
+  <script src="./js/shell.js"></script>
+  <script src="./js/navigation.js"></script>
+  <script src="./js/app.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-python.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-json.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-bash.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+</body>
+</html>

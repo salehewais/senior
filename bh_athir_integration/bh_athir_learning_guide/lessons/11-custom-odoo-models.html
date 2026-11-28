@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>نماذج Odoo المخصصة · Athir Learning Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css">
+  
+</head>
+<body data-lesson-id="11" data-page-type="lesson" data-page-title="نماذج Odoo المخصصة">
+  <a class="skip-link" href="#main">تخطّى إلى المحتوى</a>
+  <div class="app">
+    <div data-inject-sidebar>
+      <noscript>
+        <aside class="sidebar">
+          <div class="sidebar-brand"><strong>Athir Learning Guide</strong></div>
+          <p style="padding:1rem;color:#8aa396">فعّل JavaScript للتنقل الكامل، أو افتح <a href="../index.html">index.html</a>.</p>
+        </aside>
+      </noscript>
+    </div>
+    <div class="main-wrap">
+      <div data-inject-topbar></div>
+      <main id="main" class="lesson">
+
+<header class="lesson-header">
+  <p class="lesson-kicker">الدرس 11 · Custom Models</p>
+  <h1>نماذج Odoo المخصصة</h1>
+  <p class="lesson-meta">ما الذي أضافه الـ addon إلى قاعدة البيانات؟</p>
+</header>
+<nav class="toc" data-toc aria-label="جدول المحتويات"><div class="callout-title">محتويات الدرس</div></nav>
+
+<h2 id="new">نماذج جديدة (_name)</h2>
+<table>
+  <thead><tr><th>النموذج</th><th>الغرض</th></tr></thead>
+  <tbody>
+    <tr><td class="ltr"><code>athir.api.credential</code></td><td>توكنات API (hash فقط) ونطاق شركة اختياري</td></tr>
+    <tr><td class="ltr"><code>athir.external.mapping</code></td><td>ربط external_id → res_model/res_id</td></tr>
+    <tr><td class="ltr"><code>athir.processed.document</code></td><td>Idempotency ledger</td></tr>
+    <tr><td class="ltr"><code>athir.integration.log</code></td><td>سجل تشغيلي للطلبات</td></tr>
+    <tr><td class="ltr"><code>athir.invoice.payment.trace</code></td><td>أثر طرق الدفع على الفاتورة</td></tr>
+  </tbody>
+</table>
+
+<h2 id="inherit">امتدادات (_inherit)</h2>
+<ul>
+  <li><code>account.move</code> / <code>account.move.line</code>: حقول تدقيق Athir + UNIQUE على الفاتورة الخارجية لكل شركة.</li>
+  <li><code>res.partner</code>: <code>athir_mrn</code> و <code>athir_insurance_company_id</code> مع UNIQUE.</li>
+  <li><code>res.company</code> + <code>res.config.settings</code>: سماحية مالية، fallback، تخزين payload، وأعلام مستقبلية.</li>
+</ul>
+
+<h2 id="menu">القوائم</h2>
+<p>من <code>views/athir_menu.xml</code>: جذر <strong>Athir</strong> → Configuration (Credentials, External Mappings) + Integration Logs + Processed Documents.</p>
+
+<div class="quiz">
+  <h3>اختبر فهمك</h3>
+  <p>أين يُخزَّن التوكن الواضح؟</p>
+  <button type="button" class="btn btn-secondary reveal-btn">أظهر الإجابة</button>
+  <div class="answer">لا يُخزَّن. <code>action_generate_token</code> يعرض التوكن مرة واحدة ويحفظ <code>token_hash</code> فقط (SHA-256).</div>
+</div>
+
+
+
+        <div class="complete-row">
+          <input type="checkbox" id="done-11" data-complete-lesson>
+          <label for="done-11">علّمتُ هذا الدرس كمكتمل</label>
+        </div>
+        <nav class="lesson-nav-footer" data-lesson-nav aria-label="التنقل بين الدروس"></nav>
+
+      </main>
+    </div>
+  </div>
+  <script src="../js/lessons-config.js"></script>
+  <script src="../js/shell.js"></script>
+  <script src="../js/navigation.js"></script>
+  <script src="../js/app.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-python.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-json.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-bash.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "21499f8c-4554-497e-a49f-2f552aa226f3",
+  "status": "current",
+  "command": "deliver",
+  "type": "architecture",
+  "input": "/home/asm/senior/FULL/software-engineering-roadmap-v2/.archify/architecture-poeaa-stack-20261128-223028/candidate.json",
+  "output": "/home/asm/senior/FULL/software-engineering-roadmap-v2/assets/diagrams/poeaa-stack.html",
+  "specification": {
+    "sha256": "2464a9f30c1ffa7cd75c4aeb3679fe67d33077f5910aecce058e72d57b78d077",
+    "bytes": 5270
+  },
+  "artifact": {
+    "sha256": "4dd75764875a1be094ebbf89613129fdf898f473fd7678de7b5ce9de99e042f8",
+    "bytes": 956411
+  }
+}

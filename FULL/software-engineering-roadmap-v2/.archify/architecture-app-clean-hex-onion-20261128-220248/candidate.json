@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Clean / Hexagonal / Onion — Ports & Adapters",
+    "locale": "en",
+    "output": "assets/diagrams/app-clean-hex-onion.html",
+    "quality_profile": "showcase",
+    "legend": {
+      "mode": "auto",
+      "entries": {
+        "frontend": { "label": "Inbound adapter" },
+        "backend": { "label": "Domain core" },
+        "cloud": { "label": "Ports (interfaces)" },
+        "database": { "label": "Persistence adapter" },
+        "external": { "label": "External API adapter" }
+      }
+    }
+  },
+  "components": [
+    {
+      "id": "web",
+      "type": "frontend",
+      "label": "Web / UI Adapter",
+      "sublabel": "Framework delivery",
+      "pos": [40, 180],
+      "size": [150, 64]
+    },
+    {
+      "id": "inport",
+      "type": "cloud",
+      "label": "Inbound Ports",
+      "sublabel": "Use cases",
+      "tag": "port",
+      "pos": [250, 180],
+      "size": [150, 64]
+    },
+    {
+      "id": "domain",
+      "type": "backend",
+      "label": "Domain Model",
+      "sublabel": "Entities & rules",
+      "pos": [460, 180],
+      "size": [150, 64]
+    },
+    {
+      "id": "outport",
+      "type": "cloud",
+      "label": "Outbound Ports",
+      "sublabel": "Repos / gateways",
+      "tag": "port",
+      "pos": [670, 180],
+      "size": [160, 64]
+    },
+    {
+      "id": "db",
+      "type": "database",
+      "label": "Persistence Adapter",
+      "sublabel": "DB / storage",
+      "pos": [900, 80],
+      "size": [150, 64]
+    },
+    {
+      "id": "ext",
+      "type": "external",
+      "label": "External API Adapter",
+      "sublabel": "Third-party I/O",
+      "pos": [900, 280],
+      "size": [150, 64]
+    }
+  ],
+  "boundaries": [
+    {
+      "kind": "region",
+      "label": "Core",
+      "wraps": ["domain"]
+    },
+    {
+      "kind": "region",
+      "label": "Outbound Adapters",
+      "wraps": ["db", "ext"]
+    }
+  ],
+  "connections": [
+    {
+      "id": "web-to-inport",
+      "from": "web",
+      "to": "inport",
+      "label": "calls",
+      "variant": "emphasis"
+    },
+    {
+      "id": "inport-to-domain",
+      "from": "inport",
+      "to": "domain",
+      "label": "invokes"
+    },
+    {
+      "id": "domain-to-outport",
+      "from": "domain",
+      "to": "outport",
+      "label": "depends on"
+    },
+    {
+      "id": "outport-to-db",
+      "from": "outport",
+      "to": "db",
+      "label": "implements",
+      "fromSide": "top",
+      "toSide": "left"
+    },
+    {
+      "id": "outport-to-ext",
+      "from": "outport",
+      "to": "ext",
+      "label": "implements",
+      "fromSide": "bottom",
+      "toSide": "left"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "emerald",
+      "title": "Dependency rule",
+      "items": [
+        "Source dependencies point toward the domain",
+        "Adapters implement ports; the core stays framework-free"
+      ]
+    }
+  ]
+}
