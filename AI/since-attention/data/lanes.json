@@ -1,0 +1,244 @@
+{
+ "lanes": [
+  {
+   "id": "positional",
+   "name": "Positions",
+   "color": "--color-fig-embed",
+   "lead": "How a model knows where each token sits in the sequence, from fixed sinusoids to rotary embeddings applied inside attention.",
+   "fields": [
+    "positional",
+    "rope_scaling"
+   ],
+   "headline": {
+    "field": "positional",
+    "variant": "rope",
+    "label": "RoPE share",
+    "show_as": "share",
+    "note": "share of open releases using rotary positions"
+   }
+  },
+  {
+   "id": "attention",
+   "name": "Attention",
+   "color": "--color-fig-attn",
+   "lead": "How each token gathers information from the others, and how the key/value cache that makes this costly has been shrunk.",
+   "fields": [
+    "attention",
+    "attention_mix"
+   ],
+   "headline": {
+    "field": "attention",
+    "variant": "GQA",
+    "label": "grouped-query attention share",
+    "show_as": "share",
+    "note": "share of open releases whose full-attention layers use GQA"
+   }
+  },
+  {
+   "id": "normalization",
+   "name": "Normalization",
+   "color": "--color-fig-norm",
+   "lead": "Where and how activations are rescaled so that deep stacks of layers train stably.",
+   "fields": [
+    "norm",
+    "norm_position",
+    "qk_norm"
+   ],
+   "headline": {
+    "field": "norm",
+    "variant": "rmsnorm",
+    "label": "RMSNorm share",
+    "show_as": "share",
+    "note": "share of open releases using RMSNorm"
+   }
+  },
+  {
+   "id": "ffn",
+   "name": "Feed-forward and MoE",
+   "color": "--color-fig-ffn",
+   "lead": "The per-token feed-forward network, from a plain ReLU MLP to gated units and mixtures of experts that run only a few experts per token.",
+   "fields": [
+    "ffn_gated",
+    "activation",
+    "moe"
+   ],
+   "headline": {
+    "field": "moe",
+    "variant": "true",
+    "label": "mixture-of-experts share",
+    "show_as": "share",
+    "note": "share of open releases whose config names experts"
+   }
+  },
+  {
+   "id": "block",
+   "name": "Block and model shape",
+   "color": "--color-fig-linear",
+   "lead": "How sublayers are arranged inside a block and how blocks stack into a model, including hybrids that mix attention with recurrent or linear-attention layers.",
+   "fields": [
+    "layer_mix"
+   ],
+   "headline": {
+    "field": "layer_mix",
+    "variant": "homogeneous",
+    "label": "hybrid share",
+    "show_as": "inverse",
+    "note": "plotted inversely: hybrid share = (total - count(homogeneous) - count(unknown)) / total, i.e. releases whose layers are not all one kind"
+   }
+  },
+  {
+   "id": "context",
+   "name": "Long context and memory",
+   "color": "--color-lane-context",
+   "lead": "Methods for reading longer inputs than the model was trained on and for carrying memory across them.",
+   "fields": [],
+   "headline": null
+  },
+  {
+   "id": "tokenization",
+   "name": "Tokens and embeddings",
+   "color": "--color-lane-tokenization",
+   "lead": "How text becomes token ids and vectors, from word pieces to byte-level BPE vocabularies.",
+   "fields": [],
+   "headline": null
+  },
+  {
+   "id": "training",
+   "name": "Training recipe",
+   "color": "--color-lane-training",
+   "lead": "The optimizers, schedules, precision and scaling rules used to pretrain a model.",
+   "fields": [],
+   "headline": null
+  },
+  {
+   "id": "kernels",
+   "name": "Kernels and serving",
+   "color": "--color-lane-kernels",
+   "lead": "Kernels and serving systems that run the same maths faster or cheaper, such as fused attention and paged KV caches.",
+   "fields": [],
+   "headline": null
+  },
+  {
+   "id": "posttraining",
+   "name": "Post-training and reasoning",
+   "color": "--color-lane-posttraining",
+   "lead": "What happens after pretraining: instruction tuning, preference optimisation and reinforcement learning for reasoning.",
+   "fields": [],
+   "headline": null
+  },
+  {
+   "id": "multimodal",
+   "name": "Multimodal",
+   "color": "--color-lane-multimodal",
+   "lead": "How images, audio and video are turned into tokens a Transformer reads alongside text.",
+   "fields": [],
+   "headline": null
+  },
+  {
+   "id": "data",
+   "name": "Pretraining data",
+   "color": "--color-lane-data",
+   "lead": "How pretraining corpora are collected, filtered, deduplicated and mixed.",
+   "fields": [],
+   "headline": null
+  }
+ ],
+ "labels": {
+  "attention": {
+   "MHA": "multi-head attention",
+   "MQA": "multi-query attention",
+   "GQA": "grouped-query attention",
+   "MLA": "multi-head latent attention",
+   "unknown": "not stated"
+  },
+  "attention_mix": {
+   "homogeneous": "single attention type",
+   "full": "full attention",
+   "sliding": "sliding-window attention",
+   "chunked": "chunked local attention",
+   "gated_deltanet": "Gated DeltaNet",
+   "kda": "Kimi Delta Attention",
+   "lightning": "lightning attention",
+   "linear": "linear attention",
+   "mamba": "Mamba",
+   "mamba2": "Mamba-2",
+   "block_sparse": "block-sparse attention",
+   "compressed_sparse": "compressed sparse attention",
+   "heavily_compressed": "heavily compressed attention",
+   "ffn_only": "feed-forward only",
+   "unknown": "not stated"
+  },
+  "layer_mix": {
+   "homogeneous": "single layer type",
+   "full": "full attention",
+   "sliding": "sliding-window attention",
+   "chunked": "chunked local attention",
+   "gated_deltanet": "Gated DeltaNet",
+   "kda": "Kimi Delta Attention",
+   "lightning": "lightning attention",
+   "linear": "linear attention",
+   "mamba": "Mamba",
+   "mamba2": "Mamba-2",
+   "block_sparse": "block-sparse attention",
+   "compressed_sparse": "compressed sparse attention",
+   "heavily_compressed": "heavily compressed attention",
+   "ffn_only": "feed-forward only",
+   "unknown": "not stated"
+  },
+  "positional": {
+   "sinusoidal": "sinusoidal",
+   "learned": "learned absolute",
+   "relative-bias": "relative position bias",
+   "alibi": "ALiBi",
+   "rope": "RoPE (rotary)",
+   "nope": "no positional encoding",
+   "nope-mixed": "RoPE in some layers, none in others",
+   "unknown": "not stated"
+  },
+  "rope_scaling": {
+   "none": "no scaling",
+   "linear": "linear interpolation",
+   "yarn": "YaRN",
+   "llama3": "Llama 3 scaling",
+   "proportional": "proportional (partial rotary)",
+   "unknown": "not stated"
+  },
+  "norm": {
+   "layernorm": "LayerNorm",
+   "rmsnorm": "RMSNorm",
+   "unknown": "not stated"
+  },
+  "norm_position": {
+   "post": "post-norm (after the residual add)",
+   "post-sublayer": "post-sublayer norm (inside the residual branch)",
+   "pre": "pre-norm",
+   "sandwich": "sandwich norm (before and after)",
+   "unknown": "not stated"
+  },
+  "qk_norm": {
+   "true": "QK-norm",
+   "false": "no QK-norm",
+   "unknown": "not stated"
+  },
+  "ffn_gated": {
+   "true": "gated (GLU family)",
+   "false": "plain MLP",
+   "unknown": "not stated"
+  },
+  "activation": {
+   "gelu": "GELU",
+   "gelu_tanh": "GELU (tanh approximation)",
+   "relu": "ReLU",
+   "relu2": "squared ReLU",
+   "silu": "SiLU",
+   "swigluoai": "clamped SwiGLU (gpt-oss)",
+   "situ": "SITU (Kimi-K3 activation)",
+   "unknown": "not stated"
+  },
+  "moe": {
+   "true": "mixture of experts",
+   "false": "dense",
+   "unknown": "not stated"
+  }
+ }
+}

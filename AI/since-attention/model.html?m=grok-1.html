@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Models · Since Attention</title>
+<meta name="description" content="Spec sheets for every tracked release: the block drawn from its pinned config.json, each field linked to the commit it was read at, and reported facts for closed models.">
+<script>(function(){var d=document.documentElement;try{var m=localStorage.getItem('te-mode');if(m)d.dataset.mode=m;}catch(e){}})();</script>
+<link rel="preload" href="fonts/cmunrm.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="fonts/stix-two-text-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" src="assets/model-CukxagTh.js"></script>
+  <link rel="modulepreload" href="assets/shell-Cv16GUQ4.js">
+  <link rel="modulepreload" href="assets/data-BKlpDWOp.js">
+  <link rel="modulepreload" href="assets/figure-Cu0TenZv.js">
+  <link rel="modulepreload" href="assets/provenance-Bh33YfuP.js">
+  <link rel="stylesheet" href="assets/shell-T4o0LNhP.css">
+</head>
+<body>
+<header class="nav container">
+  <a class="wordmark" href="index.html" aria-label="Since Attention, home">since<span class="wordmark-sep">/</span>attention</a>
+  <nav aria-label="Site">
+    <a href="lane.html">Parts</a>
+    <a href="model.html" aria-current="page">Models</a>
+    <a href="closed.html">Closed models</a>
+    <a href="trends.html">Trends</a>
+    <a href="data.html">Data</a>
+    <button type="button" class="mode" id="mode" aria-pressed="false" hidden>Blackboard</button>
+  </nav>
+</header>
+
+<main id="top" class="page container model-page">
+  <header class="sheet-head" id="head">
+    <h1>Models</h1>
+    <p class="lead">Every tracked release by year: open ones drawn from a pinned config.json, closed ones from reports.</p>
+  </header>
+  <div id="sheet" hidden></div>
+  <div id="index" class="index">
+    <p class="idx-key">Each row: attention, positions, experts (×count), and “hybrid” when layers mix kinds.</p>
+    <section class="yr-group" aria-labelledby="y-2018">
+  <h2 id="y-2018" class="num">2018</h2>
+  <ul>
+    <li data-kind="ok"><a href="model.html%3Fm=gpt-1.html">GPT-1</a><span class="org">OpenAI</span><span class="sum"><span>MHA</span><span>learned positions</span><span>dense</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=bert.html">BERT</a><span class="org">Google</span><span class="sum"><span>MHA</span><span>learned positions</span><span>dense</span></span></li>
+  </ul>
+</section>
+<section class="yr-group" aria-labelledby="y-2019">
+  <h2 id="y-2019" class="num">2019</h2>
+  <ul>
+    <li data-kind="ok"><a href="model.html%3Fm=gpt-2.html">GPT-2</a><span class="org">OpenAI</span><span class="sum"><span>MHA</span><span>learned positions</span><span>dense</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=roberta.html">RoBERTa</a><span class="org">Meta AI (Facebook AI)</span><span class="sum"><span>MHA</span><span>learned positions</span><span>dense</span></span></li>
+    <li data-kind="closed"><a href="model.html%3Fm=megatron-lm.html">Megatron-LM</a><span class="org">NVIDIA</span><span class="sum"><span class="mark mark-closed">closed: reported only</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=bart.html">BART</a><span class="org">Meta AI (Facebook AI)</span><span class="sum"><span>MHA</span><span>learned positions</span><span>dense</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=t5.html">T5</a><span class="org">Google</span><span class="sum"><span>MHA</span><span>relative bias</span><span>dense</span></span></li>
+  </ul>
+</section>
+<section class="yr-group" aria-labelledby="y-2020">
+  <h2 id="y-2020" class="num">2020</h2>
+  <ul>
+    <li data-kind="closed"><a href="model.html%3Fm=gpt-3.html">GPT-3</a><span class="org">OpenAI</span><span class="sum"><span class="mark mark-closed">closed: reported only</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=mt5.html">mT5</a><span class="org">Google</span><span class="sum"><span>MHA</span><span>relative bias</span><span>dense</span></span></li>
+  </ul>
+</section>
+<section class="yr-group" aria-labelledby="y-2021">
+  <h2 id="y-2021" class="num">2021</h2>
+  <ul>
+    <li data-kind="ok"><a href="model.html%3Fm=switch-transformer.html">Switch Transformer</a><span class="org">Google</span><span class="sum"><span>MHA</span><span>relative bias</span><span>MoE ×2,048</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=gpt-j.html">GPT-J</a><span class="org">EleutherAI</span><span class="sum"><span>MHA</span><span>RoPE</span><span>dense</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=deberta-v3.html">DeBERTa-V3</a><span class="org">Microsoft</span><span class="sum"><span>MHA</span><span>relative bias</span><span>dense</span></span></li>
+    <li data-kind="closed"><a href="model.html%3Fm=gopher.html">Gopher</a><span class="org">DeepMind</span><span class="sum"><span class="mark mark-closed">closed: reported only</span></span></li>
+  </ul>
+</section>
+<section class="yr-group" aria-labelledby="y-2022">
+  <h2 id="y-2022" class="num">2022</h2>
+  <ul>
+    <li data-kind="closed"><a href="model.html%3Fm=mt-nlg.html">Megatron-Turing NLG 530B</a><span class="org">Microsoft, NVIDIA</span><span class="sum"><span class="mark mark-closed">closed: reported only</span></span></li>
+    <li data-kind="closed"><a href="model.html%3Fm=chinchilla.html">Chinchilla</a><span class="org">DeepMind</span><span class="sum"><span class="mark mark-closed">closed: reported only</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=gpt-neox-20b.html">GPT-NeoX-20B</a><span class="org">EleutherAI</span><span class="sum"><span>MHA</span><span>RoPE</span><span>dense</span></span></li>
+    <li data-kind="closed"><a href="model.html%3Fm=palm.html">PaLM</a><span class="org">Google</span><span class="sum"><span class="mark mark-closed">closed: reported only</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=opt.html">OPT</a><span class="org">Meta</span><span class="sum"><span>MHA</span><span>learned positions</span><span>dense</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=bloom.html">BLOOM</a><span class="org">BigScience</span><span class="sum"><span>MHA</span><span>ALiBi</span><span>dense</span></span></li>
+  </ul>
+</section>
+<section class="yr-group" aria-labelledby="y-2023">
+  <h2 id="y-2023" class="num">2023</h2>
+  <ul>
+    <li data-kind="closed"><a href="model.html%3Fm=gpt-4.html">GPT-4</a><span class="org">OpenAI</span><span class="sum"><span class="mark mark-closed">closed: reported only</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=pythia.html">Pythia</a><span class="org">EleutherAI</span><span class="sum"><span>MHA</span><span>RoPE</span><span>dense</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=falcon-40b.html">Falcon (40B/180B)</a><span class="org">TII</span><span class="sum"><span>GQA</span><span>RoPE</span><span>dense</span></span></li>
+    <li data-kind="missing"><a href="model.html%3Fm=mpt-7b.html">MPT</a><span class="org">MosaicML</span><span class="sum"><span class="mark mark-missing">not fetched: missing</span></span></li>
+    <li data-kind="closed"><a href="model.html%3Fm=palm-2.html">PaLM 2</a><span class="org">Google</span><span class="sum"><span class="mark mark-closed">closed: reported only</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=phi-1.html">Phi-1</a><span class="org">Microsoft</span><span class="sum"><span>MHA</span><span>RoPE</span><span>dense</span></span></li>
+    <li data-kind="closed"><a href="model.html%3Fm=claude-2.html">Claude 2</a><span class="org">Anthropic</span><span class="sum"><span class="mark mark-closed">closed: reported only</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=llama-2.html">Llama 2</a><span class="org">Meta</span><span class="sum"><span>GQA</span><span>RoPE</span><span>dense</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=qwen-1.html">Qwen</a><span class="org">Alibaba</span><span class="sum"><span>MHA</span><span>RoPE</span><span>dense</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=mistral-7b.html">Mistral 7B</a><span class="org">Mistral AI</span><span class="sum"><span>GQA</span><span>RoPE</span><span>dense</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=deepseek-llm.html">DeepSeek LLM</a><span class="org">DeepSeek</span><span class="sum"><span>GQA</span><span>RoPE</span><span>dense</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=yi.html">Yi</a><span class="org">01.AI</span><span class="sum"><span>GQA</span><span>RoPE</span><span>dense</span></span></li>
+    <li data-kind="closed"><a href="model.html%3Fm=gemini-1.html">Gemini 1.0</a><span class="org">Google DeepMind</span><span class="sum"><span class="mark mark-closed">closed: reported only</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=mixtral-8x7b.html">Mixtral 8x7B</a><span class="org">Mistral AI</span><span class="sum"><span>GQA</span><span>RoPE</span><span>MoE ×8</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=phi-2.html">Phi-2</a><span class="org">Microsoft</span><span class="sum"><span>MHA</span><span>RoPE</span><span>dense</span></span></li>
+  </ul>
+</section>
+<section class="yr-group" aria-labelledby="y-2024">
+  <h2 id="y-2024" class="num">2024</h2>
+  <ul>
+    <li data-kind="ok"><a href="model.html%3Fm=deepseekmoe.html">DeepSeekMoE</a><span class="org">DeepSeek</span><span class="sum"><span>MHA</span><span>RoPE</span><span>MoE ×64</span></span></li>
+    <li data-kind="closed"><a href="model.html%3Fm=gemini-1-5.html">Gemini 1.5</a><span class="org">Google DeepMind</span><span class="sum"><span class="mark mark-closed">closed: reported only</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=gemma-1.html">Gemma</a><span class="org">Google DeepMind</span><span class="sum"><span>MHA</span><span>RoPE</span><span>dense</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=olmo-1.html">OLMo</a><span class="org">AI2</span><span class="sum"><span>MHA</span><span>RoPE</span><span>dense</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=qwen-1-5.html">Qwen1.5</a><span class="org">Alibaba</span><span class="sum"><span>MHA</span><span>RoPE</span><span>dense</span></span></li>
+    <li data-kind="closed"><a href="model.html%3Fm=claude-3.html">Claude 3</a><span class="org">Anthropic</span><span class="sum"><span class="mark mark-closed">closed: reported only</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=command-r.html">Command R</a><span class="org">Cohere</span><span class="sum"><span>MHA</span><span>RoPE</span><span>dense</span></span></li>
+    <li data-kind="missing"><a href="model.html%3Fm=dbrx.html">DBRX</a><span class="org">Databricks</span><span class="sum"><span class="mark mark-missing">not fetched: missing</span></span></li>
+    <li data-kind="missing"><a href="model.html%3Fm=grok-1.html">Grok-1</a><span class="org">xAI</span><span class="sum"><span class="mark mark-missing">not fetched: missing</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=jamba.html">Jamba</a><span class="org">AI21 Labs</span><span class="sum"><span>GQA</span><span>NoPE</span><span>MoE ×16</span><span>hybrid</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=llama-3.html">Llama 3</a><span class="org">Meta</span><span class="sum"><span>GQA</span><span>RoPE</span><span>dense</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=mixtral-8x22b.html">Mixtral 8x22B</a><span class="org">Mistral AI</span><span class="sum"><span>GQA</span><span>RoPE</span><span>MoE ×8</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=phi-3.html">Phi-3</a><span class="org">Microsoft</span><span class="sum"><span>MHA</span><span>RoPE</span><span>dense</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=deepseek-v2.html">DeepSeek-V2</a><span class="org">DeepSeek</span><span class="sum"><span>MLA</span><span>RoPE</span><span>MoE ×160</span></span></li>
+    <li data-kind="closed"><a href="model.html%3Fm=gpt-4o.html">GPT-4o</a><span class="org">OpenAI</span><span class="sum"><span class="mark mark-closed">closed: reported only</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=gemma-2.html">Gemma 2</a><span class="org">Google DeepMind</span><span class="sum"><span>GQA</span><span>RoPE</span><span>dense</span><span>hybrid</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=glm-4.html">GLM-4 / ChatGLM</a><span class="org">Zhipu AI</span><span class="sum"><span>GQA</span><span>RoPE</span><span>dense</span></span></li>
+    <li data-kind="missing"><a href="model.html%3Fm=nemotron-4-340b.html">Nemotron-4 340B</a><span class="org">NVIDIA</span><span class="sum"><span class="mark mark-missing">not fetched: missing</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=qwen-2.html">Qwen2</a><span class="org">Alibaba</span><span class="sum"><span>GQA</span><span>RoPE</span><span>dense</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=llama-3-1.html">Llama 3.1</a><span class="org">Meta</span><span class="sum"><span>GQA</span><span>RoPE</span><span>dense</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=mistral-large-2.html">Mistral Large 2</a><span class="org">Mistral AI</span><span class="sum"><span>GQA</span><span>RoPE</span><span>dense</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=jamba-1-5.html">Jamba 1.5</a><span class="org">AI21 Labs</span><span class="sum"><span>GQA</span><span>NoPE</span><span>MoE ×16</span><span>hybrid</span></span></li>
+    <li data-kind="closed"><a href="model.html%3Fm=o1.html">OpenAI o1</a><span class="org">OpenAI</span><span class="sum"><span class="mark mark-closed">closed: reported only</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=qwen-2-5.html">Qwen2.5</a><span class="org">Alibaba</span><span class="sum"><span>GQA</span><span>RoPE</span><span>dense</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=granite-3.html">Granite 3.0</a><span class="org">IBM</span><span class="sum"><span>GQA</span><span>RoPE</span><span>dense</span></span></li>
+    <li data-kind="missing"><a href="model.html%3Fm=hunyuan-large.html">Hunyuan-Large</a><span class="org">Tencent</span><span class="sum"><span class="mark mark-missing">not fetched: missing</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=olmo-2.html">OLMo 2</a><span class="org">AI2</span><span class="sum"><span>MHA</span><span>RoPE</span><span>dense</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=deepseek-v3.html">DeepSeek-V3</a><span class="org">DeepSeek</span><span class="sum"><span>MLA</span><span>RoPE</span><span>MoE ×256</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=modernbert.html">ModernBERT</a><span class="org">Answer.AI, LightOn</span><span class="sum"><span>MHA</span><span>RoPE</span><span>dense</span><span>hybrid</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=phi-4.html">Phi-4</a><span class="org">Microsoft</span><span class="sum"><span>GQA</span><span>RoPE</span><span>dense</span></span></li>
+  </ul>
+</section>
+<section class="yr-group" aria-labelledby="y-2025">
+  <h2 id="y-2025" class="num">2025</h2>
+  <ul>
+    <li data-kind="ok"><a href="model.html%3Fm=minimax-01.html">MiniMax-01</a><span class="org">MiniMax</span><span class="sum"><span>GQA</span><span>RoPE</span><span>MoE ×32</span><span>hybrid</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=command-a.html">Command A</a><span class="org">Cohere</span><span class="sum"><span>GQA</span><span>RoPE + NoPE</span><span>dense</span><span>hybrid</span></span></li>
+    <li data-kind="closed"><a href="model.html%3Fm=gemini-2-5.html">Gemini 2.5</a><span class="org">Google DeepMind</span><span class="sum"><span class="mark mark-closed">closed: reported only</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=gemma-3.html">Gemma 3</a><span class="org">Google DeepMind</span><span class="sum"><span>GQA</span><span>RoPE</span><span>dense</span><span>hybrid</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=llama-4.html">Llama 4</a><span class="org">Meta</span><span class="sum"><span>GQA</span><span>RoPE + NoPE</span><span>MoE ×128</span><span>hybrid</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=qwen-3.html">Qwen3</a><span class="org">Alibaba</span><span class="sum"><span>GQA</span><span>RoPE</span><span>MoE ×128</span></span></li>
+    <li data-kind="closed"><a href="model.html%3Fm=claude-4.html">Claude 4</a><span class="org">Anthropic</span><span class="sum"><span class="mark mark-closed">closed: reported only</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=falcon-h1.html">Falcon-H1</a><span class="org">TII</span><span class="sum"><span>GQA</span><span>RoPE</span><span>dense</span><span>hybrid</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=ernie-4-5.html">ERNIE 4.5</a><span class="org">Baidu</span><span class="sum"><span>GQA</span><span>RoPE</span><span>MoE ×64</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=gemma-3n.html">Gemma 3n</a><span class="org">Google DeepMind</span><span class="sum"><span>GQA</span><span>RoPE</span><span>dense</span><span>hybrid</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=minimax-m1.html">MiniMax-M1</a><span class="org">MiniMax</span><span class="sum"><span>GQA</span><span>RoPE</span><span>MoE ×32</span><span>hybrid</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=glm-4-5.html">GLM-4.5</a><span class="org">Zhipu AI (Z.ai)</span><span class="sum"><span>GQA</span><span>RoPE</span><span>MoE ×160</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=kimi-k2.html">Kimi K2</a><span class="org">Moonshot AI</span><span class="sum"><span>MLA</span><span>RoPE</span><span>MoE ×384</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=smollm3.html">SmolLM3</a><span class="org">Hugging Face</span><span class="sum"><span>GQA</span><span>RoPE + NoPE</span><span>dense</span></span></li>
+    <li data-kind="closed"><a href="model.html%3Fm=gpt-5.html">GPT-5</a><span class="org">OpenAI</span><span class="sum"><span class="mark mark-closed">closed: reported only</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=gpt-oss.html">gpt-oss</a><span class="org">OpenAI</span><span class="sum"><span>GQA</span><span>RoPE</span><span>MoE ×128</span><span>hybrid</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=grok-2.html">Grok 2 (open weights)</a><span class="org">xAI</span><span class="sum"><span>GQA</span><span>RoPE</span><span>MoE ×8</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=longcat-flash.html">LongCat-Flash</a><span class="org">Meituan</span><span class="sum"><span>MLA</span><span>RoPE</span><span>MoE ×768</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=qwen3-next.html">Qwen3-Next</a><span class="org">Alibaba</span><span class="sum"><span>GQA</span><span>RoPE</span><span>MoE ×512</span><span>hybrid</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=qwen3-vl.html">Qwen3-VL</a><span class="org">Alibaba</span><span class="sum"><span>GQA</span><span>RoPE</span><span>MoE ×128</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=granite-4.html">Granite 4.0</a><span class="org">IBM</span><span class="sum"><span>GQA</span><span>NoPE</span><span>MoE ×72</span><span>hybrid</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=kimi-linear.html">Kimi Linear</a><span class="org">Moonshot AI</span><span class="sum"><span>MLA</span><span>NoPE</span><span>MoE ×256</span><span>hybrid</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=minimax-m2.html">MiniMax-M2</a><span class="org">MiniMax</span><span class="sum"><span>GQA</span><span>RoPE</span><span>MoE ×256</span></span></li>
+    <li data-kind="closed"><a href="model.html%3Fm=gemini-3.html">Gemini 3</a><span class="org">Google DeepMind</span><span class="sum"><span class="mark mark-closed">closed: reported only</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=olmo-3.html">Olmo 3</a><span class="org">AI2</span><span class="sum"><span>GQA</span><span>RoPE</span><span>dense</span><span>hybrid</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=deepseek-v3-2.html">DeepSeek-V3.2</a><span class="org">DeepSeek</span><span class="sum"><span>MLA</span><span>RoPE</span><span>MoE ×256</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=mimo-v2-flash.html">MiMo-V2-Flash</a><span class="org">Xiaomi</span><span class="sum"><span>GQA</span><span>RoPE</span><span>MoE ×256</span><span>hybrid</span></span></li>
+    <li data-kind="missing"><a href="model.html%3Fm=mistral-large-3.html">Mistral Large 3</a><span class="org">Mistral AI</span><span class="sum"><span class="mark mark-missing">not fetched: missing</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=nemotron-3.html">Nemotron 3 (Nano / Super)</a><span class="org">NVIDIA</span><span class="sum"><span>GQA</span><span>NoPE</span><span>MoE ×128</span><span>hybrid</span></span></li>
+  </ul>
+</section>
+<section class="yr-group" aria-labelledby="y-2026">
+  <h2 id="y-2026" class="num">2026</h2>
+  <ul>
+    <li data-kind="ok"><a href="model.html%3Fm=kimi-k2-5.html">Kimi K2.5</a><span class="org">Moonshot AI</span><span class="sum"><span>MLA</span><span>RoPE</span><span>MoE ×384</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=olmo-hybrid.html">Olmo Hybrid</a><span class="org">AI2</span><span class="sum"><span>MHA</span><span>NoPE</span><span>dense</span><span>hybrid</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=glm-5.html">GLM-5</a><span class="org">Zhipu AI (Z.ai)</span><span class="sum"><span>MLA</span><span>RoPE</span><span>MoE ×256</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=qwen-3-5.html">Qwen3.5</a><span class="org">Alibaba</span><span class="sum"><span>GQA</span><span>RoPE</span><span>MoE ×512</span><span>hybrid</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=step-3-5-flash.html">Step 3.5 Flash</a><span class="org">StepFun</span><span class="sum"><span>GQA</span><span>RoPE</span><span>MoE ×288</span><span>hybrid</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=deepseek-v4.html">DeepSeek-V4</a><span class="org">DeepSeek</span><span class="sum"><span>MQA</span><span>RoPE</span><span>MoE ×384</span><span>hybrid</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=gemma-4.html">Gemma 4</a><span class="org">Google DeepMind</span><span class="sum"><span>GQA</span><span>RoPE</span><span>dense</span><span>hybrid</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=ling-2-6.html">Ling 2.6</a><span class="org">Ant Group (inclusionAI)</span><span class="sum"><span>MLA</span><span>RoPE</span><span>MoE ×256</span><span>hybrid</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=command-a-plus.html">Command A+</a><span class="org">Cohere</span><span class="sum"><span>GQA</span><span>RoPE + NoPE</span><span>MoE ×128</span><span>hybrid</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=minimax-m3.html">MiniMax-M3</a><span class="org">MiniMax</span><span class="sum"><span>GQA</span><span>RoPE</span><span>MoE ×128</span><span>hybrid</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=hy3.html">Hy3 (Hunyuan 3)</a><span class="org">Tencent</span><span class="sum"><span>GQA</span><span>RoPE</span><span>MoE ×192</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=kimi-k3.html">Kimi K3</a><span class="org">Moonshot AI</span><span class="sum"><span>MLA</span><span>NoPE</span><span>MoE ×896</span><span>hybrid</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=qwen-3-8.html">Qwen3.8</a><span class="org">Alibaba</span><span class="sum"><span>GQA</span><span>RoPE</span><span>MoE ×512</span><span>hybrid</span></span></li>
+    <li data-kind="ok"><a href="model.html%3Fm=mistral-large-4.html">Mistral Large 4</a><span class="org">Mistral AI</span><span class="sum"><span>MLA</span><span>RoPE + NoPE</span><span>MoE ×128</span></span></li>
+  </ul>
+</section>
+  </div>
+  <noscript><p class="noscript-l">A single spec sheet and the compare view need JavaScript. Each link above still names the model, its maker and its architecture in one line.</p></noscript>
+</main>
+
+<footer class="foot container"><p>Built 2026-11-29 from 931 papers and 83 model configs read at pinned commits (89 open releases tracked; 0 gated, 6 missing). Data commit 00ed15d. <a href="fonts/OFL.txt">Font licences</a>.</p></footer>
+</body>
+</html>

@@ -1,0 +1,1870 @@
+{
+ "as_of": "2026-09",
+ "windows": {
+  "now": {
+   "from": "2025-10",
+   "to": "2026-09"
+  },
+  "before": {
+   "from": "2024-10",
+   "to": "2025-09"
+  }
+ },
+ "n_releases": {
+  "now": 21,
+  "before": 21
+ },
+ "min_n": 5,
+ "lanes": {
+  "attention": {
+   "fields": {
+    "attention": {
+     "variants": [
+      {
+       "variant": "GQA",
+       "share_now": 0.5714,
+       "share_before": 0.8095,
+       "n_now": 12,
+       "n_before": 17,
+       "delta": -0.2381
+      },
+      {
+       "variant": "MHA",
+       "share_now": 0.0476,
+       "share_before": 0.0476,
+       "n_now": 1,
+       "n_before": 1,
+       "delta": 0.0
+      },
+      {
+       "variant": "MLA",
+       "share_now": 0.3333,
+       "share_before": 0.1429,
+       "n_now": 7,
+       "n_before": 3,
+       "delta": 0.1904
+      },
+      {
+       "variant": "MQA",
+       "share_now": 0.0476,
+       "share_before": 0.0,
+       "n_now": 1,
+       "n_before": 0,
+       "delta": 0.0476
+      }
+     ],
+     "rising": [],
+     "fading": [
+      {
+       "variant": "GQA",
+       "share_now": 0.5714,
+       "share_before": 0.8095,
+       "n_now": 12,
+       "n_before": 17,
+       "delta": -0.2381
+      }
+     ],
+     "thin": [
+      {
+       "variant": "MHA",
+       "n_now": 1,
+       "n_before": 1
+      },
+      {
+       "variant": "MLA",
+       "n_now": 7,
+       "n_before": 3
+      },
+      {
+       "variant": "MQA",
+       "n_now": 1,
+       "n_before": 0
+      }
+     ],
+     "unknown": [],
+     "duplicate_of": null
+    },
+    "attention_mix": {
+     "variants": [
+      {
+       "variant": "block_sparse",
+       "share_now": 0.0476,
+       "share_before": 0.0,
+       "n_now": 1,
+       "n_before": 0,
+       "delta": 0.0476
+      },
+      {
+       "variant": "chunked",
+       "share_now": 0.0,
+       "share_before": 0.0476,
+       "n_now": 0,
+       "n_before": 1,
+       "delta": -0.0476
+      },
+      {
+       "variant": "compressed_sparse",
+       "share_now": 0.0476,
+       "share_before": 0.0,
+       "n_now": 1,
+       "n_before": 0,
+       "delta": 0.0476
+      },
+      {
+       "variant": "full",
+       "share_now": 0.6667,
+       "share_before": 0.4286,
+       "n_now": 14,
+       "n_before": 9,
+       "delta": 0.2381
+      },
+      {
+       "variant": "gated_deltanet",
+       "share_now": 0.1429,
+       "share_before": 0.0476,
+       "n_now": 3,
+       "n_before": 1,
+       "delta": 0.0953
+      },
+      {
+       "variant": "heavily_compressed",
+       "share_now": 0.0476,
+       "share_before": 0.0,
+       "n_now": 1,
+       "n_before": 0,
+       "delta": 0.0476
+      },
+      {
+       "variant": "homogeneous",
+       "share_now": 0.2857,
+       "share_before": 0.5714,
+       "n_now": 6,
+       "n_before": 12,
+       "delta": -0.2857
+      },
+      {
+       "variant": "kda",
+       "share_now": 0.0952,
+       "share_before": 0.0,
+       "n_now": 2,
+       "n_before": 0,
+       "delta": 0.0952
+      },
+      {
+       "variant": "lightning",
+       "share_now": 0.0,
+       "share_before": 0.0952,
+       "n_now": 0,
+       "n_before": 2,
+       "delta": -0.0952
+      },
+      {
+       "variant": "linear",
+       "share_now": 0.0476,
+       "share_before": 0.0,
+       "n_now": 1,
+       "n_before": 0,
+       "delta": 0.0476
+      },
+      {
+       "variant": "mamba2",
+       "share_now": 0.0952,
+       "share_before": 0.0476,
+       "n_now": 2,
+       "n_before": 1,
+       "delta": 0.0476
+      },
+      {
+       "variant": "sliding",
+       "share_now": 0.2381,
+       "share_before": 0.1905,
+       "n_now": 5,
+       "n_before": 4,
+       "delta": 0.0476
+      }
+     ],
+     "rising": [
+      {
+       "variant": "full",
+       "share_now": 0.6667,
+       "share_before": 0.4286,
+       "n_now": 14,
+       "n_before": 9,
+       "delta": 0.2381
+      }
+     ],
+     "fading": [
+      {
+       "variant": "homogeneous",
+       "share_now": 0.2857,
+       "share_before": 0.5714,
+       "n_now": 6,
+       "n_before": 12,
+       "delta": -0.2857
+      }
+     ],
+     "thin": [
+      {
+       "variant": "block_sparse",
+       "n_now": 1,
+       "n_before": 0
+      },
+      {
+       "variant": "chunked",
+       "n_now": 0,
+       "n_before": 1
+      },
+      {
+       "variant": "compressed_sparse",
+       "n_now": 1,
+       "n_before": 0
+      },
+      {
+       "variant": "gated_deltanet",
+       "n_now": 3,
+       "n_before": 1
+      },
+      {
+       "variant": "heavily_compressed",
+       "n_now": 1,
+       "n_before": 0
+      },
+      {
+       "variant": "kda",
+       "n_now": 2,
+       "n_before": 0
+      },
+      {
+       "variant": "lightning",
+       "n_now": 0,
+       "n_before": 2
+      },
+      {
+       "variant": "linear",
+       "n_now": 1,
+       "n_before": 0
+      },
+      {
+       "variant": "mamba2",
+       "n_now": 2,
+       "n_before": 1
+      },
+      {
+       "variant": "sliding",
+       "n_now": 5,
+       "n_before": 4
+      }
+     ],
+     "unknown": [],
+     "duplicate_of": null
+    }
+   },
+   "papers": {
+    "n_now": 9,
+    "n_before": 31,
+    "newest": [
+     {
+      "id": "multi-layer-indexer",
+      "name": "Multi-layer indexer for DSA",
+      "date": "2026-11",
+      "source": "2611.03768",
+      "verified": true
+     },
+     {
+      "id": "gemma-4",
+      "name": "Gemma 4 KV-cache design",
+      "date": "2026-07",
+      "source": "2607.02770",
+      "verified": true
+     },
+     {
+      "id": "minimax-sparse-attention",
+      "name": "MiniMax Sparse Attention (MSA)",
+      "date": "2026-06",
+      "source": "2606.13392",
+      "verified": true
+     },
+     {
+      "id": "deepseek-v4-csa-hca",
+      "name": "Compressed sparse + heavily compressed attention (DeepSeek-V4)",
+      "date": "2026-04",
+      "source": "2606.19348",
+      "verified": true
+     },
+     {
+      "id": "step-3-5-flash",
+      "name": "Step 3.5 Flash hybrid attention",
+      "date": "2026-02",
+      "source": "2602.10604",
+      "verified": true
+     },
+     {
+      "id": "hysparse",
+      "name": "HySparse (oracle selection from full layers)",
+      "date": "2026-02",
+      "source": "2602.03560",
+      "verified": true
+     },
+     {
+      "id": "glm-5",
+      "name": "GLM-5 (DSA on MLA)",
+      "date": "2026-02",
+      "source": "2602.15763",
+      "verified": true
+     },
+     {
+      "id": "gated-sparse-attention",
+      "name": "Gated sparse attention",
+      "date": "2026-01",
+      "source": "2601.15305",
+      "verified": true
+     },
+     {
+      "id": "dsa",
+      "name": "DeepSeek sparse attention (lightning indexer)",
+      "date": "2025-12",
+      "source": "2512.02556",
+      "verified": true
+     },
+     {
+      "id": "kimi-linear",
+      "name": "Kimi Delta Attention hybrid",
+      "date": "2025-10",
+      "source": "2510.26692",
+      "verified": true
+     }
+    ]
+   }
+  },
+  "positional": {
+   "fields": {
+    "positional": {
+     "variants": [
+      {
+       "variant": "nope",
+       "share_now": 0.2381,
+       "share_before": 0.0,
+       "n_now": 5,
+       "n_before": 0,
+       "delta": 0.2381
+      },
+      {
+       "variant": "nope-mixed",
+       "share_now": 0.0952,
+       "share_before": 0.1429,
+       "n_now": 2,
+       "n_before": 3,
+       "delta": -0.0477
+      },
+      {
+       "variant": "rope",
+       "share_now": 0.6667,
+       "share_before": 0.8571,
+       "n_now": 14,
+       "n_before": 18,
+       "delta": -0.1904
+      }
+     ],
+     "rising": [],
+     "fading": [
+      {
+       "variant": "rope",
+       "share_now": 0.6667,
+       "share_before": 0.8571,
+       "n_now": 14,
+       "n_before": 18,
+       "delta": -0.1904
+      }
+     ],
+     "thin": [
+      {
+       "variant": "nope",
+       "n_now": 5,
+       "n_before": 0
+      },
+      {
+       "variant": "nope-mixed",
+       "n_now": 2,
+       "n_before": 3
+      }
+     ],
+     "unknown": [],
+     "duplicate_of": null
+    },
+    "rope_scaling": {
+     "variants": [
+      {
+       "variant": "linear",
+       "share_now": 0.0,
+       "share_before": 0.0476,
+       "n_now": 0,
+       "n_before": 1,
+       "delta": -0.0476
+      },
+      {
+       "variant": "llama3",
+       "share_now": 0.0476,
+       "share_before": 0.0,
+       "n_now": 1,
+       "n_before": 0,
+       "delta": 0.0476
+      },
+      {
+       "variant": "none",
+       "share_now": 0.6667,
+       "share_before": 0.7619,
+       "n_now": 14,
+       "n_before": 16,
+       "delta": -0.0952
+      },
+      {
+       "variant": "proportional",
+       "share_now": 0.0476,
+       "share_before": 0.0,
+       "n_now": 1,
+       "n_before": 0,
+       "delta": 0.0476
+      },
+      {
+       "variant": "unknown",
+       "share_now": 0.0,
+       "share_before": 0.0476,
+       "n_now": 0,
+       "n_before": 1,
+       "delta": -0.0476
+      },
+      {
+       "variant": "yarn",
+       "share_now": 0.2381,
+       "share_before": 0.1429,
+       "n_now": 5,
+       "n_before": 3,
+       "delta": 0.0952
+      }
+     ],
+     "rising": [],
+     "fading": [
+      {
+       "variant": "none",
+       "share_now": 0.6667,
+       "share_before": 0.7619,
+       "n_now": 14,
+       "n_before": 16,
+       "delta": -0.0952
+      }
+     ],
+     "thin": [
+      {
+       "variant": "linear",
+       "n_now": 0,
+       "n_before": 1
+      },
+      {
+       "variant": "llama3",
+       "n_now": 1,
+       "n_before": 0
+      },
+      {
+       "variant": "proportional",
+       "n_now": 1,
+       "n_before": 0
+      },
+      {
+       "variant": "yarn",
+       "n_now": 5,
+       "n_before": 3
+      }
+     ],
+     "unknown": [
+      {
+       "n_now": 0,
+       "n_before": 1,
+       "share_now": 0.0,
+       "share_before": 0.0476
+      }
+     ],
+     "duplicate_of": null
+    }
+   },
+   "papers": {
+    "n_now": 7,
+    "n_before": 8,
+    "newest": [
+     {
+      "id": "randomized-yarn",
+      "name": "Randomized YaRN",
+      "date": "2026-06",
+      "source": "2606.23687",
+      "verified": true
+     },
+     {
+      "id": "rope-phase-modulation",
+      "name": "RoPE as phase modulation (base feasibility bounds)",
+      "date": "2026-02",
+      "source": "2602.10959",
+      "verified": true
+     },
+     {
+      "id": "frayed-rope",
+      "name": "Frayed RoPE",
+      "date": "2026-02",
+      "source": "2603.18017",
+      "verified": true
+     },
+     {
+      "id": "clipped-rope",
+      "name": "Clipped RoPE (CoPE 2026)",
+      "date": "2026-02",
+      "source": "2602.05258",
+      "verified": true
+     },
+     {
+      "id": "mrrope",
+      "name": "MrRoPE",
+      "date": "2026-01",
+      "source": "2601.22181",
+      "verified": true
+     },
+     {
+      "id": "interleaved-mrope",
+      "name": "Interleaved MRoPE (Qwen3-VL)",
+      "date": "2025-11",
+      "source": "2511.21631",
+      "verified": true
+     },
+     {
+      "id": "dope",
+      "name": "DoPE (denoising positional encoding)",
+      "date": "2025-11",
+      "source": "2511.09146",
+      "verified": true
+     },
+     {
+      "id": "path-attention",
+      "name": "PaTH attention",
+      "date": "2025-05",
+      "source": "2505.16381",
+      "verified": true
+     },
+     {
+      "id": "irope",
+      "name": "iRoPE (interleaved NoPE global layers)",
+      "date": "2025-04",
+      "source": "https://ai.meta.com/blog/llama-4-multimodal-intelligence/",
+      "verified": true
+     },
+     {
+      "id": "videorope",
+      "name": "VideoRoPE",
+      "date": "2025-02",
+      "source": "2502.05173",
+      "verified": true
+     }
+    ]
+   }
+  },
+  "normalization": {
+   "fields": {
+    "norm": {
+     "variants": [
+      {
+       "variant": "layernorm",
+       "share_now": 0.0476,
+       "share_before": 0.0476,
+       "n_now": 1,
+       "n_before": 1,
+       "delta": 0.0
+      },
+      {
+       "variant": "rmsnorm",
+       "share_now": 0.9524,
+       "share_before": 0.9524,
+       "n_now": 20,
+       "n_before": 20,
+       "delta": 0.0
+      }
+     ],
+     "rising": [],
+     "fading": [],
+     "thin": [
+      {
+       "variant": "layernorm",
+       "n_now": 1,
+       "n_before": 1
+      }
+     ],
+     "unknown": [],
+     "duplicate_of": null
+    },
+    "norm_position": {
+     "variants": [
+      {
+       "variant": "post",
+       "share_now": 0.0,
+       "share_before": 0.0952,
+       "n_now": 0,
+       "n_before": 2,
+       "delta": -0.0952
+      },
+      {
+       "variant": "post-sublayer",
+       "share_now": 0.0952,
+       "share_before": 0.0476,
+       "n_now": 2,
+       "n_before": 1,
+       "delta": 0.0476
+      },
+      {
+       "variant": "pre",
+       "share_now": 0.8571,
+       "share_before": 0.7143,
+       "n_now": 18,
+       "n_before": 15,
+       "delta": 0.1428
+      },
+      {
+       "variant": "sandwich",
+       "share_now": 0.0476,
+       "share_before": 0.0952,
+       "n_now": 1,
+       "n_before": 2,
+       "delta": -0.0476
+      },
+      {
+       "variant": "unknown",
+       "share_now": 0.0,
+       "share_before": 0.0476,
+       "n_now": 0,
+       "n_before": 1,
+       "delta": -0.0476
+      }
+     ],
+     "rising": [
+      {
+       "variant": "pre",
+       "share_now": 0.8571,
+       "share_before": 0.7143,
+       "n_now": 18,
+       "n_before": 15,
+       "delta": 0.1428
+      }
+     ],
+     "fading": [],
+     "thin": [
+      {
+       "variant": "post",
+       "n_now": 0,
+       "n_before": 2
+      },
+      {
+       "variant": "post-sublayer",
+       "n_now": 2,
+       "n_before": 1
+      },
+      {
+       "variant": "sandwich",
+       "n_now": 1,
+       "n_before": 2
+      }
+     ],
+     "unknown": [
+      {
+       "n_now": 0,
+       "n_before": 1,
+       "share_now": 0.0,
+       "share_before": 0.0476
+      }
+     ],
+     "duplicate_of": null
+    },
+    "qk_norm": {
+     "variants": [
+      {
+       "variant": "false",
+       "share_now": 0.4762,
+       "share_before": 0.619,
+       "n_now": 10,
+       "n_before": 13,
+       "delta": -0.1428
+      },
+      {
+       "variant": "true",
+       "share_now": 0.5238,
+       "share_before": 0.3333,
+       "n_now": 11,
+       "n_before": 7,
+       "delta": 0.1905
+      },
+      {
+       "variant": "unknown",
+       "share_now": 0.0,
+       "share_before": 0.0476,
+       "n_now": 0,
+       "n_before": 1,
+       "delta": -0.0476
+      }
+     ],
+     "rising": [
+      {
+       "variant": "true",
+       "share_now": 0.5238,
+       "share_before": 0.3333,
+       "n_now": 11,
+       "n_before": 7,
+       "delta": 0.1905
+      }
+     ],
+     "fading": [
+      {
+       "variant": "false",
+       "share_now": 0.4762,
+       "share_before": 0.619,
+       "n_now": 10,
+       "n_before": 13,
+       "delta": -0.1428
+      }
+     ],
+     "thin": [],
+     "unknown": [
+      {
+       "n_now": 0,
+       "n_before": 1,
+       "share_now": 0.0,
+       "share_before": 0.0476
+      }
+     ],
+     "duplicate_of": null
+    }
+   },
+   "papers": {
+    "n_now": 5,
+    "n_before": 13,
+    "newest": [
+     {
+      "id": "attn-residuals",
+      "name": "Attention Residuals",
+      "date": "2026-03",
+      "source": "2603.15031",
+      "verified": null
+     },
+     {
+      "id": "spannorm",
+      "name": "SpanNorm",
+      "date": "2026-01",
+      "source": "2601.22580",
+      "verified": null
+     },
+     {
+      "id": "mhc",
+      "name": "mHC",
+      "date": "2025-12",
+      "source": "2512.24880",
+      "verified": null
+     },
+     {
+      "id": "derf",
+      "name": "Derf",
+      "date": "2025-12",
+      "source": "2512.10938",
+      "verified": null
+     },
+     {
+      "id": "bounded-tanh",
+      "name": "BHyT (bounded tanh)",
+      "date": "2025-12",
+      "source": "2601.09719",
+      "verified": null
+     },
+     {
+      "id": "muonclip",
+      "name": "QK-Clip (MuonClip)",
+      "date": "2025-07",
+      "source": "2507.20534",
+      "verified": null
+     },
+     {
+      "id": "qwen3-qknorm",
+      "name": "Qwen3 QK-norm, no QKV bias",
+      "date": "2025-05",
+      "source": "2505.09388",
+      "verified": null
+     },
+     {
+      "id": "hybridnorm",
+      "name": "HybridNorm",
+      "date": "2025-03",
+      "source": "2503.04598",
+      "verified": null
+     },
+     {
+      "id": "gemma3-qknorm",
+      "name": "Gemma 3 QK-norm replaces softcap",
+      "date": "2025-03",
+      "source": "2503.19786",
+      "verified": null
+     },
+     {
+      "id": "frac-connections",
+      "name": "Frac-Connections",
+      "date": "2025-03",
+      "source": "2503.14125",
+      "verified": null
+     }
+    ]
+   }
+  },
+  "ffn": {
+   "fields": {
+    "ffn_gated": {
+     "variants": [
+      {
+       "variant": "false",
+       "share_now": 0.0476,
+       "share_before": 0.0,
+       "n_now": 1,
+       "n_before": 0,
+       "delta": 0.0476
+      },
+      {
+       "variant": "true",
+       "share_now": 0.9524,
+       "share_before": 0.9524,
+       "n_now": 20,
+       "n_before": 20,
+       "delta": 0.0
+      },
+      {
+       "variant": "unknown",
+       "share_now": 0.0,
+       "share_before": 0.0476,
+       "n_now": 0,
+       "n_before": 1,
+       "delta": -0.0476
+      }
+     ],
+     "rising": [],
+     "fading": [],
+     "thin": [
+      {
+       "variant": "false",
+       "n_now": 1,
+       "n_before": 0
+      }
+     ],
+     "unknown": [
+      {
+       "n_now": 0,
+       "n_before": 1,
+       "share_now": 0.0,
+       "share_before": 0.0476
+      }
+     ],
+     "duplicate_of": null
+    },
+    "activation": {
+     "variants": [
+      {
+       "variant": "gelu_tanh",
+       "share_now": 0.0476,
+       "share_before": 0.0952,
+       "n_now": 1,
+       "n_before": 2,
+       "delta": -0.0476
+      },
+      {
+       "variant": "relu2",
+       "share_now": 0.0476,
+       "share_before": 0.0,
+       "n_now": 1,
+       "n_before": 0,
+       "delta": 0.0476
+      },
+      {
+       "variant": "silu",
+       "share_now": 0.8095,
+       "share_before": 0.8095,
+       "n_now": 17,
+       "n_before": 17,
+       "delta": 0.0
+      },
+      {
+       "variant": "situ",
+       "share_now": 0.0476,
+       "share_before": 0.0,
+       "n_now": 1,
+       "n_before": 0,
+       "delta": 0.0476
+      },
+      {
+       "variant": "swigluoai",
+       "share_now": 0.0476,
+       "share_before": 0.0476,
+       "n_now": 1,
+       "n_before": 1,
+       "delta": 0.0
+      },
+      {
+       "variant": "unknown",
+       "share_now": 0.0,
+       "share_before": 0.0476,
+       "n_now": 0,
+       "n_before": 1,
+       "delta": -0.0476
+      }
+     ],
+     "rising": [],
+     "fading": [],
+     "thin": [
+      {
+       "variant": "gelu_tanh",
+       "n_now": 1,
+       "n_before": 2
+      },
+      {
+       "variant": "relu2",
+       "n_now": 1,
+       "n_before": 0
+      },
+      {
+       "variant": "situ",
+       "n_now": 1,
+       "n_before": 0
+      },
+      {
+       "variant": "swigluoai",
+       "n_now": 1,
+       "n_before": 1
+      }
+     ],
+     "unknown": [
+      {
+       "n_now": 0,
+       "n_before": 1,
+       "share_now": 0.0,
+       "share_before": 0.0476
+      }
+     ],
+     "duplicate_of": null
+    },
+    "moe": {
+     "variants": [
+      {
+       "variant": "false",
+       "share_now": 0.1429,
+       "share_before": 0.381,
+       "n_now": 3,
+       "n_before": 8,
+       "delta": -0.2381
+      },
+      {
+       "variant": "true",
+       "share_now": 0.8571,
+       "share_before": 0.619,
+       "n_now": 18,
+       "n_before": 13,
+       "delta": 0.2381
+      }
+     ],
+     "rising": [
+      {
+       "variant": "true",
+       "share_now": 0.8571,
+       "share_before": 0.619,
+       "n_now": 18,
+       "n_before": 13,
+       "delta": 0.2381
+      }
+     ],
+     "fading": [],
+     "thin": [
+      {
+       "variant": "false",
+       "n_now": 3,
+       "n_before": 8
+      }
+     ],
+     "unknown": [],
+     "duplicate_of": null
+    }
+   },
+   "papers": {
+    "n_now": 3,
+    "n_before": 17,
+    "newest": [
+     {
+      "id": "deepseek-v4-moe",
+      "name": "DeepSeek-V4 hash-routed early layers",
+      "date": "2026-04",
+      "source": "2606.19348",
+      "verified": null
+     },
+     {
+      "id": "expert-threshold",
+      "name": "Expert Threshold routing",
+      "date": "2026-03",
+      "source": "2603.11535",
+      "verified": null
+     },
+     {
+      "id": "engram",
+      "name": "Engram conditional memory",
+      "date": "2026-01",
+      "source": "2601.07372",
+      "verified": null
+     },
+     {
+      "id": "longcat-flash",
+      "name": "LongCat-Flash zero-computation experts",
+      "date": "2025-09",
+      "source": "2509.01322",
+      "verified": null
+     },
+     {
+      "id": "gpt-oss",
+      "name": "gpt-oss MoE",
+      "date": "2025-08",
+      "source": "2508.10925",
+      "verified": null
+     },
+     {
+      "id": "glm45",
+      "name": "GLM-4.5 deep-narrow MoE",
+      "date": "2025-08",
+      "source": "2508.06471",
+      "verified": null
+     },
+     {
+      "id": "ling-scaling",
+      "name": "Efficiency leverage scaling laws",
+      "date": "2025-07",
+      "source": "2507.17702",
+      "verified": null
+     },
+     {
+      "id": "kimi-k2-moe",
+      "name": "Kimi K2 sparsity scaling",
+      "date": "2025-07",
+      "source": "2507.20534",
+      "verified": null
+     },
+     {
+      "id": "qwen3-moe",
+      "name": "Qwen3-MoE (no shared experts)",
+      "date": "2025-05",
+      "source": "2505.09388",
+      "verified": null
+     },
+     {
+      "id": "pangu-moge",
+      "name": "Mixture of Grouped Experts",
+      "date": "2025-05",
+      "source": "2505.21411",
+      "verified": null
+     }
+    ]
+   }
+  },
+  "block": {
+   "fields": {
+    "layer_mix": {
+     "variants": [
+      {
+       "variant": "block_sparse",
+       "share_now": 0.0476,
+       "share_before": 0.0,
+       "n_now": 1,
+       "n_before": 0,
+       "delta": 0.0476
+      },
+      {
+       "variant": "chunked",
+       "share_now": 0.0,
+       "share_before": 0.0476,
+       "n_now": 0,
+       "n_before": 1,
+       "delta": -0.0476
+      },
+      {
+       "variant": "compressed_sparse",
+       "share_now": 0.0476,
+       "share_before": 0.0,
+       "n_now": 1,
+       "n_before": 0,
+       "delta": 0.0476
+      },
+      {
+       "variant": "ffn_only",
+       "share_now": 0.0476,
+       "share_before": 0.0,
+       "n_now": 1,
+       "n_before": 0,
+       "delta": 0.0476
+      },
+      {
+       "variant": "full",
+       "share_now": 0.6667,
+       "share_before": 0.4286,
+       "n_now": 14,
+       "n_before": 9,
+       "delta": 0.2381
+      },
+      {
+       "variant": "gated_deltanet",
+       "share_now": 0.1429,
+       "share_before": 0.0476,
+       "n_now": 3,
+       "n_before": 1,
+       "delta": 0.0953
+      },
+      {
+       "variant": "heavily_compressed",
+       "share_now": 0.0476,
+       "share_before": 0.0,
+       "n_now": 1,
+       "n_before": 0,
+       "delta": 0.0476
+      },
+      {
+       "variant": "homogeneous",
+       "share_now": 0.2857,
+       "share_before": 0.5714,
+       "n_now": 6,
+       "n_before": 12,
+       "delta": -0.2857
+      },
+      {
+       "variant": "kda",
+       "share_now": 0.0952,
+       "share_before": 0.0,
+       "n_now": 2,
+       "n_before": 0,
+       "delta": 0.0952
+      },
+      {
+       "variant": "lightning",
+       "share_now": 0.0,
+       "share_before": 0.0952,
+       "n_now": 0,
+       "n_before": 2,
+       "delta": -0.0952
+      },
+      {
+       "variant": "linear",
+       "share_now": 0.0476,
+       "share_before": 0.0,
+       "n_now": 1,
+       "n_before": 0,
+       "delta": 0.0476
+      },
+      {
+       "variant": "mamba2",
+       "share_now": 0.0952,
+       "share_before": 0.0476,
+       "n_now": 2,
+       "n_before": 1,
+       "delta": 0.0476
+      },
+      {
+       "variant": "sliding",
+       "share_now": 0.2381,
+       "share_before": 0.1905,
+       "n_now": 5,
+       "n_before": 4,
+       "delta": 0.0476
+      }
+     ],
+     "rising": [],
+     "fading": [],
+     "thin": [
+      {
+       "variant": "ffn_only",
+       "n_now": 1,
+       "n_before": 0
+      }
+     ],
+     "unknown": [],
+     "duplicate_of": "attention.attention_mix"
+    }
+   },
+   "papers": {
+    "n_now": 5,
+    "n_before": 20,
+    "newest": [
+     {
+      "id": "hybrid-expressiveness",
+      "name": "Hybrid expressiveness hierarchy",
+      "date": "2026-02",
+      "source": "2602.01763",
+      "verified": null
+     },
+     {
+      "id": "nemotron3",
+      "name": "Nemotron 3 hybrid MoE",
+      "date": "2025-12",
+      "source": "2512.20848",
+      "verified": null
+     },
+     {
+      "id": "llada2",
+      "name": "LLaDA2.0",
+      "date": "2025-12",
+      "source": "2512.15745",
+      "verified": null
+     },
+     {
+      "id": "trm",
+      "name": "Tiny Recursive Model",
+      "date": "2025-10",
+      "source": "2510.04871",
+      "verified": null
+     },
+     {
+      "id": "ouro",
+      "name": "Ouro looped LM",
+      "date": "2025-10",
+      "source": "2510.25741",
+      "verified": null
+     },
+     {
+      "id": "mmbert",
+      "name": "mmBERT",
+      "date": "2025-09",
+      "source": "2509.06888",
+      "verified": true
+     },
+     {
+      "id": "mixture-of-recursions",
+      "name": "Mixture-of-Recursions",
+      "date": "2025-07",
+      "source": "2507.10524",
+      "verified": null
+     },
+     {
+      "id": "falcon-h1",
+      "name": "Falcon-H1 parallel hybrid",
+      "date": "2025-07",
+      "source": "2507.22448",
+      "verified": null
+     },
+     {
+      "id": "ettin",
+      "name": "Ettin paired encoders and decoders",
+      "date": "2025-07",
+      "source": "2507.11412",
+      "verified": true
+     },
+     {
+      "id": "mercury",
+      "name": "Mercury diffusion LLM",
+      "date": "2025-06",
+      "source": "2506.17298",
+      "verified": null
+     }
+    ]
+   }
+  },
+  "tokenization": {
+   "fields": {},
+   "papers": {
+    "n_now": 5,
+    "n_before": 6,
+    "newest": [
+     {
+      "id": "subword-vs-byte-2026",
+      "name": "Why subwords beat bytes",
+      "date": "2026-04",
+      "source": "2604.27263",
+      "verified": null
+     },
+     {
+      "id": "byteflow",
+      "name": "ByteFlow",
+      "date": "2026-03",
+      "source": "2603.03583",
+      "verified": null
+     },
+     {
+      "id": "peek2",
+      "name": "Peek2 regex-free pretokenizer",
+      "date": "2026-01",
+      "source": "2601.05833",
+      "verified": null
+     },
+     {
+      "id": "bolmo",
+      "name": "Bolmo byteification",
+      "date": "2025-12",
+      "source": "2512.15586",
+      "verified": null
+     },
+     {
+      "id": "back-to-bytes",
+      "name": "UTF8Tokenizer (Back to Bytes)",
+      "date": "2025-10",
+      "source": "2510.16987",
+      "verified": null
+     },
+     {
+      "id": "h-net",
+      "name": "H-Net dynamic chunking",
+      "date": "2025-07",
+      "source": "2507.07955",
+      "verified": null
+     },
+     {
+      "id": "au-net",
+      "name": "AU-Net",
+      "date": "2025-06",
+      "source": "2506.14761",
+      "verified": null
+     },
+     {
+      "id": "superbpe",
+      "name": "SuperBPE",
+      "date": "2025-03",
+      "source": "2503.13423",
+      "verified": null
+     },
+     {
+      "id": "boundless-bpe",
+      "name": "Boundless BPE",
+      "date": "2025-03",
+      "source": "2504.00178",
+      "verified": null
+     },
+     {
+      "id": "scone",
+      "name": "SCONE embedding scaling",
+      "date": "2025-02",
+      "source": "2502.01637",
+      "verified": null
+     }
+    ]
+   }
+  },
+  "training": {
+   "fields": {},
+   "papers": {
+    "n_now": 5,
+    "n_before": 18,
+    "newest": [
+     {
+      "id": "muon-spectral-scaling",
+      "name": "Spectral scaling laws of Muon",
+      "date": "2026-06",
+      "source": "2606.04058",
+      "verified": null
+     },
+     {
+      "id": "prescriptive-data-constrained",
+      "name": "Prescriptive data-constrained scaling",
+      "date": "2026-05",
+      "source": "2605.01640",
+      "verified": null
+     },
+     {
+      "id": "mona",
+      "name": "MONA (Nesterov Muon)",
+      "date": "2026-05",
+      "source": "2605.26842",
+      "verified": null
+     },
+     {
+      "id": "deepseek-v4-muon-fp4",
+      "name": "Muon + FP4 QAT (DeepSeek-V4)",
+      "date": "2026-04",
+      "source": "2606.19348",
+      "verified": null
+     },
+     {
+      "id": "muon-plus",
+      "name": "Muon+",
+      "date": "2026-02",
+      "source": "2602.21545",
+      "verified": null
+     },
+     {
+      "id": "nvfp4-pretraining",
+      "name": "NVFP4 pretraining",
+      "date": "2025-09",
+      "source": "2509.25149",
+      "verified": null
+     },
+     {
+      "id": "fantastic-optimizers",
+      "name": "Fantastic pretraining optimizers",
+      "date": "2025-09",
+      "source": "2509.02046",
+      "verified": null
+     },
+     {
+      "id": "glm45-muon",
+      "name": "Muon in GLM-4.5",
+      "date": "2025-08",
+      "source": "2508.06471",
+      "verified": null
+     },
+     {
+      "id": "small-batch-sgd",
+      "name": "Small batch size training",
+      "date": "2025-07",
+      "source": "2507.07101",
+      "verified": null
+     },
+     {
+      "id": "kimi-k2-muonclip",
+      "name": "MuonClip (Kimi K2)",
+      "date": "2025-07",
+      "source": "2507.20534",
+      "verified": null
+     }
+    ]
+   }
+  },
+  "context": {
+   "fields": {},
+   "papers": {
+    "n_now": 7,
+    "n_before": 12,
+    "newest": [
+     {
+      "id": "polykv",
+      "name": "Layer-wise KV eviction design space (PolyKV)",
+      "date": "2026-06",
+      "source": "2606.15157",
+      "verified": true
+     },
+     {
+      "id": "kv-cache-survey-2026",
+      "name": "KV cache optimization survey (2026)",
+      "date": "2026-03",
+      "source": "2603.20397",
+      "verified": true
+     },
+     {
+      "id": "fast-kvzip",
+      "name": "Fast KVzip (gated KV eviction)",
+      "date": "2026-01",
+      "source": "2601.17668",
+      "verified": true
+     },
+     {
+      "id": "olmo-3",
+      "name": "Olmo 3 long-context recipe",
+      "date": "2025-12",
+      "source": "2512.13961",
+      "verified": true
+     },
+     {
+      "id": "every-token-counts-16m",
+      "name": "HSA-UltraLong (16M-token generalization)",
+      "date": "2025-11",
+      "source": "2511.23319",
+      "verified": true
+     },
+     {
+      "id": "sparse-memory-finetuning",
+      "name": "Sparse memory finetuning",
+      "date": "2025-10",
+      "source": "2510.15103",
+      "verified": true
+     },
+     {
+      "id": "deepseek-ocr",
+      "name": "Optical context compression",
+      "date": "2025-10",
+      "source": "2510.18234",
+      "verified": true
+     },
+     {
+      "id": "infllm-v2",
+      "name": "InfLLM-V2 (dense-sparse switchable attention)",
+      "date": "2025-09",
+      "source": "2509.24663",
+      "verified": true
+     },
+     {
+      "id": "hierarchical-memories",
+      "name": "Pretraining with hierarchical memories",
+      "date": "2025-09",
+      "source": "2510.02375",
+      "verified": true
+     },
+     {
+      "id": "memory-decoder",
+      "name": "Memory Decoder",
+      "date": "2025-08",
+      "source": "2508.09874",
+      "verified": true
+     }
+    ]
+   }
+  },
+  "kernels": {
+   "fields": {},
+   "papers": {
+    "n_now": 6,
+    "n_before": 17,
+    "newest": [
+     {
+      "id": "specblock",
+      "name": "SpecBlock",
+      "date": "2026-05",
+      "source": "2605.07243",
+      "verified": null
+     },
+     {
+      "id": "specforge",
+      "name": "SpecForge",
+      "date": "2026-03",
+      "source": "2603.18567",
+      "verified": null
+     },
+     {
+      "id": "flashattention4",
+      "name": "FlashAttention-4",
+      "date": "2026-03",
+      "source": "2603.05451",
+      "verified": null
+     },
+     {
+      "id": "p-eagle",
+      "name": "P-EAGLE parallel drafting",
+      "date": "2026-02",
+      "source": "2602.01469",
+      "verified": null
+     },
+     {
+      "id": "mpk",
+      "name": "Mirage Persistent Kernel",
+      "date": "2025-12",
+      "source": "2512.22219",
+      "verified": null
+     },
+     {
+      "id": "on-policy-distillation-tm",
+      "name": "On-policy distillation (Thinking Machines)",
+      "date": "2025-10",
+      "source": "https://thinkingmachines.ai/blog/on-policy-distillation/",
+      "verified": true
+     },
+     {
+      "id": "fp4-ptq-gap",
+      "name": "Microscaling FP4 PTQ gap",
+      "date": "2025-09",
+      "source": "2509.23202",
+      "verified": null
+     },
+     {
+      "id": "sageattention3",
+      "name": "SageAttention3 (FP4 attention)",
+      "date": "2025-05",
+      "source": "2505.11594",
+      "verified": null
+     },
+     {
+      "id": "hazy-megakernel",
+      "name": "No-bubbles megakernel",
+      "date": "2025-05",
+      "source": "https://hazyresearch.stanford.edu/blog/2025-05-27-no-bubbles",
+      "verified": true
+     },
+     {
+      "id": "tilelang",
+      "name": "TileLang",
+      "date": "2025-04",
+      "source": "2504.17577",
+      "verified": null
+     }
+    ]
+   }
+  },
+  "posttraining": {
+   "fields": {},
+   "papers": {
+    "n_now": 7,
+    "n_before": 21,
+    "newest": [
+     {
+      "id": "rl-compositional-strategies",
+      "name": "RL builds compositional strategies",
+      "date": "2026-07",
+      "source": "2607.07646",
+      "verified": true
+     },
+     {
+      "id": "rethinking-rl-sparse-selection",
+      "name": "RL as sparse policy selection",
+      "date": "2026-05",
+      "source": "2605.06241",
+      "verified": true
+     },
+     {
+      "id": "mu-grpo",
+      "name": "Mu-GRPO",
+      "date": "2026-05",
+      "source": "2605.17570",
+      "verified": true
+     },
+     {
+      "id": "apriel-reasoner",
+      "name": "Apriel-Reasoner",
+      "date": "2026-04",
+      "source": "2604.02007",
+      "verified": true
+     },
+     {
+      "id": "gdpo",
+      "name": "GDPO",
+      "date": "2026-01",
+      "source": "2601.05242",
+      "verified": true
+     },
+     {
+      "id": "deepseekmath-v2",
+      "name": "DeepSeekMath-V2",
+      "date": "2025-11",
+      "source": "2511.22570",
+      "verified": true
+     },
+     {
+      "id": "scalerl",
+      "name": "ScaleRL",
+      "date": "2025-10",
+      "source": "2510.13786",
+      "verified": true
+     },
+     {
+      "id": "gfpo",
+      "name": "GFPO",
+      "date": "2025-08",
+      "source": "2508.09726",
+      "verified": true
+     },
+     {
+      "id": "gspo",
+      "name": "GSPO",
+      "date": "2025-07",
+      "source": "2507.18071",
+      "verified": true
+     },
+     {
+      "id": "minimax-m1-cispo",
+      "name": "CISPO (MiniMax-M1)",
+      "date": "2025-06",
+      "source": "2506.13585",
+      "verified": true
+     }
+    ]
+   }
+  },
+  "multimodal": {
+   "fields": {},
+   "papers": {
+    "n_now": 7,
+    "n_before": 12,
+    "newest": [
+     {
+      "id": "llada2-uni",
+      "name": "LLaDA2.0-Uni",
+      "date": "2026-04",
+      "source": "2604.20796",
+      "verified": true
+     },
+     {
+      "id": "kimi-k2-5-vision",
+      "name": "Kimi K2.5 joint text-vision training",
+      "date": "2026-02",
+      "source": "2602.02276",
+      "verified": true
+     },
+     {
+      "id": "qwen3-asr",
+      "name": "Qwen3-ASR",
+      "date": "2026-01",
+      "source": "2601.21337",
+      "verified": true
+     },
+     {
+      "id": "deepseek-ocr-2",
+      "name": "DeepSeek-OCR 2 (visual causal flow)",
+      "date": "2026-01",
+      "source": "2601.20552",
+      "verified": true
+     },
+     {
+      "id": "qwen3-vl",
+      "name": "Qwen3-VL",
+      "date": "2025-11",
+      "source": "2511.21631",
+      "verified": true
+     },
+     {
+      "id": "ming-flash-omni",
+      "name": "Ming-Flash-Omni",
+      "date": "2025-10",
+      "source": "2510.24821",
+      "verified": true
+     },
+     {
+      "id": "emu3-5",
+      "name": "Emu3.5",
+      "date": "2025-10",
+      "source": "2510.26583",
+      "verified": true
+     },
+     {
+      "id": "qwen3-omni",
+      "name": "Qwen3-Omni",
+      "date": "2025-09",
+      "source": "2509.17765",
+      "verified": true
+     },
+     {
+      "id": "bagel",
+      "name": "BAGEL",
+      "date": "2025-05",
+      "source": "2505.14683",
+      "verified": true
+     },
+     {
+      "id": "native-multimodal-scaling-laws",
+      "name": "Scaling laws for native multimodal models",
+      "date": "2025-04",
+      "source": "2504.07951",
+      "verified": true
+     }
+    ]
+   }
+  },
+  "data": {
+   "fields": {},
+   "papers": {
+    "n_now": 9,
+    "n_before": 32,
+    "newest": [
+     {
+      "id": "synpro",
+      "name": "SynPro",
+      "date": "2026-05",
+      "source": "2605.17849",
+      "verified": true
+     },
+     {
+      "id": "finephrase",
+      "name": "FinePhrase",
+      "date": "2026-04",
+      "source": "2604.13977",
+      "verified": true
+     },
+     {
+      "id": "synthetic-megadocs",
+      "name": "Synthetic megadocs",
+      "date": "2026-03",
+      "source": "2603.18534",
+      "verified": true
+     },
+     {
+      "id": "prism-midtraining",
+      "name": "PRISM",
+      "date": "2026-03",
+      "source": "2603.17074",
+      "verified": true
+     },
+     {
+      "id": "uberweb",
+      "name": "ÜberWeb",
+      "date": "2026-02",
+      "source": "2602.15210",
+      "verified": true
+     },
+     {
+      "id": "mergemix",
+      "name": "MergeMix",
+      "date": "2026-01",
+      "source": "2601.17858",
+      "verified": true
+     },
+     {
+      "id": "demix-merging",
+      "name": "DeMix",
+      "date": "2026-01",
+      "source": "2602.00747",
+      "verified": true
+     },
+     {
+      "id": "hplt-3",
+      "name": "HPLT 3.0",
+      "date": "2025-11",
+      "source": "2511.01066",
+      "verified": true
+     },
+     {
+      "id": "demystifying-synthetic",
+      "name": "Demystifying synthetic pretraining",
+      "date": "2025-10",
+      "source": "2510.01631",
+      "verified": true
+     },
+     {
+      "id": "training-reeval-curves",
+      "name": "Training re-evaluation curves",
+      "date": "2025-09",
+      "source": "2509.25380",
+      "verified": true
+     }
+    ]
+   }
+  }
+ },
+ "analysis": [
+  {
+   "id": "1-hybrid-layers",
+   "title": "Hybrid layer stacks are now the majority",
+   "paragraphs": [
+    "Releases whose layers all use one attention type fell from 57% <span class=\"n-of\">(n=12)</span> of open decoder releases to 29% <span class=\"n-of\">(n=6)</span>. The other <span class=\"n\" title=\"count of releases or papers from the data\">15</span> of <span class=\"n\" title=\"count of releases or papers from the data\">21</span> releases in the latest window mix layer types, in three ways. <span class=\"n\" title=\"count of releases or papers from the data\">8</span> pair full attention with a linear or recurrent mixer: <code>Gated DeltaNet</code> in <a href=\"model.html?m=qwen-3-5\">Qwen3.5</a>, <a href=\"model.html?m=qwen-3-8\">Qwen3.8</a> and <a href=\"model.html?m=olmo-hybrid\">Olmo Hybrid</a>, Kimi Delta Attention in <a href=\"model.html?m=kimi-linear\">Kimi Linear</a> and <a href=\"model.html?m=kimi-k3\">Kimi K3</a>, <code>Mamba-2</code> in <a href=\"model.html?m=granite-4\">Granite 4.0</a> and <a href=\"model.html?m=nemotron-3\">Nemotron 3</a>, and linear attention in <a href=\"model.html?m=ling-2-6\">Ling 2.6</a>. <span class=\"n\" title=\"count of releases or papers from the data\">5</span> mix sliding-window with full attention, such as <a href=\"model.html?m=gemma-4\">Gemma 4</a>.",
+    "The last two mix sparse layer types: <a href=\"model.html?m=deepseek-v4\">DeepSeek-V4</a> and <a href=\"model.html?m=minimax-m3\">MiniMax-M3</a>. Full attention shows as rising because a model counts once for each layer type it mixes. No single linear mixer is common enough to rank: each appears in at most <span class=\"n\" title=\"count of releases or papers from the data\">3</span> releases, below the <span class=\"n\" title=\"count of releases or papers from the data\">5</span> needed in both windows. The <a href=\"lane.html?l=attention#hybrid-linear-analysis\">systematic study of hybrid linear attention</a> found gated delta-rule mixers match transformer recall, and the <a href=\"lane.html?l=attention#kimi-linear\">Kimi Delta Attention hybrid</a> reported beating full attention with a smaller KV cache. The <a href=\"lane.html?l=block#hybrid-expressiveness\">hybrid expressiveness hierarchy</a> is the caution: with too few full layers a hybrid can fail tasks that full attention solves."
+   ]
+  },
+  {
+   "id": "2-latent-and-sparse-attention",
+   "title": "Latent attention spreads, and sparse attention starts",
+   "paragraphs": [
+    "Grouped-query attention is still the most common choice, but its share fell from 81% <span class=\"n-of\">(n=17)</span> of releases to 57% <span class=\"n-of\">(n=12)</span>. Multi-head latent attention took most of that ground, from 14% <span class=\"n-of\">(n=3)</span> to 33% <span class=\"n-of\">(n=7)</span>. <a href=\"model.html?m=kimi-k2-5\">Kimi K2.5</a>, <a href=\"model.html?m=glm-5\">GLM-5</a> and <a href=\"model.html?m=mistral-large-4\">Mistral Large 4</a> cache one compressed latent per token instead of keys and values per head; the hybrids <a href=\"model.html?m=kimi-k3\">Kimi K3</a> and <a href=\"model.html?m=ling-2-6\">Ling 2.6</a> do so only in their full-attention layers. MLA is not ranked as rising only because it had <span class=\"n\" title=\"count of releases or papers from the data\">3</span> releases in the earlier window. <a href=\"lane.html?l=attention#transmla\">TransMLA</a> showed that a GQA checkpoint can be converted to MLA with light fine-tuning.",
+    "Sparse attention is newer and thinner. Three layer types appear in the configs for the first time, each in <span class=\"n\" title=\"count of releases or papers from the data\">1</span> release: block-sparse attention in <a href=\"model.html?m=minimax-m3\">MiniMax-M3</a>, and compressed sparse plus heavily compressed attention in <a href=\"model.html?m=deepseek-v4\">DeepSeek-V4</a>, as described in <a href=\"lane.html?l=attention#deepseek-v4-csa-hca\">its attention paper</a>. <a href=\"lane.html?l=attention#dsa\">DeepSeek sparse attention</a>, which <a href=\"lane.html?l=attention#glm-5\">GLM-5 adopted</a>, adds a token selector on top of MLA that the fields read here do not record as a layer type. <a href=\"model.html?m=deepseek-v3-2\">DeepSeek-V3.2</a>, <a href=\"model.html?m=glm-5\">GLM-5</a> and <a href=\"model.html?m=mistral-large-4\">Mistral Large 4</a>, whose config sets an indexer on every layer, count as single-type MLA, so the sparse count is a floor."
+   ]
+  },
+  {
+   "id": "3-mixture-of-experts",
+   "title": "Mixture of experts became the default",
+   "paragraphs": [
+    "Mixture of experts went from 62% <span class=\"n-of\">(n=13)</span> of open decoder releases to 86% <span class=\"n-of\">(n=18)</span>. Only <span class=\"n\" title=\"count of releases or papers from the data\">3</span> releases in the latest window are dense: <a href=\"model.html?m=olmo-3\">Olmo 3</a>, <a href=\"model.html?m=olmo-hybrid\">Olmo Hybrid</a> and <a href=\"model.html?m=gemma-4\">Gemma 4</a>. The open choices now sit inside the expert layer, not in whether to have one. <a href=\"lane.html?l=ffn#kimi-k2-moe\">Kimi K2 sparsity scaling</a> argued that adding experts at fixed active compute keeps paying off, and <a href=\"lane.html?l=ffn#ling-scaling\">efficiency leverage scaling laws</a> fitted laws over hundreds of models for how the activation ratio and expert granularity set the gain over a dense model.",
+    "This page ranks only whether a release uses experts, not how many it has or how large they are. Among the latest releases, <a href=\"model.html?m=kimi-k3\">Kimi K3</a> lists the most experts in its config, and <a href=\"model.html?m=qwen-3-5\">Qwen3.5</a> and <a href=\"model.html?m=qwen-3-8\">Qwen3.8</a> list the same expert count at two very different sizes. Routing is where the papers still disagree. <a href=\"lane.html?l=ffn#expert-threshold\">Expert Threshold routing</a> replaces top-k selection with per-expert thresholds and drops the balancing loss, while <a href=\"lane.html?l=ffn#deepseek-v4-moe\">DeepSeek-V4 hash-routed early layers</a> uses fixed hash routing in its first layers. Neither routing choice is visible in the config fields this site reads, so neither can be counted here."
+   ]
+  },
+  {
+   "id": "4-qk-norm",
+   "title": "QK-norm passes half of releases",
+   "paragraphs": [
+    "Normalizing queries and keys before the attention dot product rose from 33% <span class=\"n-of\">(n=7)</span> of releases to 52% <span class=\"n-of\">(n=11)</span>, so a small majority of the latest window now uses it. Examples include <a href=\"model.html?m=qwen-3-5\">Qwen3.5</a>, <a href=\"model.html?m=gemma-4\">Gemma 4</a>, <a href=\"model.html?m=deepseek-v4\">DeepSeek-V4</a>, <a href=\"model.html?m=minimax-m3\">MiniMax-M3</a> and <a href=\"model.html?m=olmo-3\">Olmo 3</a>. It was already in <a href=\"lane.html?l=normalization#olmo2-norm\">OLMo 2</a> in late 2024, and two 2025 reports adopted it: <a href=\"lane.html?l=normalization#gemma3-qknorm\">Gemma 3</a> swapped logit soft-capping for QK-norm so that fast attention kernels apply, and <a href=\"lane.html?l=normalization#qwen3-qknorm\">Qwen3</a> dropped the QKV bias and added per-head norms on queries and keys across every dense and MoE model.",
+    "The other <span class=\"n\" title=\"count of releases or papers from the data\">10</span> releases in the latest window do not use it, and some may address the same problem another way. <a href=\"lane.html?l=normalization#muonclip\">QK-Clip, from the Kimi K2 report</a>, rescales query and key weights during training when attention logits grow too large, which leaves no trace in config.json; <a href=\"model.html?m=kimi-k3\">Kimi K3</a> and <a href=\"model.html?m=kimi-k2-5\">Kimi K2.5</a> come from the same team and may use it, but that is not confirmed here. Pre-norm placement rose in the same period, from 71% <span class=\"n-of\">(n=15)</span> of releases to 86% <span class=\"n-of\">(n=18)</span>, while plain post-norm went from <span class=\"n\" title=\"count of releases or papers from the data\">2</span> releases to none."
+   ]
+  },
+  {
+   "id": "5-nope-layers",
+   "title": "Some layers drop positional encoding",
+   "paragraphs": [
+    "RoPE was the clear default in the earlier window, at 86% <span class=\"n-of\">(n=18)</span> of releases. In the latest window it is 67% <span class=\"n-of\">(n=14)</span>. Releases recorded with no positional encoding went from <span class=\"n\" title=\"count of releases or papers from the data\">0</span> to 24% <span class=\"n-of\">(n=5)</span>, and releases mixing RoPE layers with NoPE layers went from <span class=\"n\" title=\"count of releases or papers from the data\">3</span> to <span class=\"n\" title=\"count of releases or papers from the data\">2</span>. All <span class=\"n\" title=\"count of releases or papers from the data\">5</span> NoPE releases are hybrids: <a href=\"model.html?m=granite-4\">Granite 4.0</a>, <a href=\"model.html?m=kimi-linear\">Kimi Linear</a>, <a href=\"model.html?m=nemotron-3\">Nemotron 3</a>, <a href=\"model.html?m=olmo-hybrid\">Olmo Hybrid</a> and <a href=\"model.html?m=kimi-k3\">Kimi K3</a>. A likely reason, and this is our reading rather than something the configs state: their recurrent or linear layers already see tokens in order, so the few full-attention layers can go without rotary positions.",
+    "The two mixed releases are attention-only models that drop RoPE in some layers. <a href=\"model.html?m=command-a-plus\">Command A+</a> matches <a href=\"lane.html?l=positional#rnope-swa\">interleaved RoPE-SWA and NoPE-global layers</a>: RoPE in sliding-window layers, none in the periodic global layers, the split that <a href=\"lane.html?l=positional#irope\">iRoPE in Llama 4</a> also used. <a href=\"model.html?m=mistral-large-4\">Mistral Large 4</a> has no sliding layers; it drops RoPE in every fourth layer, closer to <a href=\"model.html?m=smollm3\">SmolLM3</a>, which with <a href=\"model.html?m=llama-4\">Llama 4</a> and <a href=\"model.html?m=command-a\">Command A</a> made up the earlier window&#x27;s mixed releases. Because NoPE had <span class=\"n\" title=\"count of releases or papers from the data\">0</span> releases in the earlier window, it sits in the thin list rather than the rising one, even though its share gained more than any other positional variant."
+   ]
+  },
+  {
+   "id": "6-data-rewriting",
+   "title": "Rewriting joins filtering in pretraining data",
+   "paragraphs": [
+    "Data is not visible in config.json, so this reading rests on papers, not release counts. The data lane holds <span class=\"n\" title=\"count of releases or papers from the data\">32</span> papers dated in the earlier window and <span class=\"n\" title=\"count of releases or papers from the data\">9</span> in the latest; the drop reflects what this site has catalogued so far, not less work in the field. Rewriting or generating text instead of only filtering it appears from late 2024: <a href=\"lane.html?l=data#nemotron-cc\">Nemotron-CC</a> rephrased low-quality pages, and <a href=\"lane.html?l=data#phi-4-synthetic\">phi-4</a> mixed generated tokens with filtered data. <a href=\"lane.html?l=data#recycling-the-web\">REWIRE</a> then rewrote documents that quality filters would discard, and <a href=\"lane.html?l=data#swallow-rewrite\">SwallowCode and SwallowMath</a> rewrote code and math into cleaner form.",
+    "Later papers ask how to rewrite well. <a href=\"lane.html?l=data#demystifying-synthetic\">Demystifying synthetic pretraining</a> found rephrased data alone does not train faster, while a mix with natural text does. In 2026, <a href=\"lane.html?l=data#finephrase\">FinePhrase</a> found structured formats beat curated web text, <a href=\"lane.html?l=data#synthetic-megadocs\">synthetic megadocs</a> joined rephrasings of related documents so gains keep growing, and <a href=\"lane.html?l=data#synpro\">SynPro</a> tailored rewriting to the learner. Filtering and mixing did not stop: <span class=\"n\" title=\"count of releases or papers from the data\">5</span> of the latest papers are curation or mixture work, among them <a href=\"lane.html?l=data#hplt-3\">HPLT 3.0</a>, <a href=\"lane.html?l=data#demix-merging\">DeMix</a>, <a href=\"lane.html?l=data#mergemix\">MergeMix</a>, <a href=\"lane.html?l=data#uberweb\">ÜberWeb</a> and <a href=\"lane.html?l=data#prism-midtraining\">PRISM</a>."
+   ]
+  }
+ ]
+}

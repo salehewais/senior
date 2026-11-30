@@ -1,0 +1,1 @@
+const o=new Map;function e(t){if(!o.has(t)){const c=fetch(`./data/${t}.json`).then(s=>{if(!s.ok)throw new Error(`${t}.json: ${s.status}`);return s.json()});c.catch(()=>o.delete(t)),o.set(t,c)}return o.get(t)}export{e as l};

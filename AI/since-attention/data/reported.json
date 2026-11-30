@@ -1,0 +1,672 @@
+{
+ "models": {
+  "chinchilla": {
+   "family": "Chinchilla",
+   "org": "DeepMind",
+   "released": "2022-03"
+  },
+  "claude-2": {
+   "family": "Claude 2",
+   "org": "Anthropic",
+   "released": "2023-07"
+  },
+  "claude-3": {
+   "family": "Claude 3",
+   "org": "Anthropic",
+   "released": "2024-03"
+  },
+  "claude-4": {
+   "family": "Claude 4",
+   "org": "Anthropic",
+   "released": "2025-05"
+  },
+  "gemini-1": {
+   "family": "Gemini 1.0",
+   "org": "Google DeepMind",
+   "released": "2023-12"
+  },
+  "gemini-1-5": {
+   "family": "Gemini 1.5",
+   "org": "Google DeepMind",
+   "released": "2024-02"
+  },
+  "gemini-2-5": {
+   "family": "Gemini 2.5",
+   "org": "Google DeepMind",
+   "released": "2025-03"
+  },
+  "gemini-3": {
+   "family": "Gemini 3",
+   "org": "Google DeepMind",
+   "released": "2025-11"
+  },
+  "gopher": {
+   "family": "Gopher",
+   "org": "DeepMind",
+   "released": "2021-12"
+  },
+  "gpt-3": {
+   "family": "GPT-3",
+   "org": "OpenAI",
+   "released": "2020-05"
+  },
+  "gpt-4": {
+   "family": "GPT-4",
+   "org": "OpenAI",
+   "released": "2023-03"
+  },
+  "gpt-4o": {
+   "family": "GPT-4o",
+   "org": "OpenAI",
+   "released": "2024-05"
+  },
+  "gpt-5": {
+   "family": "GPT-5",
+   "org": "OpenAI",
+   "released": "2025-08"
+  },
+  "megatron-lm": {
+   "family": "Megatron-LM",
+   "org": "NVIDIA",
+   "released": "2019-09"
+  },
+  "mt-nlg": {
+   "family": "Megatron-Turing NLG 530B",
+   "org": "Microsoft, NVIDIA",
+   "released": "2022-01"
+  },
+  "o1": {
+   "family": "OpenAI o1",
+   "org": "OpenAI",
+   "released": "2024-09"
+  },
+  "palm": {
+   "family": "PaLM",
+   "org": "Google",
+   "released": "2022-04"
+  },
+  "palm-2": {
+   "family": "PaLM 2",
+   "org": "Google",
+   "released": "2023-05"
+  }
+ },
+ "claims": {
+  "chinchilla": [
+   {
+    "field": "attention",
+    "value": "MHA",
+    "source_url": "https://arxiv.org/abs/2203.15556",
+    "source_type": "vendor-report",
+    "date": "2022-03",
+    "date_basis": "model-release",
+    "confidence": "confirmed"
+   },
+   {
+    "field": "norm",
+    "value": "rmsnorm",
+    "source_url": "https://arxiv.org/abs/2203.15556",
+    "source_type": "vendor-report",
+    "date": "2022-03",
+    "date_basis": "model-release",
+    "confidence": "confirmed"
+   },
+   {
+    "field": "norm_position",
+    "value": "pre",
+    "source_url": "https://arxiv.org/abs/2203.15556",
+    "source_type": "vendor-report",
+    "date": "2022-03",
+    "date_basis": "model-release",
+    "confidence": "confirmed"
+   },
+   {
+    "field": "positional",
+    "value": "relative (Transformer-XL)",
+    "source_url": "https://arxiv.org/abs/2203.15556",
+    "source_type": "vendor-report",
+    "date": "2022-03",
+    "date_basis": "model-release",
+    "confidence": "confirmed"
+   },
+   {
+    "field": "activation",
+    "value": "gelu",
+    "source_url": "https://arxiv.org/abs/2112.11446",
+    "source_type": "vendor-report",
+    "date": "2022-03",
+    "date_basis": "model-release",
+    "confidence": "speculative"
+   },
+   {
+    "field": "context",
+    "value": "2048",
+    "source_url": "https://arxiv.org/abs/2203.15556",
+    "source_type": "vendor-report",
+    "date": "2022-03",
+    "date_basis": "model-release",
+    "confidence": "confirmed"
+   },
+   {
+    "field": "vocab",
+    "value": "32000",
+    "source_url": "https://arxiv.org/abs/2203.15556",
+    "source_type": "vendor-report",
+    "date": "2022-03",
+    "date_basis": "model-release",
+    "confidence": "confirmed"
+   }
+  ],
+  "claude-2": [
+   {
+    "field": "context",
+    "value": "100000",
+    "source_url": "https://www.anthropic.com/news/claude-2",
+    "source_type": "vendor-blog",
+    "date": "2023-07",
+    "date_basis": "model-release",
+    "confidence": "confirmed"
+   },
+   {
+    "field": "arch_family",
+    "value": "decoder",
+    "source_url": "https://www-cdn.anthropic.com/bd2a28d2535bfb0494cc8e2a3bf135d2e7523226/Model-Card-Claude-2.pdf",
+    "source_type": "model-card",
+    "date": "2023-07",
+    "date_basis": "model-release",
+    "confidence": "strongly-reported"
+   }
+  ],
+  "claude-3": [
+   {
+    "field": "context",
+    "value": "200000",
+    "source_url": "https://www.anthropic.com/news/claude-3-family",
+    "source_type": "vendor-blog",
+    "date": "2024-03",
+    "date_basis": "model-release",
+    "confidence": "confirmed"
+   },
+   {
+    "field": "modality",
+    "value": "text+image input",
+    "source_url": "https://www.anthropic.com/news/claude-3-family",
+    "source_type": "vendor-blog",
+    "date": "2024-03",
+    "date_basis": "model-release",
+    "confidence": "confirmed"
+   }
+  ],
+  "claude-4": [
+   {
+    "field": "context",
+    "value": "200000",
+    "source_url": "https://www.anthropic.com/news/claude-4",
+    "source_type": "vendor-blog",
+    "date": "2025-05",
+    "date_basis": "model-release",
+    "confidence": "confirmed"
+   },
+   {
+    "field": "reasoning",
+    "value": "hybrid (extended thinking toggle)",
+    "source_url": "https://www.anthropic.com/news/claude-4",
+    "source_type": "vendor-blog",
+    "date": "2025-05",
+    "date_basis": "model-release",
+    "confidence": "confirmed"
+   }
+  ],
+  "gemini-1": [
+   {
+    "field": "attention",
+    "value": "MQA",
+    "source_url": "https://arxiv.org/abs/2312.11805",
+    "source_type": "vendor-report",
+    "date": "2023-12",
+    "date_basis": "model-release",
+    "confidence": "confirmed"
+   },
+   {
+    "field": "context",
+    "value": "32768",
+    "source_url": "https://arxiv.org/abs/2312.11805",
+    "source_type": "vendor-report",
+    "date": "2023-12",
+    "date_basis": "model-release",
+    "confidence": "confirmed"
+   },
+   {
+    "field": "modality",
+    "value": "native multimodal (interleaved text, image, audio, video)",
+    "source_url": "https://arxiv.org/abs/2312.11805",
+    "source_type": "vendor-report",
+    "date": "2023-12",
+    "date_basis": "model-release",
+    "confidence": "confirmed"
+   }
+  ],
+  "gemini-1-5": [
+   {
+    "field": "moe_experts",
+    "value": "sparse MoE (count undisclosed)",
+    "source_url": "https://arxiv.org/abs/2403.05530",
+    "source_type": "vendor-report",
+    "date": "2024-02",
+    "date_basis": "model-release",
+    "confidence": "confirmed"
+   },
+   {
+    "field": "context",
+    "value": "1000000",
+    "source_url": "https://arxiv.org/abs/2403.05530",
+    "source_type": "vendor-report",
+    "date": "2024-02",
+    "date_basis": "model-release",
+    "confidence": "confirmed"
+   }
+  ],
+  "gemini-2-5": [
+   {
+    "field": "moe_experts",
+    "value": "sparse MoE (count undisclosed)",
+    "source_url": "https://arxiv.org/abs/2507.06261",
+    "source_type": "vendor-report",
+    "date": "2025-03",
+    "date_basis": "model-release",
+    "confidence": "confirmed"
+   },
+   {
+    "field": "context",
+    "value": "1000000",
+    "source_url": "https://arxiv.org/abs/2507.06261",
+    "source_type": "vendor-report",
+    "date": "2025-03",
+    "date_basis": "model-release",
+    "confidence": "confirmed"
+   },
+   {
+    "field": "reasoning",
+    "value": "thinking model with thinking budget",
+    "source_url": "https://arxiv.org/abs/2507.06261",
+    "source_type": "vendor-report",
+    "date": "2025-03",
+    "date_basis": "model-release",
+    "confidence": "confirmed"
+   }
+  ],
+  "gemini-3": [
+   {
+    "field": "moe_experts",
+    "value": "sparse MoE (count undisclosed)",
+    "source_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-3-Pro-Model-Card.pdf",
+    "source_type": "model-card",
+    "date": "2025-11",
+    "date_basis": "model-release",
+    "confidence": "confirmed"
+   },
+   {
+    "field": "context",
+    "value": "1000000",
+    "source_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-3-Pro-Model-Card.pdf",
+    "source_type": "model-card",
+    "date": "2025-11",
+    "date_basis": "model-release",
+    "confidence": "confirmed"
+   },
+   {
+    "field": "modality",
+    "value": "native multimodal text/vision/audio input, 64K output",
+    "source_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-3-Pro-Model-Card.pdf",
+    "source_type": "model-card",
+    "date": "2025-11",
+    "date_basis": "model-release",
+    "confidence": "confirmed"
+   }
+  ],
+  "gopher": [
+   {
+    "field": "norm",
+    "value": "rmsnorm",
+    "source_url": "https://arxiv.org/abs/2112.11446",
+    "source_type": "vendor-report",
+    "date": "2021-12",
+    "date_basis": "model-release",
+    "confidence": "confirmed"
+   },
+   {
+    "field": "positional",
+    "value": "relative (Transformer-XL)",
+    "source_url": "https://arxiv.org/abs/2112.11446",
+    "source_type": "vendor-report",
+    "date": "2021-12",
+    "date_basis": "model-release",
+    "confidence": "confirmed"
+   },
+   {
+    "field": "activation",
+    "value": "gelu",
+    "source_url": "https://arxiv.org/abs/2112.11446",
+    "source_type": "vendor-report",
+    "date": "2021-12",
+    "date_basis": "model-release",
+    "confidence": "speculative"
+   },
+   {
+    "field": "context",
+    "value": "2048",
+    "source_url": "https://arxiv.org/abs/2112.11446",
+    "source_type": "vendor-report",
+    "date": "2021-12",
+    "date_basis": "model-release",
+    "confidence": "confirmed"
+   },
+   {
+    "field": "vocab",
+    "value": "32000",
+    "source_url": "https://arxiv.org/abs/2112.11446",
+    "source_type": "vendor-report",
+    "date": "2021-12",
+    "date_basis": "model-release",
+    "confidence": "confirmed"
+   }
+  ],
+  "gpt-3": [
+   {
+    "field": "attention",
+    "value": "MHA, alternating dense and locally banded sparse attention",
+    "source_url": "https://arxiv.org/abs/2005.14165",
+    "source_type": "vendor-report",
+    "date": "2020-05",
+    "date_basis": "model-release",
+    "confidence": "confirmed"
+   },
+   {
+    "field": "norm_position",
+    "value": "pre",
+    "source_url": "https://arxiv.org/abs/2005.14165",
+    "source_type": "vendor-report",
+    "date": "2020-05",
+    "date_basis": "model-release",
+    "confidence": "confirmed"
+   },
+   {
+    "field": "context",
+    "value": "2048",
+    "source_url": "https://arxiv.org/abs/2005.14165",
+    "source_type": "vendor-report",
+    "date": "2020-05",
+    "date_basis": "model-release",
+    "confidence": "confirmed"
+   },
+   {
+    "field": "vocab",
+    "value": "50257",
+    "source_url": "https://arxiv.org/abs/2005.14165",
+    "source_type": "vendor-report",
+    "date": "2020-05",
+    "date_basis": "model-release",
+    "confidence": "strongly-reported"
+   }
+  ],
+  "gpt-4": [
+   {
+    "field": "moe_experts",
+    "value": "16",
+    "source_url": "https://semianalysis.com/2023/07/10/gpt-4-architecture-infrastructure/",
+    "source_type": "third-party",
+    "date": "2023-03",
+    "date_basis": "model-release",
+    "confidence": "speculative"
+   },
+   {
+    "field": "context",
+    "value": "32768",
+    "source_url": "https://openai.com/index/gpt-4-research/",
+    "source_type": "vendor-blog",
+    "date": "2023-03",
+    "date_basis": "model-release",
+    "confidence": "confirmed"
+   },
+   {
+    "field": "vocab",
+    "value": "100256",
+    "source_url": "https://github.com/openai/tiktoken",
+    "source_type": "vendor-repo",
+    "date": "2023-03",
+    "date_basis": "model-release",
+    "confidence": "strongly-reported"
+   },
+   {
+    "field": "modality",
+    "value": "text+image input",
+    "source_url": "https://arxiv.org/abs/2303.08774",
+    "source_type": "vendor-report",
+    "date": "2023-03",
+    "date_basis": "model-release",
+    "confidence": "confirmed"
+   },
+   {
+    "field": "arch_family",
+    "value": "decoder",
+    "source_url": "https://arxiv.org/abs/2303.08774",
+    "source_type": "vendor-report",
+    "date": "2023-03",
+    "date_basis": "model-release",
+    "confidence": "confirmed"
+   }
+  ],
+  "gpt-4o": [
+   {
+    "field": "context",
+    "value": "128000",
+    "source_url": "https://platform.openai.com/docs/models/gpt-4o",
+    "source_type": "vendor-blog",
+    "date": "2024-05",
+    "date_basis": "model-release",
+    "confidence": "confirmed"
+   },
+   {
+    "field": "vocab",
+    "value": "200019",
+    "source_url": "https://github.com/openai/tiktoken",
+    "source_type": "vendor-repo",
+    "date": "2024-05",
+    "date_basis": "model-release",
+    "confidence": "strongly-reported"
+   },
+   {
+    "field": "modality",
+    "value": "single end-to-end model over text, vision, audio",
+    "source_url": "https://openai.com/index/hello-gpt-4o/",
+    "source_type": "vendor-blog",
+    "date": "2024-05",
+    "date_basis": "model-release",
+    "confidence": "confirmed"
+   }
+  ],
+  "gpt-5": [
+   {
+    "field": "context",
+    "value": "400000",
+    "source_url": "https://platform.openai.com/docs/models/gpt-5",
+    "source_type": "vendor-blog",
+    "date": "2025-08",
+    "date_basis": "model-release",
+    "confidence": "confirmed"
+   },
+   {
+    "field": "system",
+    "value": "real-time router between a fast model and a thinking model",
+    "source_url": "https://openai.com/index/introducing-gpt-5/",
+    "source_type": "vendor-blog",
+    "date": "2025-08",
+    "date_basis": "model-release",
+    "confidence": "confirmed"
+   }
+  ],
+  "megatron-lm": [
+   {
+    "field": "attention",
+    "value": "MHA",
+    "source_url": "https://arxiv.org/abs/1909.08053",
+    "source_type": "vendor-report",
+    "date": "2019-09",
+    "date_basis": "model-release",
+    "confidence": "confirmed"
+   },
+   {
+    "field": "norm",
+    "value": "layernorm",
+    "source_url": "https://arxiv.org/abs/1909.08053",
+    "source_type": "vendor-report",
+    "date": "2019-09",
+    "date_basis": "model-release",
+    "confidence": "confirmed"
+   },
+   {
+    "field": "norm_position",
+    "value": "pre",
+    "source_url": "https://arxiv.org/abs/1909.08053",
+    "source_type": "vendor-report",
+    "date": "2019-09",
+    "date_basis": "model-release",
+    "confidence": "confirmed"
+   },
+   {
+    "field": "positional",
+    "value": "learned-absolute",
+    "source_url": "https://arxiv.org/abs/1909.08053",
+    "source_type": "vendor-report",
+    "date": "2019-09",
+    "date_basis": "model-release",
+    "confidence": "confirmed"
+   },
+   {
+    "field": "activation",
+    "value": "gelu",
+    "source_url": "https://arxiv.org/abs/1909.08053",
+    "source_type": "vendor-report",
+    "date": "2019-09",
+    "date_basis": "model-release",
+    "confidence": "confirmed"
+   },
+   {
+    "field": "context",
+    "value": "1024",
+    "source_url": "https://arxiv.org/abs/1909.08053",
+    "source_type": "vendor-report",
+    "date": "2019-09",
+    "date_basis": "model-release",
+    "confidence": "confirmed"
+   },
+   {
+    "field": "vocab",
+    "value": "51200",
+    "source_url": "https://arxiv.org/abs/1909.08053",
+    "source_type": "vendor-report",
+    "date": "2019-09",
+    "date_basis": "model-release",
+    "confidence": "confirmed"
+   }
+  ],
+  "mt-nlg": [
+   {
+    "field": "norm_position",
+    "value": "pre",
+    "source_url": "https://arxiv.org/abs/2201.11990",
+    "source_type": "vendor-report",
+    "date": "2022-01",
+    "date_basis": "model-release",
+    "confidence": "strongly-reported"
+   },
+   {
+    "field": "context",
+    "value": "2048",
+    "source_url": "https://arxiv.org/abs/2201.11990",
+    "source_type": "vendor-report",
+    "date": "2022-01",
+    "date_basis": "model-release",
+    "confidence": "confirmed"
+   },
+   {
+    "field": "vocab",
+    "value": "50257",
+    "source_url": "https://arxiv.org/abs/2201.11990",
+    "source_type": "vendor-report",
+    "date": "2022-01",
+    "date_basis": "model-release",
+    "confidence": "strongly-reported"
+   }
+  ],
+  "o1": [
+   {
+    "field": "context",
+    "value": "200000",
+    "source_url": "https://platform.openai.com/docs/models/o1",
+    "source_type": "vendor-blog",
+    "date": "2024-09",
+    "date_basis": "model-release",
+    "confidence": "confirmed"
+   }
+  ],
+  "palm": [
+   {
+    "field": "attention",
+    "value": "MQA, parallel attention+FFN, no biases",
+    "source_url": "https://arxiv.org/abs/2204.02311",
+    "source_type": "vendor-report",
+    "date": "2022-04",
+    "date_basis": "model-release",
+    "confidence": "confirmed"
+   },
+   {
+    "field": "positional",
+    "value": "rope",
+    "source_url": "https://arxiv.org/abs/2204.02311",
+    "source_type": "vendor-report",
+    "date": "2022-04",
+    "date_basis": "model-release",
+    "confidence": "confirmed"
+   },
+   {
+    "field": "activation",
+    "value": "swiglu",
+    "source_url": "https://arxiv.org/abs/2204.02311",
+    "source_type": "vendor-report",
+    "date": "2022-04",
+    "date_basis": "model-release",
+    "confidence": "confirmed"
+   },
+   {
+    "field": "context",
+    "value": "2048",
+    "source_url": "https://arxiv.org/abs/2204.02311",
+    "source_type": "vendor-report",
+    "date": "2022-04",
+    "date_basis": "model-release",
+    "confidence": "confirmed"
+   },
+   {
+    "field": "vocab",
+    "value": "256000",
+    "source_url": "https://arxiv.org/abs/2204.02311",
+    "source_type": "vendor-report",
+    "date": "2022-04",
+    "date_basis": "model-release",
+    "confidence": "confirmed"
+   }
+  ],
+  "palm-2": [
+   {
+    "field": "arch_family",
+    "value": "decoder",
+    "source_url": "https://arxiv.org/abs/2305.10403",
+    "source_type": "vendor-report",
+    "date": "2023-05",
+    "date_basis": "model-release",
+    "confidence": "strongly-reported"
+   }
+  ]
+ }
+}

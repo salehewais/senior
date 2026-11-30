@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Every part of the Transformer, since 2017</title>
+<meta name="description" content="How each part of the 2017 Transformer changed, year by year, with the paper behind every change.">
+<script>(function(){var d=document.documentElement;try{var m=localStorage.getItem('te-mode');if(m)d.dataset.mode=m;}catch(e){}})();</script>
+<link rel="preload" href="fonts/cmunrm.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="fonts/stix-two-text-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<noscript><style>.year-ctl, .map-tools, .map-wrap, .map-cap, .detail, #block { display: none !important; }</style></noscript>
+  <script type="module" src="assets/index-D_1D8eqE.js"></script>
+  <link rel="modulepreload" href="assets/shell-Cv16GUQ4.js">
+  <link rel="modulepreload" href="assets/data-BKlpDWOp.js">
+  <link rel="modulepreload" href="assets/figure-Cu0TenZv.js">
+  <link rel="stylesheet" href="assets/shell-T4o0LNhP.css">
+</head>
+<body>
+<header class="nav container">
+  <a class="wordmark" href="index.html" aria-label="Since Attention, home">since<span class="wordmark-sep">/</span>attention</a>
+  <nav aria-label="Site">
+    <a href="lane.html">Parts</a>
+    <a href="model.html">Models</a>
+    <a href="closed.html">Closed models</a>
+    <a href="trends.html">Trends</a>
+    <a href="data.html">Data</a>
+    <button type="button" class="mode" id="mode" aria-pressed="false" hidden>Blackboard</button>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="scrolly" id="figure" aria-labelledby="h-hero">
+    <div class="sticky container">
+      <div class="hero-text">
+        <h1 id="h-hero">Every part of the Transformer, since&nbsp;2017</h1>
+        <p class="lead">Drag the year. Figure 1 becomes the block models ship today.</p>
+        <a class="primary" href="index.html#lanes">Explore all 931 papers</a>
+        <div class="year-ctl">
+          <output class="year num" id="year-out" for="year">2017</output>
+          <label class="visually-hidden" for="year">Year</label>
+          <input type="range" id="year" min="2017" max="2026" step="1" value="2017" aria-describedby="changes-h">
+          <div class="ticks num" aria-hidden="true"><span>2017</span><span>2020</span><span>2023</span><span>2026</span></div>
+        </div>
+        <h2 class="changes-h" id="changes-h"><span id="ref-model">Transformer (base)</span></h2>
+        <p class="ref-cite" id="ref-cite">(Vaswani et al., 2017)</p>
+        <ol class="changes" id="changes" aria-live="polite"><li><a class="ref" href="lane.html%3Fl=attention.html#mha">Attention replaces recurrence</a></li><li><a class="ref" href="lane.html%3Fl=positional.html#sinusoid">Sinusoidal positions</a></li><li><a class="ref" href="lane.html%3Fl=normalization.html#postln">LayerNorm after each residual add</a></li></ol>
+      </div>
+      <figure class="fig">
+        <div class="tower-ctl" id="tower-ctl" role="group" aria-label="Tower shown in Figure 1" hidden>
+          <button type="button" data-tower="enc" aria-pressed="false">Encoder</button><button type="button" data-tower="dec" aria-pressed="true">Decoder</button>
+        </div>
+        <svg id="block" viewBox="0 0 560 900" role="img" aria-labelledby="fig-cap">
+          <title>The Transformer block as drawn in Figure 1 of the 2017 paper, redrawn for the selected year</title>
+        </svg>
+        <noscript><img class="noscript noscript-fig" src="figure-2017.svg" width="468" height="831" alt="Figure 1 as drawn in 2017: the encoder-decoder Transformer block. Its changes and facts are listed beside it."></noscript>
+        <p class="fig-error" id="fig-error" hidden></p>
+        <dl class="spec" id="spec"><div data-fact="context"><dt>Context <a class="basis basis-paper" href="https://arxiv.org/abs/1706.03762">paper</a></dt><dd class="num">n/a (sentence-level translation)</dd></div><div data-fact="vocab"><dt>Vocabulary <a class="basis basis-paper" href="https://arxiv.org/abs/1706.03762">paper</a></dt><dd class="num">≈37,000 shared BPE</dd></div><div data-fact="layers"><dt>Layers <a class="basis basis-paper" href="https://arxiv.org/abs/1706.03762">paper</a></dt><dd class="num">6 encoder, 6 decoder</dd></div><div data-fact="experts"><dt>Experts <a class="basis basis-paper" href="https://arxiv.org/abs/1706.03762">paper</a></dt><dd class="num">none</dd></div></dl>
+        <figcaption id="fig-cap"><span class="fig-n">Figure 1.</span> <span id="fig-cap-text">The Transformer, model architecture (2017).</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="lanes container" id="lanes" aria-labelledby="h-lanes">
+    <div class="lanes-head">
+      <h2 id="h-lanes">931 papers, 12 parts of the block</h2>
+      <p><span class="for-map">One line per part. Filled stations shipped in a flagship model. Zoom in and smaller papers get their names.</span><span class="for-tl">One line per part. Open a part for its most important papers, oldest first; filled stations shipped in a flagship model.</span></p>
+    </div>
+    <div class="map-tools">
+      <button type="button" id="zoom-in" aria-label="Zoom in">Zoom in</button>
+      <button type="button" id="zoom-out" aria-label="Zoom out">Zoom out</button>
+      <button type="button" id="zoom-reset">Show all years</button>
+      <label class="find"><span class="visually-hidden">Find a paper</span><input id="find" list="find-list" type="search" placeholder="Find a paper, e.g. YaRN" autocomplete="off"></label>
+      <datalist id="find-list"></datalist>
+      <span class="hint"><span class="hint-desk">Drag to pan, Ctrl and scroll to zoom.</span><span class="hint-touch">Swipe the map sideways for more years <span aria-hidden="true">→</span></span></span>
+    </div>
+    <div class="map-wrap" id="map-wrap">
+      <svg id="map" viewBox="0 0 1640 1730" role="group" aria-label="Subway map of papers by part of the block and year"></svg>
+    </div>
+    <div class="tl" id="timeline" hidden></div>
+    <p class="map-error" id="map-error" hidden></p>
+    <noscript>
+      <p class="map-noscript">The map is drawn with JavaScript. Each part of the block has its own page with its papers:</p>
+      <ol class="toc">
+        <li><a href="lane.html%3Fl=positional.html" style="--lane: var(--color-fig-embed)" title="How a model knows where each token sits in the sequence, from fixed sinusoids to rotary embeddings applied inside attention.">Positions</a></li>
+      <li><a href="lane.html%3Fl=attention.html" style="--lane: var(--color-fig-attn)" title="How each token gathers information from the others, and how the key/value cache that makes this costly has been shrunk.">Attention</a></li>
+      <li><a href="lane.html%3Fl=normalization.html" style="--lane: var(--color-fig-norm)" title="Where and how activations are rescaled so that deep stacks of layers train stably.">Normalization</a></li>
+      <li><a href="lane.html%3Fl=ffn.html" style="--lane: var(--color-fig-ffn)" title="The per-token feed-forward network, from a plain ReLU MLP to gated units and mixtures of experts that run only a few experts per token.">Feed-forward and MoE</a></li>
+      <li><a href="lane.html%3Fl=block.html" style="--lane: var(--color-fig-linear)" title="How sublayers are arranged inside a block and how blocks stack into a model, including hybrids that mix attention with recurrent or linear-attention layers.">Block and model shape</a></li>
+      <li><a href="lane.html%3Fl=context.html" style="--lane: var(--color-lane-context)" title="Methods for reading longer inputs than the model was trained on and for carrying memory across them.">Long context and memory</a></li>
+      <li><a href="lane.html%3Fl=tokenization.html" style="--lane: var(--color-lane-tokenization)" title="How text becomes token ids and vectors, from word pieces to byte-level BPE vocabularies.">Tokens and embeddings</a></li>
+      <li><a href="lane.html%3Fl=training.html" style="--lane: var(--color-lane-training)" title="The optimizers, schedules, precision and scaling rules used to pretrain a model.">Training recipe</a></li>
+      <li><a href="lane.html%3Fl=kernels.html" style="--lane: var(--color-lane-kernels)" title="Kernels and serving systems that run the same maths faster or cheaper, such as fused attention and paged KV caches.">Kernels and serving</a></li>
+      <li><a href="lane.html%3Fl=posttraining.html" style="--lane: var(--color-lane-posttraining)" title="What happens after pretraining: instruction tuning, preference optimisation and reinforcement learning for reasoning.">Post-training and reasoning</a></li>
+      <li><a href="lane.html%3Fl=multimodal.html" style="--lane: var(--color-lane-multimodal)" title="How images, audio and video are turned into tokens a Transformer reads alongside text.">Multimodal</a></li>
+      <li><a href="lane.html%3Fl=data.html" style="--lane: var(--color-lane-data)" title="How pretraining corpora are collected, filtered, deduplicated and mixed.">Pretraining data</a></li>
+      </ol>
+    </noscript>
+    <p class="map-cap"><span class="fig-n">Figure 2.</span> Every tracked paper at or near its arXiv v1 month; papers older than the 2017 paper share the shaded band.</p>
+    <aside class="detail" id="detail" aria-live="polite" data-empty hidden>
+      <p class="d-empty">Select a station to see its problem, fix and lineage.</p>
+      <div class="d-head">
+        <h3 id="d-name"></h3>
+        <p class="d-cite" id="d-cite"></p>
+        <p><a class="d-open" id="d-open" href="lane.html%3Fl=attention.html">Open part</a></p>
+      </div>
+      <dl>
+        <dt>Problem</dt><dd id="d-problem"></dd>
+        <dt>Fix</dt><dd id="d-fix"></dd>
+        <dt>Builds on</dt><dd id="d-builds"></dd>
+        <dt>Built upon by</dt><dd id="d-kids"></dd>
+        <dt>Shipped in</dt><dd id="d-shipped"></dd>
+      </dl>
+    </aside>
+  </section>
+  <section class="adoption container" id="adoption" aria-labelledby="h-adoption">
+    <h2 class="strip-h" id="h-adoption">Share of open decoder releases, by year</h2>
+    <p class="strip-note">Under each year, n: open releases whose config.json was read. Closed models are not counted.</p>
+    <ol class="strip">
+      <li style="--lane: var(--color-fig-embed)"><a class="strip-lane" href="lane.html%3Fl=positional.html">Positions</a><span class="strip-label">RoPE share</span><svg class="spark" viewBox="0 0 360 112" width="360" height="112" role="img" aria-label="RoPE share, 2018 to 2026 to date: 2018 0% of 1, 2019 0% of 1, 2021 100% of 1, 2022 33% of 3, 2023 100% of 10, 2024 90% of 21, 2025 75% of 24, 2026 71% of 14" style="--spark: var(--color-fig-embed)"><line class="base" x1="12" x2="348" y1="70" y2="70"/><line class="top" x1="12" x2="348" y1="8" y2="8"/><polygon class="area" points="12.0,70 12.0,70.0 54.0,70.0 54.0,70"/><polyline class="line" points="12.0,70.0 54.0,70.0"/><polygon class="area" points="138.0,70 138.0,8.0 180.0,49.3 222.0,8.0 264.0,13.9 306.0,23.5 348.0,25.7 348.0,70"/><polyline class="line" points="138.0,8.0 180.0,49.3 222.0,8.0 264.0,13.9 306.0,23.5 348.0,25.7"/><g><title>2018: 0 of 1 releases (0%)</title><circle class="dot" cx="12.0" cy="70.0" r="3"/><text class="n" x="12.0" y="90">1</text></g><g><title>2019: 0 of 1 releases (0%)</title><circle class="dot" cx="54.0" cy="70.0" r="3"/><text class="n" x="54.0" y="90">1</text></g><g><title>2020: no releases</title><text class="n" x="96.0" y="90">0</text></g><g><title>2021: 1 of 1 releases (100%)</title><circle class="dot" cx="138.0" cy="8.0" r="3"/><text class="n" x="138.0" y="90">1</text></g><g><title>2022: 1 of 3 releases (33%)</title><circle class="dot" cx="180.0" cy="49.3" r="3"/><text class="n" x="180.0" y="90">3</text></g><g><title>2023: 10 of 10 releases (100%)</title><circle class="dot" cx="222.0" cy="8.0" r="3"/><text class="n" x="222.0" y="90">10</text></g><g><title>2024: 19 of 21 releases (90%)</title><circle class="dot" cx="264.0" cy="13.9" r="3"/><text class="n" x="264.0" y="90">21</text></g><g><title>2025: 18 of 24 releases (75%)</title><circle class="dot" cx="306.0" cy="23.5" r="3"/><text class="n" x="306.0" y="90">24</text></g><g><title>2026 to date: 10 of 14 releases (71%)</title><circle class="dot last-dot" cx="348.0" cy="25.7" r="4.5"/><text class="n" x="348.0" y="90">14</text></g><text class="yl" x="6" y="109">2018</text><text class="yl" x="354" y="109" text-anchor="end">2026 to date</text></svg><p class="last-v num"><span class="last">71%</span> <span class="last-n">n=14</span></p></li>
+      <li style="--lane: var(--color-fig-attn)"><a class="strip-lane" href="lane.html%3Fl=attention.html">Attention</a><span class="strip-label">grouped-query attention share</span><svg class="spark" viewBox="0 0 360 112" width="360" height="112" role="img" aria-label="grouped-query attention share, 2018 to 2026 to date: 2018 0% of 1, 2019 0% of 1, 2021 0% of 1, 2022 0% of 3, 2023 60% of 10, 2024 57% of 21, 2025 83% of 24, 2026 50% of 14" style="--spark: var(--color-fig-attn)"><line class="base" x1="12" x2="348" y1="70" y2="70"/><line class="top" x1="12" x2="348" y1="8" y2="8"/><polygon class="area" points="12.0,70 12.0,70.0 54.0,70.0 54.0,70"/><polyline class="line" points="12.0,70.0 54.0,70.0"/><polygon class="area" points="138.0,70 138.0,70.0 180.0,70.0 222.0,32.8 264.0,34.6 306.0,18.3 348.0,39.0 348.0,70"/><polyline class="line" points="138.0,70.0 180.0,70.0 222.0,32.8 264.0,34.6 306.0,18.3 348.0,39.0"/><g><title>2018: 0 of 1 releases (0%)</title><circle class="dot" cx="12.0" cy="70.0" r="3"/><text class="n" x="12.0" y="90">1</text></g><g><title>2019: 0 of 1 releases (0%)</title><circle class="dot" cx="54.0" cy="70.0" r="3"/><text class="n" x="54.0" y="90">1</text></g><g><title>2020: no releases</title><text class="n" x="96.0" y="90">0</text></g><g><title>2021: 0 of 1 releases (0%)</title><circle class="dot" cx="138.0" cy="70.0" r="3"/><text class="n" x="138.0" y="90">1</text></g><g><title>2022: 0 of 3 releases (0%)</title><circle class="dot" cx="180.0" cy="70.0" r="3"/><text class="n" x="180.0" y="90">3</text></g><g><title>2023: 6 of 10 releases (60%)</title><circle class="dot" cx="222.0" cy="32.8" r="3"/><text class="n" x="222.0" y="90">10</text></g><g><title>2024: 12 of 21 releases (57%)</title><circle class="dot" cx="264.0" cy="34.6" r="3"/><text class="n" x="264.0" y="90">21</text></g><g><title>2025: 20 of 24 releases (83%)</title><circle class="dot" cx="306.0" cy="18.3" r="3"/><text class="n" x="306.0" y="90">24</text></g><g><title>2026 to date: 7 of 14 releases (50%)</title><circle class="dot last-dot" cx="348.0" cy="39.0" r="4.5"/><text class="n" x="348.0" y="90">14</text></g><text class="yl" x="6" y="109">2018</text><text class="yl" x="354" y="109" text-anchor="end">2026 to date</text></svg><p class="last-v num"><span class="last">50%</span> <span class="last-n">n=14</span></p></li>
+      <li style="--lane: var(--color-fig-norm)"><a class="strip-lane" href="lane.html%3Fl=normalization.html">Normalization</a><span class="strip-label">RMSNorm share</span><svg class="spark" viewBox="0 0 360 112" width="360" height="112" role="img" aria-label="RMSNorm share, 2018 to 2026 to date: 2018 0% of 1, 2019 0% of 1, 2021 0% of 1, 2022 0% of 3, 2023 60% of 10, 2024 90% of 21, 2025 96% of 24, 2026 93% of 14" style="--spark: var(--color-fig-norm)"><line class="base" x1="12" x2="348" y1="70" y2="70"/><line class="top" x1="12" x2="348" y1="8" y2="8"/><polygon class="area" points="12.0,70 12.0,70.0 54.0,70.0 54.0,70"/><polyline class="line" points="12.0,70.0 54.0,70.0"/><polygon class="area" points="138.0,70 138.0,70.0 180.0,70.0 222.0,32.8 264.0,13.9 306.0,10.6 348.0,12.4 348.0,70"/><polyline class="line" points="138.0,70.0 180.0,70.0 222.0,32.8 264.0,13.9 306.0,10.6 348.0,12.4"/><g><title>2018: 0 of 1 releases (0%)</title><circle class="dot" cx="12.0" cy="70.0" r="3"/><text class="n" x="12.0" y="90">1</text></g><g><title>2019: 0 of 1 releases (0%)</title><circle class="dot" cx="54.0" cy="70.0" r="3"/><text class="n" x="54.0" y="90">1</text></g><g><title>2020: no releases</title><text class="n" x="96.0" y="90">0</text></g><g><title>2021: 0 of 1 releases (0%)</title><circle class="dot" cx="138.0" cy="70.0" r="3"/><text class="n" x="138.0" y="90">1</text></g><g><title>2022: 0 of 3 releases (0%)</title><circle class="dot" cx="180.0" cy="70.0" r="3"/><text class="n" x="180.0" y="90">3</text></g><g><title>2023: 6 of 10 releases (60%)</title><circle class="dot" cx="222.0" cy="32.8" r="3"/><text class="n" x="222.0" y="90">10</text></g><g><title>2024: 19 of 21 releases (90%)</title><circle class="dot" cx="264.0" cy="13.9" r="3"/><text class="n" x="264.0" y="90">21</text></g><g><title>2025: 23 of 24 releases (96%)</title><circle class="dot" cx="306.0" cy="10.6" r="3"/><text class="n" x="306.0" y="90">24</text></g><g><title>2026 to date: 13 of 14 releases (93%)</title><circle class="dot last-dot" cx="348.0" cy="12.4" r="4.5"/><text class="n" x="348.0" y="90">14</text></g><text class="yl" x="6" y="109">2018</text><text class="yl" x="354" y="109" text-anchor="end">2026 to date</text></svg><p class="last-v num"><span class="last">93%</span> <span class="last-n">n=14</span></p></li>
+      <li style="--lane: var(--color-fig-ffn)"><a class="strip-lane" href="lane.html%3Fl=ffn.html">Feed-forward and MoE</a><span class="strip-label">mixture-of-experts share</span><svg class="spark" viewBox="0 0 360 112" width="360" height="112" role="img" aria-label="mixture-of-experts share, 2018 to 2026 to date: 2018 0% of 1, 2019 0% of 1, 2021 0% of 1, 2022 0% of 3, 2023 10% of 10, 2024 29% of 21, 2025 75% of 24, 2026 86% of 14" style="--spark: var(--color-fig-ffn)"><line class="base" x1="12" x2="348" y1="70" y2="70"/><line class="top" x1="12" x2="348" y1="8" y2="8"/><polygon class="area" points="12.0,70 12.0,70.0 54.0,70.0 54.0,70"/><polyline class="line" points="12.0,70.0 54.0,70.0"/><polygon class="area" points="138.0,70 138.0,70.0 180.0,70.0 222.0,63.8 264.0,52.3 306.0,23.5 348.0,16.9 348.0,70"/><polyline class="line" points="138.0,70.0 180.0,70.0 222.0,63.8 264.0,52.3 306.0,23.5 348.0,16.9"/><g><title>2018: 0 of 1 releases (0%)</title><circle class="dot" cx="12.0" cy="70.0" r="3"/><text class="n" x="12.0" y="90">1</text></g><g><title>2019: 0 of 1 releases (0%)</title><circle class="dot" cx="54.0" cy="70.0" r="3"/><text class="n" x="54.0" y="90">1</text></g><g><title>2020: no releases</title><text class="n" x="96.0" y="90">0</text></g><g><title>2021: 0 of 1 releases (0%)</title><circle class="dot" cx="138.0" cy="70.0" r="3"/><text class="n" x="138.0" y="90">1</text></g><g><title>2022: 0 of 3 releases (0%)</title><circle class="dot" cx="180.0" cy="70.0" r="3"/><text class="n" x="180.0" y="90">3</text></g><g><title>2023: 1 of 10 releases (10%)</title><circle class="dot" cx="222.0" cy="63.8" r="3"/><text class="n" x="222.0" y="90">10</text></g><g><title>2024: 6 of 21 releases (29%)</title><circle class="dot" cx="264.0" cy="52.3" r="3"/><text class="n" x="264.0" y="90">21</text></g><g><title>2025: 18 of 24 releases (75%)</title><circle class="dot" cx="306.0" cy="23.5" r="3"/><text class="n" x="306.0" y="90">24</text></g><g><title>2026 to date: 12 of 14 releases (86%)</title><circle class="dot last-dot" cx="348.0" cy="16.9" r="4.5"/><text class="n" x="348.0" y="90">14</text></g><text class="yl" x="6" y="109">2018</text><text class="yl" x="354" y="109" text-anchor="end">2026 to date</text></svg><p class="last-v num"><span class="last">86%</span> <span class="last-n">n=14</span></p></li>
+      <li style="--lane: var(--color-fig-linear)"><a class="strip-lane" href="lane.html%3Fl=block.html">Block and model shape</a><span class="strip-label">hybrid models</span><svg class="spark" viewBox="0 0 360 112" width="360" height="112" role="img" aria-label="hybrid models, 2018 to 2026 to date: 2018 0% of 1, 2019 0% of 1, 2021 0% of 1, 2022 0% of 3, 2023 0% of 10, 2024 14% of 21, 2025 58% of 24, 2026 71% of 14" style="--spark: var(--color-fig-linear)"><line class="base" x1="12" x2="348" y1="70" y2="70"/><line class="top" x1="12" x2="348" y1="8" y2="8"/><polygon class="area" points="12.0,70 12.0,70.0 54.0,70.0 54.0,70"/><polyline class="line" points="12.0,70.0 54.0,70.0"/><polygon class="area" points="138.0,70 138.0,70.0 180.0,70.0 222.0,70.0 264.0,61.1 306.0,33.8 348.0,25.7 348.0,70"/><polyline class="line" points="138.0,70.0 180.0,70.0 222.0,70.0 264.0,61.1 306.0,33.8 348.0,25.7"/><g><title>2018: 0 of 1 releases (0%)</title><circle class="dot" cx="12.0" cy="70.0" r="3"/><text class="n" x="12.0" y="90">1</text></g><g><title>2019: 0 of 1 releases (0%)</title><circle class="dot" cx="54.0" cy="70.0" r="3"/><text class="n" x="54.0" y="90">1</text></g><g><title>2020: no releases</title><text class="n" x="96.0" y="90">0</text></g><g><title>2021: 0 of 1 releases (0%)</title><circle class="dot" cx="138.0" cy="70.0" r="3"/><text class="n" x="138.0" y="90">1</text></g><g><title>2022: 0 of 3 releases (0%)</title><circle class="dot" cx="180.0" cy="70.0" r="3"/><text class="n" x="180.0" y="90">3</text></g><g><title>2023: 0 of 10 releases (0%)</title><circle class="dot" cx="222.0" cy="70.0" r="3"/><text class="n" x="222.0" y="90">10</text></g><g><title>2024: 3 of 21 releases (14%)</title><circle class="dot" cx="264.0" cy="61.1" r="3"/><text class="n" x="264.0" y="90">21</text></g><g><title>2025: 14 of 24 releases (58%)</title><circle class="dot" cx="306.0" cy="33.8" r="3"/><text class="n" x="306.0" y="90">24</text></g><g><title>2026 to date: 10 of 14 releases (71%)</title><circle class="dot last-dot" cx="348.0" cy="25.7" r="4.5"/><text class="n" x="348.0" y="90">14</text></g><text class="yl" x="6" y="109">2018</text><text class="yl" x="354" y="109" text-anchor="end">2026 to date</text></svg><p class="last-v num"><span class="last">71%</span> <span class="last-n">n=14</span></p></li>
+    </ol>
+  </section>
+</main>
+
+<footer class="foot container"><p>Built 2026-11-29 from 931 papers and 83 model configs read at pinned commits (89 open releases tracked; 0 gated, 6 missing). Data commit 00ed15d. <a href="fonts/OFL.txt">Font licences</a>.</p></footer>
+</body>
+</html>

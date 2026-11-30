@@ -1,0 +1,32 @@
+{
+ "build_date": "2026-11-29T14:12:28+00:00",
+ "git_sha": "00ed15d79748dcca1863835788a19eb451a4917a",
+ "git_dirty": false,
+ "data_as_of": "2026-09",
+ "counts": {
+  "releases": 89,
+  "access": {
+   "ok": 83,
+   "refused": 0,
+   "missing": 6
+  },
+  "papers": 931,
+  "reported_models": 18,
+  "reported_claims": 60,
+  "reference_years": 10
+ },
+ "files": [
+  "adoption.csv",
+  "adoption.json",
+  "lanes.json",
+  "meta.json",
+  "papers.bib",
+  "papers.csv",
+  "papers.json",
+  "reference.json",
+  "reported.json",
+  "shipped.csv",
+  "shipped.json",
+  "trends.json"
+ ]
+}

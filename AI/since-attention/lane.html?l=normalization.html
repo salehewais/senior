@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parts of the block · Since Attention</title>
+<meta name="description" content="One page per part: its papers, the problem each solved, and how often open releases ship each variant.">
+<script>(function(){var d=document.documentElement;try{var m=localStorage.getItem('te-mode');if(m)d.dataset.mode=m;}catch(e){}})();</script>
+<link rel="preload" href="fonts/cmunrm.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="fonts/stix-two-text-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" src="assets/lane-BzUppzjE.js"></script>
+  <link rel="modulepreload" href="assets/shell-Cv16GUQ4.js">
+  <link rel="modulepreload" href="assets/data-BKlpDWOp.js">
+  <link rel="modulepreload" href="assets/provenance-Bh33YfuP.js">
+  <link rel="stylesheet" href="assets/shell-T4o0LNhP.css">
+</head>
+<body>
+<header class="nav container">
+  <a class="wordmark" href="index.html" aria-label="Since Attention, home">since<span class="wordmark-sep">/</span>attention</a>
+  <nav aria-label="Site">
+    <a href="lane.html" aria-current="page">Parts</a>
+    <a href="model.html">Models</a>
+    <a href="closed.html">Closed models</a>
+    <a href="trends.html">Trends</a>
+    <a href="data.html">Data</a>
+    <button type="button" class="mode" id="mode" aria-pressed="false" hidden>Blackboard</button>
+  </nav>
+</header>
+
+<main id="lane" class="page container lane">
+  <noscript>
+    <h1>Parts of the block</h1>
+    <p class="lead">Each part’s page is drawn with JavaScript from the site’s data files.</p>
+    <p>Without it, every paper is in <a href="data/papers.bib">papers.bib</a> and <a href="data/papers.json">papers.json</a>. <a href="index.html">Back to Figure 1</a>.</p>
+    <ul class="parts"><li><a href="lane.html%3Fl=positional.html" style="--lane: var(--color-fig-embed)" title="How a model knows where each token sits in the sequence, from fixed sinusoids to rotary embeddings applied inside attention.">Positions</a></li>
+      <li><a href="lane.html%3Fl=attention.html" style="--lane: var(--color-fig-attn)" title="How each token gathers information from the others, and how the key/value cache that makes this costly has been shrunk.">Attention</a></li>
+      <li><a href="lane.html%3Fl=normalization.html" style="--lane: var(--color-fig-norm)" title="Where and how activations are rescaled so that deep stacks of layers train stably.">Normalization</a></li>
+      <li><a href="lane.html%3Fl=ffn.html" style="--lane: var(--color-fig-ffn)" title="The per-token feed-forward network, from a plain ReLU MLP to gated units and mixtures of experts that run only a few experts per token.">Feed-forward and MoE</a></li>
+      <li><a href="lane.html%3Fl=block.html" style="--lane: var(--color-fig-linear)" title="How sublayers are arranged inside a block and how blocks stack into a model, including hybrids that mix attention with recurrent or linear-attention layers.">Block and model shape</a></li>
+      <li><a href="lane.html%3Fl=context.html" style="--lane: var(--color-lane-context)" title="Methods for reading longer inputs than the model was trained on and for carrying memory across them.">Long context and memory</a></li>
+      <li><a href="lane.html%3Fl=tokenization.html" style="--lane: var(--color-lane-tokenization)" title="How text becomes token ids and vectors, from word pieces to byte-level BPE vocabularies.">Tokens and embeddings</a></li>
+      <li><a href="lane.html%3Fl=training.html" style="--lane: var(--color-lane-training)" title="The optimizers, schedules, precision and scaling rules used to pretrain a model.">Training recipe</a></li>
+      <li><a href="lane.html%3Fl=kernels.html" style="--lane: var(--color-lane-kernels)" title="Kernels and serving systems that run the same maths faster or cheaper, such as fused attention and paged KV caches.">Kernels and serving</a></li>
+      <li><a href="lane.html%3Fl=posttraining.html" style="--lane: var(--color-lane-posttraining)" title="What happens after pretraining: instruction tuning, preference optimisation and reinforcement learning for reasoning.">Post-training and reasoning</a></li>
+      <li><a href="lane.html%3Fl=multimodal.html" style="--lane: var(--color-lane-multimodal)" title="How images, audio and video are turned into tokens a Transformer reads alongside text.">Multimodal</a></li>
+      <li><a href="lane.html%3Fl=data.html" style="--lane: var(--color-lane-data)" title="How pretraining corpora are collected, filtered, deduplicated and mixed.">Pretraining data</a></li></ul>
+  </noscript>
+</main>
+
+<footer class="foot container"><p>Built 2026-11-29 from 931 papers and 83 model configs read at pinned commits (89 open releases tracked; 0 gated, 6 missing). Data commit 00ed15d. <a href="fonts/OFL.txt">Font licences</a>.</p></footer>
+</body>
+</html>

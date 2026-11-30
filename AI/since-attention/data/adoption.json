@@ -1,0 +1,8535 @@
+{
+ "attention": {
+  "attention": {
+   "decoder": {
+    "year": [
+     {
+      "period": "2018",
+      "variant": "MHA",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-1"
+      ]
+     },
+     {
+      "period": "2019",
+      "variant": "MHA",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-2"
+      ]
+     },
+     {
+      "period": "2021",
+      "variant": "MHA",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-j"
+      ]
+     },
+     {
+      "period": "2022",
+      "variant": "MHA",
+      "count": 3,
+      "total": 3,
+      "share": 1.0,
+      "model_ids": [
+       "bloom",
+       "gpt-neox-20b",
+       "opt"
+      ]
+     },
+     {
+      "period": "2023",
+      "variant": "GQA",
+      "count": 6,
+      "total": 10,
+      "share": 0.6,
+      "model_ids": [
+       "deepseek-llm",
+       "falcon-40b",
+       "llama-2",
+       "mistral-7b",
+       "mixtral-8x7b",
+       "yi"
+      ]
+     },
+     {
+      "period": "2023",
+      "variant": "MHA",
+      "count": 4,
+      "total": 10,
+      "share": 0.4,
+      "model_ids": [
+       "phi-1",
+       "phi-2",
+       "pythia",
+       "qwen-1"
+      ]
+     },
+     {
+      "period": "2024",
+      "variant": "GQA",
+      "count": 12,
+      "total": 21,
+      "share": 0.5714,
+      "model_ids": [
+       "gemma-2",
+       "glm-4",
+       "granite-3",
+       "jamba",
+       "jamba-1-5",
+       "llama-3",
+       "llama-3-1",
+       "mistral-large-2",
+       "mixtral-8x22b",
+       "phi-4",
+       "qwen-2",
+       "qwen-2-5"
+      ]
+     },
+     {
+      "period": "2024",
+      "variant": "MHA",
+      "count": 7,
+      "total": 21,
+      "share": 0.3333,
+      "model_ids": [
+       "command-r",
+       "deepseekmoe",
+       "gemma-1",
+       "olmo-1",
+       "olmo-2",
+       "phi-3",
+       "qwen-1-5"
+      ]
+     },
+     {
+      "period": "2024",
+      "variant": "MLA",
+      "count": 2,
+      "total": 21,
+      "share": 0.0952,
+      "model_ids": [
+       "deepseek-v2",
+       "deepseek-v3"
+      ]
+     },
+     {
+      "period": "2025",
+      "variant": "GQA",
+      "count": 20,
+      "total": 24,
+      "share": 0.8333,
+      "model_ids": [
+       "command-a",
+       "ernie-4-5",
+       "falcon-h1",
+       "gemma-3",
+       "gemma-3n",
+       "glm-4-5",
+       "gpt-oss",
+       "granite-4",
+       "grok-2",
+       "llama-4",
+       "mimo-v2-flash",
+       "minimax-01",
+       "minimax-m1",
+       "minimax-m2",
+       "nemotron-3",
+       "olmo-3",
+       "qwen-3",
+       "qwen3-next",
+       "qwen3-vl",
+       "smollm3"
+      ]
+     },
+     {
+      "period": "2025",
+      "variant": "MLA",
+      "count": 4,
+      "total": 24,
+      "share": 0.1667,
+      "model_ids": [
+       "deepseek-v3-2",
+       "kimi-k2",
+       "kimi-linear",
+       "longcat-flash"
+      ]
+     },
+     {
+      "period": "2026",
+      "variant": "GQA",
+      "count": 7,
+      "total": 14,
+      "share": 0.5,
+      "model_ids": [
+       "command-a-plus",
+       "gemma-4",
+       "hy3",
+       "minimax-m3",
+       "qwen-3-5",
+       "qwen-3-8",
+       "step-3-5-flash"
+      ]
+     },
+     {
+      "period": "2026",
+      "variant": "MHA",
+      "count": 1,
+      "total": 14,
+      "share": 0.0714,
+      "model_ids": [
+       "olmo-hybrid"
+      ]
+     },
+     {
+      "period": "2026",
+      "variant": "MLA",
+      "count": 5,
+      "total": 14,
+      "share": 0.3571,
+      "model_ids": [
+       "glm-5",
+       "kimi-k2-5",
+       "kimi-k3",
+       "ling-2-6",
+       "mistral-large-4"
+      ]
+     },
+     {
+      "period": "2026",
+      "variant": "MQA",
+      "count": 1,
+      "total": 14,
+      "share": 0.0714,
+      "model_ids": [
+       "deepseek-v4"
+      ]
+     }
+    ],
+    "quarter": [
+     {
+      "period": "2018Q2",
+      "variant": "MHA",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-1"
+      ]
+     },
+     {
+      "period": "2019Q1",
+      "variant": "MHA",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-2"
+      ]
+     },
+     {
+      "period": "2021Q2",
+      "variant": "MHA",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-j"
+      ]
+     },
+     {
+      "period": "2022Q2",
+      "variant": "MHA",
+      "count": 2,
+      "total": 2,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-neox-20b",
+       "opt"
+      ]
+     },
+     {
+      "period": "2022Q3",
+      "variant": "MHA",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "bloom"
+      ]
+     },
+     {
+      "period": "2023Q2",
+      "variant": "GQA",
+      "count": 1,
+      "total": 3,
+      "share": 0.3333,
+      "model_ids": [
+       "falcon-40b"
+      ]
+     },
+     {
+      "period": "2023Q2",
+      "variant": "MHA",
+      "count": 2,
+      "total": 3,
+      "share": 0.6667,
+      "model_ids": [
+       "phi-1",
+       "pythia"
+      ]
+     },
+     {
+      "period": "2023Q3",
+      "variant": "GQA",
+      "count": 2,
+      "total": 3,
+      "share": 0.6667,
+      "model_ids": [
+       "llama-2",
+       "mistral-7b"
+      ]
+     },
+     {
+      "period": "2023Q3",
+      "variant": "MHA",
+      "count": 1,
+      "total": 3,
+      "share": 0.3333,
+      "model_ids": [
+       "qwen-1"
+      ]
+     },
+     {
+      "period": "2023Q4",
+      "variant": "GQA",
+      "count": 3,
+      "total": 4,
+      "share": 0.75,
+      "model_ids": [
+       "deepseek-llm",
+       "mixtral-8x7b",
+       "yi"
+      ]
+     },
+     {
+      "period": "2023Q4",
+      "variant": "MHA",
+      "count": 1,
+      "total": 4,
+      "share": 0.25,
+      "model_ids": [
+       "phi-2"
+      ]
+     },
+     {
+      "period": "2024Q1",
+      "variant": "GQA",
+      "count": 1,
+      "total": 6,
+      "share": 0.1667,
+      "model_ids": [
+       "jamba"
+      ]
+     },
+     {
+      "period": "2024Q1",
+      "variant": "MHA",
+      "count": 5,
+      "total": 6,
+      "share": 0.8333,
+      "model_ids": [
+       "command-r",
+       "deepseekmoe",
+       "gemma-1",
+       "olmo-1",
+       "qwen-1-5"
+      ]
+     },
+     {
+      "period": "2024Q2",
+      "variant": "GQA",
+      "count": 5,
+      "total": 7,
+      "share": 0.7143,
+      "model_ids": [
+       "gemma-2",
+       "glm-4",
+       "llama-3",
+       "mixtral-8x22b",
+       "qwen-2"
+      ]
+     },
+     {
+      "period": "2024Q2",
+      "variant": "MHA",
+      "count": 1,
+      "total": 7,
+      "share": 0.1429,
+      "model_ids": [
+       "phi-3"
+      ]
+     },
+     {
+      "period": "2024Q2",
+      "variant": "MLA",
+      "count": 1,
+      "total": 7,
+      "share": 0.1429,
+      "model_ids": [
+       "deepseek-v2"
+      ]
+     },
+     {
+      "period": "2024Q3",
+      "variant": "GQA",
+      "count": 4,
+      "total": 4,
+      "share": 1.0,
+      "model_ids": [
+       "jamba-1-5",
+       "llama-3-1",
+       "mistral-large-2",
+       "qwen-2-5"
+      ]
+     },
+     {
+      "period": "2024Q4",
+      "variant": "GQA",
+      "count": 2,
+      "total": 4,
+      "share": 0.5,
+      "model_ids": [
+       "granite-3",
+       "phi-4"
+      ]
+     },
+     {
+      "period": "2024Q4",
+      "variant": "MHA",
+      "count": 1,
+      "total": 4,
+      "share": 0.25,
+      "model_ids": [
+       "olmo-2"
+      ]
+     },
+     {
+      "period": "2024Q4",
+      "variant": "MLA",
+      "count": 1,
+      "total": 4,
+      "share": 0.25,
+      "model_ids": [
+       "deepseek-v3"
+      ]
+     },
+     {
+      "period": "2025Q1",
+      "variant": "GQA",
+      "count": 3,
+      "total": 3,
+      "share": 1.0,
+      "model_ids": [
+       "command-a",
+       "gemma-3",
+       "minimax-01"
+      ]
+     },
+     {
+      "period": "2025Q2",
+      "variant": "GQA",
+      "count": 6,
+      "total": 6,
+      "share": 1.0,
+      "model_ids": [
+       "ernie-4-5",
+       "falcon-h1",
+       "gemma-3n",
+       "llama-4",
+       "minimax-m1",
+       "qwen-3"
+      ]
+     },
+     {
+      "period": "2025Q3",
+      "variant": "GQA",
+      "count": 6,
+      "total": 8,
+      "share": 0.75,
+      "model_ids": [
+       "glm-4-5",
+       "gpt-oss",
+       "grok-2",
+       "qwen3-next",
+       "qwen3-vl",
+       "smollm3"
+      ]
+     },
+     {
+      "period": "2025Q3",
+      "variant": "MLA",
+      "count": 2,
+      "total": 8,
+      "share": 0.25,
+      "model_ids": [
+       "kimi-k2",
+       "longcat-flash"
+      ]
+     },
+     {
+      "period": "2025Q4",
+      "variant": "GQA",
+      "count": 5,
+      "total": 7,
+      "share": 0.7143,
+      "model_ids": [
+       "granite-4",
+       "mimo-v2-flash",
+       "minimax-m2",
+       "nemotron-3",
+       "olmo-3"
+      ]
+     },
+     {
+      "period": "2025Q4",
+      "variant": "MLA",
+      "count": 2,
+      "total": 7,
+      "share": 0.2857,
+      "model_ids": [
+       "deepseek-v3-2",
+       "kimi-linear"
+      ]
+     },
+     {
+      "period": "2026Q1",
+      "variant": "GQA",
+      "count": 2,
+      "total": 5,
+      "share": 0.4,
+      "model_ids": [
+       "qwen-3-5",
+       "step-3-5-flash"
+      ]
+     },
+     {
+      "period": "2026Q1",
+      "variant": "MHA",
+      "count": 1,
+      "total": 5,
+      "share": 0.2,
+      "model_ids": [
+       "olmo-hybrid"
+      ]
+     },
+     {
+      "period": "2026Q1",
+      "variant": "MLA",
+      "count": 2,
+      "total": 5,
+      "share": 0.4,
+      "model_ids": [
+       "glm-5",
+       "kimi-k2-5"
+      ]
+     },
+     {
+      "period": "2026Q2",
+      "variant": "GQA",
+      "count": 3,
+      "total": 5,
+      "share": 0.6,
+      "model_ids": [
+       "command-a-plus",
+       "gemma-4",
+       "minimax-m3"
+      ]
+     },
+     {
+      "period": "2026Q2",
+      "variant": "MLA",
+      "count": 1,
+      "total": 5,
+      "share": 0.2,
+      "model_ids": [
+       "ling-2-6"
+      ]
+     },
+     {
+      "period": "2026Q2",
+      "variant": "MQA",
+      "count": 1,
+      "total": 5,
+      "share": 0.2,
+      "model_ids": [
+       "deepseek-v4"
+      ]
+     },
+     {
+      "period": "2026Q3",
+      "variant": "GQA",
+      "count": 2,
+      "total": 4,
+      "share": 0.5,
+      "model_ids": [
+       "hy3",
+       "qwen-3-8"
+      ]
+     },
+     {
+      "period": "2026Q3",
+      "variant": "MLA",
+      "count": 2,
+      "total": 4,
+      "share": 0.5,
+      "model_ids": [
+       "kimi-k3",
+       "mistral-large-4"
+      ]
+     }
+    ]
+   },
+   "encoder": {
+    "year": [
+     {
+      "period": "2018",
+      "variant": "MHA",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "bert"
+      ]
+     },
+     {
+      "period": "2019",
+      "variant": "MHA",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "roberta"
+      ]
+     },
+     {
+      "period": "2021",
+      "variant": "MHA",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "deberta-v3"
+      ]
+     },
+     {
+      "period": "2024",
+      "variant": "MHA",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "modernbert"
+      ]
+     }
+    ],
+    "quarter": [
+     {
+      "period": "2018Q4",
+      "variant": "MHA",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "bert"
+      ]
+     },
+     {
+      "period": "2019Q3",
+      "variant": "MHA",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "roberta"
+      ]
+     },
+     {
+      "period": "2021Q4",
+      "variant": "MHA",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "deberta-v3"
+      ]
+     },
+     {
+      "period": "2024Q4",
+      "variant": "MHA",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "modernbert"
+      ]
+     }
+    ]
+   },
+   "encoder-decoder": {
+    "year": [
+     {
+      "period": "2019",
+      "variant": "MHA",
+      "count": 2,
+      "total": 2,
+      "share": 1.0,
+      "model_ids": [
+       "bart",
+       "t5"
+      ]
+     },
+     {
+      "period": "2020",
+      "variant": "MHA",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "mt5"
+      ]
+     },
+     {
+      "period": "2021",
+      "variant": "MHA",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "switch-transformer"
+      ]
+     }
+    ],
+    "quarter": [
+     {
+      "period": "2019Q4",
+      "variant": "MHA",
+      "count": 2,
+      "total": 2,
+      "share": 1.0,
+      "model_ids": [
+       "bart",
+       "t5"
+      ]
+     },
+     {
+      "period": "2020Q4",
+      "variant": "MHA",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "mt5"
+      ]
+     },
+     {
+      "period": "2021Q1",
+      "variant": "MHA",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "switch-transformer"
+      ]
+     }
+    ]
+   }
+  },
+  "attention_mix": {
+   "decoder": {
+    "year": [
+     {
+      "period": "2018",
+      "variant": "homogeneous",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-1"
+      ]
+     },
+     {
+      "period": "2019",
+      "variant": "homogeneous",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-2"
+      ]
+     },
+     {
+      "period": "2021",
+      "variant": "homogeneous",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-j"
+      ]
+     },
+     {
+      "period": "2022",
+      "variant": "homogeneous",
+      "count": 3,
+      "total": 3,
+      "share": 1.0,
+      "model_ids": [
+       "bloom",
+       "gpt-neox-20b",
+       "opt"
+      ]
+     },
+     {
+      "period": "2023",
+      "variant": "homogeneous",
+      "count": 10,
+      "total": 10,
+      "share": 1.0,
+      "model_ids": [
+       "deepseek-llm",
+       "falcon-40b",
+       "llama-2",
+       "mistral-7b",
+       "mixtral-8x7b",
+       "phi-1",
+       "phi-2",
+       "pythia",
+       "qwen-1",
+       "yi"
+      ]
+     },
+     {
+      "period": "2024",
+      "variant": "full",
+      "count": 3,
+      "total": 21,
+      "share": 0.1429,
+      "model_ids": [
+       "gemma-2",
+       "jamba",
+       "jamba-1-5"
+      ]
+     },
+     {
+      "period": "2024",
+      "variant": "homogeneous",
+      "count": 18,
+      "total": 21,
+      "share": 0.8571,
+      "model_ids": [
+       "command-r",
+       "deepseek-v2",
+       "deepseek-v3",
+       "deepseekmoe",
+       "gemma-1",
+       "glm-4",
+       "granite-3",
+       "llama-3",
+       "llama-3-1",
+       "mistral-large-2",
+       "mixtral-8x22b",
+       "olmo-1",
+       "olmo-2",
+       "phi-3",
+       "phi-4",
+       "qwen-1-5",
+       "qwen-2",
+       "qwen-2-5"
+      ]
+     },
+     {
+      "period": "2024",
+      "variant": "mamba",
+      "count": 2,
+      "total": 21,
+      "share": 0.0952,
+      "model_ids": [
+       "jamba",
+       "jamba-1-5"
+      ]
+     },
+     {
+      "period": "2024",
+      "variant": "sliding",
+      "count": 1,
+      "total": 21,
+      "share": 0.0476,
+      "model_ids": [
+       "gemma-2"
+      ]
+     },
+     {
+      "period": "2025",
+      "variant": "chunked",
+      "count": 1,
+      "total": 24,
+      "share": 0.0417,
+      "model_ids": [
+       "llama-4"
+      ]
+     },
+     {
+      "period": "2025",
+      "variant": "full",
+      "count": 14,
+      "total": 24,
+      "share": 0.5833,
+      "model_ids": [
+       "command-a",
+       "falcon-h1",
+       "gemma-3",
+       "gemma-3n",
+       "gpt-oss",
+       "granite-4",
+       "kimi-linear",
+       "llama-4",
+       "mimo-v2-flash",
+       "minimax-01",
+       "minimax-m1",
+       "nemotron-3",
+       "olmo-3",
+       "qwen3-next"
+      ]
+     },
+     {
+      "period": "2025",
+      "variant": "gated_deltanet",
+      "count": 1,
+      "total": 24,
+      "share": 0.0417,
+      "model_ids": [
+       "qwen3-next"
+      ]
+     },
+     {
+      "period": "2025",
+      "variant": "homogeneous",
+      "count": 10,
+      "total": 24,
+      "share": 0.4167,
+      "model_ids": [
+       "deepseek-v3-2",
+       "ernie-4-5",
+       "glm-4-5",
+       "grok-2",
+       "kimi-k2",
+       "longcat-flash",
+       "minimax-m2",
+       "qwen-3",
+       "qwen3-vl",
+       "smollm3"
+      ]
+     },
+     {
+      "period": "2025",
+      "variant": "kda",
+      "count": 1,
+      "total": 24,
+      "share": 0.0417,
+      "model_ids": [
+       "kimi-linear"
+      ]
+     },
+     {
+      "period": "2025",
+      "variant": "lightning",
+      "count": 2,
+      "total": 24,
+      "share": 0.0833,
+      "model_ids": [
+       "minimax-01",
+       "minimax-m1"
+      ]
+     },
+     {
+      "period": "2025",
+      "variant": "mamba2",
+      "count": 3,
+      "total": 24,
+      "share": 0.125,
+      "model_ids": [
+       "falcon-h1",
+       "granite-4",
+       "nemotron-3"
+      ]
+     },
+     {
+      "period": "2025",
+      "variant": "sliding",
+      "count": 6,
+      "total": 24,
+      "share": 0.25,
+      "model_ids": [
+       "command-a",
+       "gemma-3",
+       "gemma-3n",
+       "gpt-oss",
+       "mimo-v2-flash",
+       "olmo-3"
+      ]
+     },
+     {
+      "period": "2026",
+      "variant": "block_sparse",
+      "count": 1,
+      "total": 14,
+      "share": 0.0714,
+      "model_ids": [
+       "minimax-m3"
+      ]
+     },
+     {
+      "period": "2026",
+      "variant": "compressed_sparse",
+      "count": 1,
+      "total": 14,
+      "share": 0.0714,
+      "model_ids": [
+       "deepseek-v4"
+      ]
+     },
+     {
+      "period": "2026",
+      "variant": "full",
+      "count": 9,
+      "total": 14,
+      "share": 0.6429,
+      "model_ids": [
+       "command-a-plus",
+       "gemma-4",
+       "kimi-k3",
+       "ling-2-6",
+       "minimax-m3",
+       "olmo-hybrid",
+       "qwen-3-5",
+       "qwen-3-8",
+       "step-3-5-flash"
+      ]
+     },
+     {
+      "period": "2026",
+      "variant": "gated_deltanet",
+      "count": 3,
+      "total": 14,
+      "share": 0.2143,
+      "model_ids": [
+       "olmo-hybrid",
+       "qwen-3-5",
+       "qwen-3-8"
+      ]
+     },
+     {
+      "period": "2026",
+      "variant": "heavily_compressed",
+      "count": 1,
+      "total": 14,
+      "share": 0.0714,
+      "model_ids": [
+       "deepseek-v4"
+      ]
+     },
+     {
+      "period": "2026",
+      "variant": "homogeneous",
+      "count": 4,
+      "total": 14,
+      "share": 0.2857,
+      "model_ids": [
+       "glm-5",
+       "hy3",
+       "kimi-k2-5",
+       "mistral-large-4"
+      ]
+     },
+     {
+      "period": "2026",
+      "variant": "kda",
+      "count": 1,
+      "total": 14,
+      "share": 0.0714,
+      "model_ids": [
+       "kimi-k3"
+      ]
+     },
+     {
+      "period": "2026",
+      "variant": "linear",
+      "count": 1,
+      "total": 14,
+      "share": 0.0714,
+      "model_ids": [
+       "ling-2-6"
+      ]
+     },
+     {
+      "period": "2026",
+      "variant": "sliding",
+      "count": 3,
+      "total": 14,
+      "share": 0.2143,
+      "model_ids": [
+       "command-a-plus",
+       "gemma-4",
+       "step-3-5-flash"
+      ]
+     }
+    ],
+    "quarter": [
+     {
+      "period": "2018Q2",
+      "variant": "homogeneous",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-1"
+      ]
+     },
+     {
+      "period": "2019Q1",
+      "variant": "homogeneous",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-2"
+      ]
+     },
+     {
+      "period": "2021Q2",
+      "variant": "homogeneous",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-j"
+      ]
+     },
+     {
+      "period": "2022Q2",
+      "variant": "homogeneous",
+      "count": 2,
+      "total": 2,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-neox-20b",
+       "opt"
+      ]
+     },
+     {
+      "period": "2022Q3",
+      "variant": "homogeneous",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "bloom"
+      ]
+     },
+     {
+      "period": "2023Q2",
+      "variant": "homogeneous",
+      "count": 3,
+      "total": 3,
+      "share": 1.0,
+      "model_ids": [
+       "falcon-40b",
+       "phi-1",
+       "pythia"
+      ]
+     },
+     {
+      "period": "2023Q3",
+      "variant": "homogeneous",
+      "count": 3,
+      "total": 3,
+      "share": 1.0,
+      "model_ids": [
+       "llama-2",
+       "mistral-7b",
+       "qwen-1"
+      ]
+     },
+     {
+      "period": "2023Q4",
+      "variant": "homogeneous",
+      "count": 4,
+      "total": 4,
+      "share": 1.0,
+      "model_ids": [
+       "deepseek-llm",
+       "mixtral-8x7b",
+       "phi-2",
+       "yi"
+      ]
+     },
+     {
+      "period": "2024Q1",
+      "variant": "full",
+      "count": 1,
+      "total": 6,
+      "share": 0.1667,
+      "model_ids": [
+       "jamba"
+      ]
+     },
+     {
+      "period": "2024Q1",
+      "variant": "homogeneous",
+      "count": 5,
+      "total": 6,
+      "share": 0.8333,
+      "model_ids": [
+       "command-r",
+       "deepseekmoe",
+       "gemma-1",
+       "olmo-1",
+       "qwen-1-5"
+      ]
+     },
+     {
+      "period": "2024Q1",
+      "variant": "mamba",
+      "count": 1,
+      "total": 6,
+      "share": 0.1667,
+      "model_ids": [
+       "jamba"
+      ]
+     },
+     {
+      "period": "2024Q2",
+      "variant": "full",
+      "count": 1,
+      "total": 7,
+      "share": 0.1429,
+      "model_ids": [
+       "gemma-2"
+      ]
+     },
+     {
+      "period": "2024Q2",
+      "variant": "homogeneous",
+      "count": 6,
+      "total": 7,
+      "share": 0.8571,
+      "model_ids": [
+       "deepseek-v2",
+       "glm-4",
+       "llama-3",
+       "mixtral-8x22b",
+       "phi-3",
+       "qwen-2"
+      ]
+     },
+     {
+      "period": "2024Q2",
+      "variant": "sliding",
+      "count": 1,
+      "total": 7,
+      "share": 0.1429,
+      "model_ids": [
+       "gemma-2"
+      ]
+     },
+     {
+      "period": "2024Q3",
+      "variant": "full",
+      "count": 1,
+      "total": 4,
+      "share": 0.25,
+      "model_ids": [
+       "jamba-1-5"
+      ]
+     },
+     {
+      "period": "2024Q3",
+      "variant": "homogeneous",
+      "count": 3,
+      "total": 4,
+      "share": 0.75,
+      "model_ids": [
+       "llama-3-1",
+       "mistral-large-2",
+       "qwen-2-5"
+      ]
+     },
+     {
+      "period": "2024Q3",
+      "variant": "mamba",
+      "count": 1,
+      "total": 4,
+      "share": 0.25,
+      "model_ids": [
+       "jamba-1-5"
+      ]
+     },
+     {
+      "period": "2024Q4",
+      "variant": "homogeneous",
+      "count": 4,
+      "total": 4,
+      "share": 1.0,
+      "model_ids": [
+       "deepseek-v3",
+       "granite-3",
+       "olmo-2",
+       "phi-4"
+      ]
+     },
+     {
+      "period": "2025Q1",
+      "variant": "full",
+      "count": 3,
+      "total": 3,
+      "share": 1.0,
+      "model_ids": [
+       "command-a",
+       "gemma-3",
+       "minimax-01"
+      ]
+     },
+     {
+      "period": "2025Q1",
+      "variant": "lightning",
+      "count": 1,
+      "total": 3,
+      "share": 0.3333,
+      "model_ids": [
+       "minimax-01"
+      ]
+     },
+     {
+      "period": "2025Q1",
+      "variant": "sliding",
+      "count": 2,
+      "total": 3,
+      "share": 0.6667,
+      "model_ids": [
+       "command-a",
+       "gemma-3"
+      ]
+     },
+     {
+      "period": "2025Q2",
+      "variant": "chunked",
+      "count": 1,
+      "total": 6,
+      "share": 0.1667,
+      "model_ids": [
+       "llama-4"
+      ]
+     },
+     {
+      "period": "2025Q2",
+      "variant": "full",
+      "count": 4,
+      "total": 6,
+      "share": 0.6667,
+      "model_ids": [
+       "falcon-h1",
+       "gemma-3n",
+       "llama-4",
+       "minimax-m1"
+      ]
+     },
+     {
+      "period": "2025Q2",
+      "variant": "homogeneous",
+      "count": 2,
+      "total": 6,
+      "share": 0.3333,
+      "model_ids": [
+       "ernie-4-5",
+       "qwen-3"
+      ]
+     },
+     {
+      "period": "2025Q2",
+      "variant": "lightning",
+      "count": 1,
+      "total": 6,
+      "share": 0.1667,
+      "model_ids": [
+       "minimax-m1"
+      ]
+     },
+     {
+      "period": "2025Q2",
+      "variant": "mamba2",
+      "count": 1,
+      "total": 6,
+      "share": 0.1667,
+      "model_ids": [
+       "falcon-h1"
+      ]
+     },
+     {
+      "period": "2025Q2",
+      "variant": "sliding",
+      "count": 1,
+      "total": 6,
+      "share": 0.1667,
+      "model_ids": [
+       "gemma-3n"
+      ]
+     },
+     {
+      "period": "2025Q3",
+      "variant": "full",
+      "count": 2,
+      "total": 8,
+      "share": 0.25,
+      "model_ids": [
+       "gpt-oss",
+       "qwen3-next"
+      ]
+     },
+     {
+      "period": "2025Q3",
+      "variant": "gated_deltanet",
+      "count": 1,
+      "total": 8,
+      "share": 0.125,
+      "model_ids": [
+       "qwen3-next"
+      ]
+     },
+     {
+      "period": "2025Q3",
+      "variant": "homogeneous",
+      "count": 6,
+      "total": 8,
+      "share": 0.75,
+      "model_ids": [
+       "glm-4-5",
+       "grok-2",
+       "kimi-k2",
+       "longcat-flash",
+       "qwen3-vl",
+       "smollm3"
+      ]
+     },
+     {
+      "period": "2025Q3",
+      "variant": "sliding",
+      "count": 1,
+      "total": 8,
+      "share": 0.125,
+      "model_ids": [
+       "gpt-oss"
+      ]
+     },
+     {
+      "period": "2025Q4",
+      "variant": "full",
+      "count": 5,
+      "total": 7,
+      "share": 0.7143,
+      "model_ids": [
+       "granite-4",
+       "kimi-linear",
+       "mimo-v2-flash",
+       "nemotron-3",
+       "olmo-3"
+      ]
+     },
+     {
+      "period": "2025Q4",
+      "variant": "homogeneous",
+      "count": 2,
+      "total": 7,
+      "share": 0.2857,
+      "model_ids": [
+       "deepseek-v3-2",
+       "minimax-m2"
+      ]
+     },
+     {
+      "period": "2025Q4",
+      "variant": "kda",
+      "count": 1,
+      "total": 7,
+      "share": 0.1429,
+      "model_ids": [
+       "kimi-linear"
+      ]
+     },
+     {
+      "period": "2025Q4",
+      "variant": "mamba2",
+      "count": 2,
+      "total": 7,
+      "share": 0.2857,
+      "model_ids": [
+       "granite-4",
+       "nemotron-3"
+      ]
+     },
+     {
+      "period": "2025Q4",
+      "variant": "sliding",
+      "count": 2,
+      "total": 7,
+      "share": 0.2857,
+      "model_ids": [
+       "mimo-v2-flash",
+       "olmo-3"
+      ]
+     },
+     {
+      "period": "2026Q1",
+      "variant": "full",
+      "count": 3,
+      "total": 5,
+      "share": 0.6,
+      "model_ids": [
+       "olmo-hybrid",
+       "qwen-3-5",
+       "step-3-5-flash"
+      ]
+     },
+     {
+      "period": "2026Q1",
+      "variant": "gated_deltanet",
+      "count": 2,
+      "total": 5,
+      "share": 0.4,
+      "model_ids": [
+       "olmo-hybrid",
+       "qwen-3-5"
+      ]
+     },
+     {
+      "period": "2026Q1",
+      "variant": "homogeneous",
+      "count": 2,
+      "total": 5,
+      "share": 0.4,
+      "model_ids": [
+       "glm-5",
+       "kimi-k2-5"
+      ]
+     },
+     {
+      "period": "2026Q1",
+      "variant": "sliding",
+      "count": 1,
+      "total": 5,
+      "share": 0.2,
+      "model_ids": [
+       "step-3-5-flash"
+      ]
+     },
+     {
+      "period": "2026Q2",
+      "variant": "block_sparse",
+      "count": 1,
+      "total": 5,
+      "share": 0.2,
+      "model_ids": [
+       "minimax-m3"
+      ]
+     },
+     {
+      "period": "2026Q2",
+      "variant": "compressed_sparse",
+      "count": 1,
+      "total": 5,
+      "share": 0.2,
+      "model_ids": [
+       "deepseek-v4"
+      ]
+     },
+     {
+      "period": "2026Q2",
+      "variant": "full",
+      "count": 4,
+      "total": 5,
+      "share": 0.8,
+      "model_ids": [
+       "command-a-plus",
+       "gemma-4",
+       "ling-2-6",
+       "minimax-m3"
+      ]
+     },
+     {
+      "period": "2026Q2",
+      "variant": "heavily_compressed",
+      "count": 1,
+      "total": 5,
+      "share": 0.2,
+      "model_ids": [
+       "deepseek-v4"
+      ]
+     },
+     {
+      "period": "2026Q2",
+      "variant": "linear",
+      "count": 1,
+      "total": 5,
+      "share": 0.2,
+      "model_ids": [
+       "ling-2-6"
+      ]
+     },
+     {
+      "period": "2026Q2",
+      "variant": "sliding",
+      "count": 2,
+      "total": 5,
+      "share": 0.4,
+      "model_ids": [
+       "command-a-plus",
+       "gemma-4"
+      ]
+     },
+     {
+      "period": "2026Q3",
+      "variant": "full",
+      "count": 2,
+      "total": 4,
+      "share": 0.5,
+      "model_ids": [
+       "kimi-k3",
+       "qwen-3-8"
+      ]
+     },
+     {
+      "period": "2026Q3",
+      "variant": "gated_deltanet",
+      "count": 1,
+      "total": 4,
+      "share": 0.25,
+      "model_ids": [
+       "qwen-3-8"
+      ]
+     },
+     {
+      "period": "2026Q3",
+      "variant": "homogeneous",
+      "count": 2,
+      "total": 4,
+      "share": 0.5,
+      "model_ids": [
+       "hy3",
+       "mistral-large-4"
+      ]
+     },
+     {
+      "period": "2026Q3",
+      "variant": "kda",
+      "count": 1,
+      "total": 4,
+      "share": 0.25,
+      "model_ids": [
+       "kimi-k3"
+      ]
+     }
+    ]
+   },
+   "encoder": {
+    "year": [
+     {
+      "period": "2018",
+      "variant": "homogeneous",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "bert"
+      ]
+     },
+     {
+      "period": "2019",
+      "variant": "homogeneous",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "roberta"
+      ]
+     },
+     {
+      "period": "2021",
+      "variant": "homogeneous",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "deberta-v3"
+      ]
+     },
+     {
+      "period": "2024",
+      "variant": "full",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "modernbert"
+      ]
+     },
+     {
+      "period": "2024",
+      "variant": "sliding",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "modernbert"
+      ]
+     }
+    ],
+    "quarter": [
+     {
+      "period": "2018Q4",
+      "variant": "homogeneous",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "bert"
+      ]
+     },
+     {
+      "period": "2019Q3",
+      "variant": "homogeneous",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "roberta"
+      ]
+     },
+     {
+      "period": "2021Q4",
+      "variant": "homogeneous",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "deberta-v3"
+      ]
+     },
+     {
+      "period": "2024Q4",
+      "variant": "full",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "modernbert"
+      ]
+     },
+     {
+      "period": "2024Q4",
+      "variant": "sliding",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "modernbert"
+      ]
+     }
+    ]
+   },
+   "encoder-decoder": {
+    "year": [
+     {
+      "period": "2019",
+      "variant": "homogeneous",
+      "count": 2,
+      "total": 2,
+      "share": 1.0,
+      "model_ids": [
+       "bart",
+       "t5"
+      ]
+     },
+     {
+      "period": "2020",
+      "variant": "homogeneous",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "mt5"
+      ]
+     },
+     {
+      "period": "2021",
+      "variant": "homogeneous",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "switch-transformer"
+      ]
+     }
+    ],
+    "quarter": [
+     {
+      "period": "2019Q4",
+      "variant": "homogeneous",
+      "count": 2,
+      "total": 2,
+      "share": 1.0,
+      "model_ids": [
+       "bart",
+       "t5"
+      ]
+     },
+     {
+      "period": "2020Q4",
+      "variant": "homogeneous",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "mt5"
+      ]
+     },
+     {
+      "period": "2021Q1",
+      "variant": "homogeneous",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "switch-transformer"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "positional": {
+  "positional": {
+   "decoder": {
+    "year": [
+     {
+      "period": "2018",
+      "variant": "learned",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-1"
+      ]
+     },
+     {
+      "period": "2019",
+      "variant": "learned",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-2"
+      ]
+     },
+     {
+      "period": "2021",
+      "variant": "rope",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-j"
+      ]
+     },
+     {
+      "period": "2022",
+      "variant": "alibi",
+      "count": 1,
+      "total": 3,
+      "share": 0.3333,
+      "model_ids": [
+       "bloom"
+      ]
+     },
+     {
+      "period": "2022",
+      "variant": "learned",
+      "count": 1,
+      "total": 3,
+      "share": 0.3333,
+      "model_ids": [
+       "opt"
+      ]
+     },
+     {
+      "period": "2022",
+      "variant": "rope",
+      "count": 1,
+      "total": 3,
+      "share": 0.3333,
+      "model_ids": [
+       "gpt-neox-20b"
+      ]
+     },
+     {
+      "period": "2023",
+      "variant": "rope",
+      "count": 10,
+      "total": 10,
+      "share": 1.0,
+      "model_ids": [
+       "deepseek-llm",
+       "falcon-40b",
+       "llama-2",
+       "mistral-7b",
+       "mixtral-8x7b",
+       "phi-1",
+       "phi-2",
+       "pythia",
+       "qwen-1",
+       "yi"
+      ]
+     },
+     {
+      "period": "2024",
+      "variant": "nope",
+      "count": 2,
+      "total": 21,
+      "share": 0.0952,
+      "model_ids": [
+       "jamba",
+       "jamba-1-5"
+      ]
+     },
+     {
+      "period": "2024",
+      "variant": "rope",
+      "count": 19,
+      "total": 21,
+      "share": 0.9048,
+      "model_ids": [
+       "command-r",
+       "deepseek-v2",
+       "deepseek-v3",
+       "deepseekmoe",
+       "gemma-1",
+       "gemma-2",
+       "glm-4",
+       "granite-3",
+       "llama-3",
+       "llama-3-1",
+       "mistral-large-2",
+       "mixtral-8x22b",
+       "olmo-1",
+       "olmo-2",
+       "phi-3",
+       "phi-4",
+       "qwen-1-5",
+       "qwen-2",
+       "qwen-2-5"
+      ]
+     },
+     {
+      "period": "2025",
+      "variant": "nope",
+      "count": 3,
+      "total": 24,
+      "share": 0.125,
+      "model_ids": [
+       "granite-4",
+       "kimi-linear",
+       "nemotron-3"
+      ]
+     },
+     {
+      "period": "2025",
+      "variant": "nope-mixed",
+      "count": 3,
+      "total": 24,
+      "share": 0.125,
+      "model_ids": [
+       "command-a",
+       "llama-4",
+       "smollm3"
+      ]
+     },
+     {
+      "period": "2025",
+      "variant": "rope",
+      "count": 18,
+      "total": 24,
+      "share": 0.75,
+      "model_ids": [
+       "deepseek-v3-2",
+       "ernie-4-5",
+       "falcon-h1",
+       "gemma-3",
+       "gemma-3n",
+       "glm-4-5",
+       "gpt-oss",
+       "grok-2",
+       "kimi-k2",
+       "longcat-flash",
+       "mimo-v2-flash",
+       "minimax-01",
+       "minimax-m1",
+       "minimax-m2",
+       "olmo-3",
+       "qwen-3",
+       "qwen3-next",
+       "qwen3-vl"
+      ]
+     },
+     {
+      "period": "2026",
+      "variant": "nope",
+      "count": 2,
+      "total": 14,
+      "share": 0.1429,
+      "model_ids": [
+       "kimi-k3",
+       "olmo-hybrid"
+      ]
+     },
+     {
+      "period": "2026",
+      "variant": "nope-mixed",
+      "count": 2,
+      "total": 14,
+      "share": 0.1429,
+      "model_ids": [
+       "command-a-plus",
+       "mistral-large-4"
+      ]
+     },
+     {
+      "period": "2026",
+      "variant": "rope",
+      "count": 10,
+      "total": 14,
+      "share": 0.7143,
+      "model_ids": [
+       "deepseek-v4",
+       "gemma-4",
+       "glm-5",
+       "hy3",
+       "kimi-k2-5",
+       "ling-2-6",
+       "minimax-m3",
+       "qwen-3-5",
+       "qwen-3-8",
+       "step-3-5-flash"
+      ]
+     }
+    ],
+    "quarter": [
+     {
+      "period": "2018Q2",
+      "variant": "learned",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-1"
+      ]
+     },
+     {
+      "period": "2019Q1",
+      "variant": "learned",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-2"
+      ]
+     },
+     {
+      "period": "2021Q2",
+      "variant": "rope",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-j"
+      ]
+     },
+     {
+      "period": "2022Q2",
+      "variant": "learned",
+      "count": 1,
+      "total": 2,
+      "share": 0.5,
+      "model_ids": [
+       "opt"
+      ]
+     },
+     {
+      "period": "2022Q2",
+      "variant": "rope",
+      "count": 1,
+      "total": 2,
+      "share": 0.5,
+      "model_ids": [
+       "gpt-neox-20b"
+      ]
+     },
+     {
+      "period": "2022Q3",
+      "variant": "alibi",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "bloom"
+      ]
+     },
+     {
+      "period": "2023Q2",
+      "variant": "rope",
+      "count": 3,
+      "total": 3,
+      "share": 1.0,
+      "model_ids": [
+       "falcon-40b",
+       "phi-1",
+       "pythia"
+      ]
+     },
+     {
+      "period": "2023Q3",
+      "variant": "rope",
+      "count": 3,
+      "total": 3,
+      "share": 1.0,
+      "model_ids": [
+       "llama-2",
+       "mistral-7b",
+       "qwen-1"
+      ]
+     },
+     {
+      "period": "2023Q4",
+      "variant": "rope",
+      "count": 4,
+      "total": 4,
+      "share": 1.0,
+      "model_ids": [
+       "deepseek-llm",
+       "mixtral-8x7b",
+       "phi-2",
+       "yi"
+      ]
+     },
+     {
+      "period": "2024Q1",
+      "variant": "nope",
+      "count": 1,
+      "total": 6,
+      "share": 0.1667,
+      "model_ids": [
+       "jamba"
+      ]
+     },
+     {
+      "period": "2024Q1",
+      "variant": "rope",
+      "count": 5,
+      "total": 6,
+      "share": 0.8333,
+      "model_ids": [
+       "command-r",
+       "deepseekmoe",
+       "gemma-1",
+       "olmo-1",
+       "qwen-1-5"
+      ]
+     },
+     {
+      "period": "2024Q2",
+      "variant": "rope",
+      "count": 7,
+      "total": 7,
+      "share": 1.0,
+      "model_ids": [
+       "deepseek-v2",
+       "gemma-2",
+       "glm-4",
+       "llama-3",
+       "mixtral-8x22b",
+       "phi-3",
+       "qwen-2"
+      ]
+     },
+     {
+      "period": "2024Q3",
+      "variant": "nope",
+      "count": 1,
+      "total": 4,
+      "share": 0.25,
+      "model_ids": [
+       "jamba-1-5"
+      ]
+     },
+     {
+      "period": "2024Q3",
+      "variant": "rope",
+      "count": 3,
+      "total": 4,
+      "share": 0.75,
+      "model_ids": [
+       "llama-3-1",
+       "mistral-large-2",
+       "qwen-2-5"
+      ]
+     },
+     {
+      "period": "2024Q4",
+      "variant": "rope",
+      "count": 4,
+      "total": 4,
+      "share": 1.0,
+      "model_ids": [
+       "deepseek-v3",
+       "granite-3",
+       "olmo-2",
+       "phi-4"
+      ]
+     },
+     {
+      "period": "2025Q1",
+      "variant": "nope-mixed",
+      "count": 1,
+      "total": 3,
+      "share": 0.3333,
+      "model_ids": [
+       "command-a"
+      ]
+     },
+     {
+      "period": "2025Q1",
+      "variant": "rope",
+      "count": 2,
+      "total": 3,
+      "share": 0.6667,
+      "model_ids": [
+       "gemma-3",
+       "minimax-01"
+      ]
+     },
+     {
+      "period": "2025Q2",
+      "variant": "nope-mixed",
+      "count": 1,
+      "total": 6,
+      "share": 0.1667,
+      "model_ids": [
+       "llama-4"
+      ]
+     },
+     {
+      "period": "2025Q2",
+      "variant": "rope",
+      "count": 5,
+      "total": 6,
+      "share": 0.8333,
+      "model_ids": [
+       "ernie-4-5",
+       "falcon-h1",
+       "gemma-3n",
+       "minimax-m1",
+       "qwen-3"
+      ]
+     },
+     {
+      "period": "2025Q3",
+      "variant": "nope-mixed",
+      "count": 1,
+      "total": 8,
+      "share": 0.125,
+      "model_ids": [
+       "smollm3"
+      ]
+     },
+     {
+      "period": "2025Q3",
+      "variant": "rope",
+      "count": 7,
+      "total": 8,
+      "share": 0.875,
+      "model_ids": [
+       "glm-4-5",
+       "gpt-oss",
+       "grok-2",
+       "kimi-k2",
+       "longcat-flash",
+       "qwen3-next",
+       "qwen3-vl"
+      ]
+     },
+     {
+      "period": "2025Q4",
+      "variant": "nope",
+      "count": 3,
+      "total": 7,
+      "share": 0.4286,
+      "model_ids": [
+       "granite-4",
+       "kimi-linear",
+       "nemotron-3"
+      ]
+     },
+     {
+      "period": "2025Q4",
+      "variant": "rope",
+      "count": 4,
+      "total": 7,
+      "share": 0.5714,
+      "model_ids": [
+       "deepseek-v3-2",
+       "mimo-v2-flash",
+       "minimax-m2",
+       "olmo-3"
+      ]
+     },
+     {
+      "period": "2026Q1",
+      "variant": "nope",
+      "count": 1,
+      "total": 5,
+      "share": 0.2,
+      "model_ids": [
+       "olmo-hybrid"
+      ]
+     },
+     {
+      "period": "2026Q1",
+      "variant": "rope",
+      "count": 4,
+      "total": 5,
+      "share": 0.8,
+      "model_ids": [
+       "glm-5",
+       "kimi-k2-5",
+       "qwen-3-5",
+       "step-3-5-flash"
+      ]
+     },
+     {
+      "period": "2026Q2",
+      "variant": "nope-mixed",
+      "count": 1,
+      "total": 5,
+      "share": 0.2,
+      "model_ids": [
+       "command-a-plus"
+      ]
+     },
+     {
+      "period": "2026Q2",
+      "variant": "rope",
+      "count": 4,
+      "total": 5,
+      "share": 0.8,
+      "model_ids": [
+       "deepseek-v4",
+       "gemma-4",
+       "ling-2-6",
+       "minimax-m3"
+      ]
+     },
+     {
+      "period": "2026Q3",
+      "variant": "nope",
+      "count": 1,
+      "total": 4,
+      "share": 0.25,
+      "model_ids": [
+       "kimi-k3"
+      ]
+     },
+     {
+      "period": "2026Q3",
+      "variant": "nope-mixed",
+      "count": 1,
+      "total": 4,
+      "share": 0.25,
+      "model_ids": [
+       "mistral-large-4"
+      ]
+     },
+     {
+      "period": "2026Q3",
+      "variant": "rope",
+      "count": 2,
+      "total": 4,
+      "share": 0.5,
+      "model_ids": [
+       "hy3",
+       "qwen-3-8"
+      ]
+     }
+    ]
+   },
+   "encoder": {
+    "year": [
+     {
+      "period": "2018",
+      "variant": "learned",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "bert"
+      ]
+     },
+     {
+      "period": "2019",
+      "variant": "learned",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "roberta"
+      ]
+     },
+     {
+      "period": "2021",
+      "variant": "relative-bias",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "deberta-v3"
+      ]
+     },
+     {
+      "period": "2024",
+      "variant": "rope",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "modernbert"
+      ]
+     }
+    ],
+    "quarter": [
+     {
+      "period": "2018Q4",
+      "variant": "learned",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "bert"
+      ]
+     },
+     {
+      "period": "2019Q3",
+      "variant": "learned",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "roberta"
+      ]
+     },
+     {
+      "period": "2021Q4",
+      "variant": "relative-bias",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "deberta-v3"
+      ]
+     },
+     {
+      "period": "2024Q4",
+      "variant": "rope",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "modernbert"
+      ]
+     }
+    ]
+   },
+   "encoder-decoder": {
+    "year": [
+     {
+      "period": "2019",
+      "variant": "learned",
+      "count": 1,
+      "total": 2,
+      "share": 0.5,
+      "model_ids": [
+       "bart"
+      ]
+     },
+     {
+      "period": "2019",
+      "variant": "relative-bias",
+      "count": 1,
+      "total": 2,
+      "share": 0.5,
+      "model_ids": [
+       "t5"
+      ]
+     },
+     {
+      "period": "2020",
+      "variant": "relative-bias",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "mt5"
+      ]
+     },
+     {
+      "period": "2021",
+      "variant": "relative-bias",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "switch-transformer"
+      ]
+     }
+    ],
+    "quarter": [
+     {
+      "period": "2019Q4",
+      "variant": "learned",
+      "count": 1,
+      "total": 2,
+      "share": 0.5,
+      "model_ids": [
+       "bart"
+      ]
+     },
+     {
+      "period": "2019Q4",
+      "variant": "relative-bias",
+      "count": 1,
+      "total": 2,
+      "share": 0.5,
+      "model_ids": [
+       "t5"
+      ]
+     },
+     {
+      "period": "2020Q4",
+      "variant": "relative-bias",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "mt5"
+      ]
+     },
+     {
+      "period": "2021Q1",
+      "variant": "relative-bias",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "switch-transformer"
+      ]
+     }
+    ]
+   }
+  },
+  "rope_scaling": {
+   "decoder": {
+    "year": [
+     {
+      "period": "2018",
+      "variant": "none",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-1"
+      ]
+     },
+     {
+      "period": "2019",
+      "variant": "none",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-2"
+      ]
+     },
+     {
+      "period": "2021",
+      "variant": "none",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-j"
+      ]
+     },
+     {
+      "period": "2022",
+      "variant": "none",
+      "count": 3,
+      "total": 3,
+      "share": 1.0,
+      "model_ids": [
+       "bloom",
+       "gpt-neox-20b",
+       "opt"
+      ]
+     },
+     {
+      "period": "2023",
+      "variant": "none",
+      "count": 10,
+      "total": 10,
+      "share": 1.0,
+      "model_ids": [
+       "deepseek-llm",
+       "falcon-40b",
+       "llama-2",
+       "mistral-7b",
+       "mixtral-8x7b",
+       "phi-1",
+       "phi-2",
+       "pythia",
+       "qwen-1",
+       "yi"
+      ]
+     },
+     {
+      "period": "2024",
+      "variant": "llama3",
+      "count": 1,
+      "total": 21,
+      "share": 0.0476,
+      "model_ids": [
+       "llama-3-1"
+      ]
+     },
+     {
+      "period": "2024",
+      "variant": "none",
+      "count": 18,
+      "total": 21,
+      "share": 0.8571,
+      "model_ids": [
+       "command-r",
+       "deepseekmoe",
+       "gemma-1",
+       "gemma-2",
+       "glm-4",
+       "granite-3",
+       "jamba",
+       "jamba-1-5",
+       "llama-3",
+       "mistral-large-2",
+       "mixtral-8x22b",
+       "olmo-1",
+       "olmo-2",
+       "phi-3",
+       "phi-4",
+       "qwen-1-5",
+       "qwen-2",
+       "qwen-2-5"
+      ]
+     },
+     {
+      "period": "2024",
+      "variant": "yarn",
+      "count": 2,
+      "total": 21,
+      "share": 0.0952,
+      "model_ids": [
+       "deepseek-v2",
+       "deepseek-v3"
+      ]
+     },
+     {
+      "period": "2025",
+      "variant": "linear",
+      "count": 1,
+      "total": 24,
+      "share": 0.0417,
+      "model_ids": [
+       "gemma-3"
+      ]
+     },
+     {
+      "period": "2025",
+      "variant": "none",
+      "count": 18,
+      "total": 24,
+      "share": 0.75,
+      "model_ids": [
+       "command-a",
+       "ernie-4-5",
+       "falcon-h1",
+       "gemma-3n",
+       "glm-4-5",
+       "granite-4",
+       "kimi-linear",
+       "llama-4",
+       "longcat-flash",
+       "mimo-v2-flash",
+       "minimax-01",
+       "minimax-m1",
+       "minimax-m2",
+       "nemotron-3",
+       "qwen-3",
+       "qwen3-next",
+       "qwen3-vl",
+       "smollm3"
+      ]
+     },
+     {
+      "period": "2025",
+      "variant": "unknown",
+      "count": 1,
+      "total": 24,
+      "share": 0.0417,
+      "model_ids": [
+       "grok-2"
+      ]
+     },
+     {
+      "period": "2025",
+      "variant": "yarn",
+      "count": 4,
+      "total": 24,
+      "share": 0.1667,
+      "model_ids": [
+       "deepseek-v3-2",
+       "gpt-oss",
+       "kimi-k2",
+       "olmo-3"
+      ]
+     },
+     {
+      "period": "2026",
+      "variant": "llama3",
+      "count": 1,
+      "total": 14,
+      "share": 0.0714,
+      "model_ids": [
+       "step-3-5-flash"
+      ]
+     },
+     {
+      "period": "2026",
+      "variant": "none",
+      "count": 9,
+      "total": 14,
+      "share": 0.6429,
+      "model_ids": [
+       "command-a-plus",
+       "glm-5",
+       "hy3",
+       "kimi-k3",
+       "ling-2-6",
+       "minimax-m3",
+       "olmo-hybrid",
+       "qwen-3-5",
+       "qwen-3-8"
+      ]
+     },
+     {
+      "period": "2026",
+      "variant": "proportional",
+      "count": 1,
+      "total": 14,
+      "share": 0.0714,
+      "model_ids": [
+       "gemma-4"
+      ]
+     },
+     {
+      "period": "2026",
+      "variant": "yarn",
+      "count": 3,
+      "total": 14,
+      "share": 0.2143,
+      "model_ids": [
+       "deepseek-v4",
+       "kimi-k2-5",
+       "mistral-large-4"
+      ]
+     }
+    ],
+    "quarter": [
+     {
+      "period": "2018Q2",
+      "variant": "none",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-1"
+      ]
+     },
+     {
+      "period": "2019Q1",
+      "variant": "none",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-2"
+      ]
+     },
+     {
+      "period": "2021Q2",
+      "variant": "none",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-j"
+      ]
+     },
+     {
+      "period": "2022Q2",
+      "variant": "none",
+      "count": 2,
+      "total": 2,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-neox-20b",
+       "opt"
+      ]
+     },
+     {
+      "period": "2022Q3",
+      "variant": "none",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "bloom"
+      ]
+     },
+     {
+      "period": "2023Q2",
+      "variant": "none",
+      "count": 3,
+      "total": 3,
+      "share": 1.0,
+      "model_ids": [
+       "falcon-40b",
+       "phi-1",
+       "pythia"
+      ]
+     },
+     {
+      "period": "2023Q3",
+      "variant": "none",
+      "count": 3,
+      "total": 3,
+      "share": 1.0,
+      "model_ids": [
+       "llama-2",
+       "mistral-7b",
+       "qwen-1"
+      ]
+     },
+     {
+      "period": "2023Q4",
+      "variant": "none",
+      "count": 4,
+      "total": 4,
+      "share": 1.0,
+      "model_ids": [
+       "deepseek-llm",
+       "mixtral-8x7b",
+       "phi-2",
+       "yi"
+      ]
+     },
+     {
+      "period": "2024Q1",
+      "variant": "none",
+      "count": 6,
+      "total": 6,
+      "share": 1.0,
+      "model_ids": [
+       "command-r",
+       "deepseekmoe",
+       "gemma-1",
+       "jamba",
+       "olmo-1",
+       "qwen-1-5"
+      ]
+     },
+     {
+      "period": "2024Q2",
+      "variant": "none",
+      "count": 6,
+      "total": 7,
+      "share": 0.8571,
+      "model_ids": [
+       "gemma-2",
+       "glm-4",
+       "llama-3",
+       "mixtral-8x22b",
+       "phi-3",
+       "qwen-2"
+      ]
+     },
+     {
+      "period": "2024Q2",
+      "variant": "yarn",
+      "count": 1,
+      "total": 7,
+      "share": 0.1429,
+      "model_ids": [
+       "deepseek-v2"
+      ]
+     },
+     {
+      "period": "2024Q3",
+      "variant": "llama3",
+      "count": 1,
+      "total": 4,
+      "share": 0.25,
+      "model_ids": [
+       "llama-3-1"
+      ]
+     },
+     {
+      "period": "2024Q3",
+      "variant": "none",
+      "count": 3,
+      "total": 4,
+      "share": 0.75,
+      "model_ids": [
+       "jamba-1-5",
+       "mistral-large-2",
+       "qwen-2-5"
+      ]
+     },
+     {
+      "period": "2024Q4",
+      "variant": "none",
+      "count": 3,
+      "total": 4,
+      "share": 0.75,
+      "model_ids": [
+       "granite-3",
+       "olmo-2",
+       "phi-4"
+      ]
+     },
+     {
+      "period": "2024Q4",
+      "variant": "yarn",
+      "count": 1,
+      "total": 4,
+      "share": 0.25,
+      "model_ids": [
+       "deepseek-v3"
+      ]
+     },
+     {
+      "period": "2025Q1",
+      "variant": "linear",
+      "count": 1,
+      "total": 3,
+      "share": 0.3333,
+      "model_ids": [
+       "gemma-3"
+      ]
+     },
+     {
+      "period": "2025Q1",
+      "variant": "none",
+      "count": 2,
+      "total": 3,
+      "share": 0.6667,
+      "model_ids": [
+       "command-a",
+       "minimax-01"
+      ]
+     },
+     {
+      "period": "2025Q2",
+      "variant": "none",
+      "count": 6,
+      "total": 6,
+      "share": 1.0,
+      "model_ids": [
+       "ernie-4-5",
+       "falcon-h1",
+       "gemma-3n",
+       "llama-4",
+       "minimax-m1",
+       "qwen-3"
+      ]
+     },
+     {
+      "period": "2025Q3",
+      "variant": "none",
+      "count": 5,
+      "total": 8,
+      "share": 0.625,
+      "model_ids": [
+       "glm-4-5",
+       "longcat-flash",
+       "qwen3-next",
+       "qwen3-vl",
+       "smollm3"
+      ]
+     },
+     {
+      "period": "2025Q3",
+      "variant": "unknown",
+      "count": 1,
+      "total": 8,
+      "share": 0.125,
+      "model_ids": [
+       "grok-2"
+      ]
+     },
+     {
+      "period": "2025Q3",
+      "variant": "yarn",
+      "count": 2,
+      "total": 8,
+      "share": 0.25,
+      "model_ids": [
+       "gpt-oss",
+       "kimi-k2"
+      ]
+     },
+     {
+      "period": "2025Q4",
+      "variant": "none",
+      "count": 5,
+      "total": 7,
+      "share": 0.7143,
+      "model_ids": [
+       "granite-4",
+       "kimi-linear",
+       "mimo-v2-flash",
+       "minimax-m2",
+       "nemotron-3"
+      ]
+     },
+     {
+      "period": "2025Q4",
+      "variant": "yarn",
+      "count": 2,
+      "total": 7,
+      "share": 0.2857,
+      "model_ids": [
+       "deepseek-v3-2",
+       "olmo-3"
+      ]
+     },
+     {
+      "period": "2026Q1",
+      "variant": "llama3",
+      "count": 1,
+      "total": 5,
+      "share": 0.2,
+      "model_ids": [
+       "step-3-5-flash"
+      ]
+     },
+     {
+      "period": "2026Q1",
+      "variant": "none",
+      "count": 3,
+      "total": 5,
+      "share": 0.6,
+      "model_ids": [
+       "glm-5",
+       "olmo-hybrid",
+       "qwen-3-5"
+      ]
+     },
+     {
+      "period": "2026Q1",
+      "variant": "yarn",
+      "count": 1,
+      "total": 5,
+      "share": 0.2,
+      "model_ids": [
+       "kimi-k2-5"
+      ]
+     },
+     {
+      "period": "2026Q2",
+      "variant": "none",
+      "count": 3,
+      "total": 5,
+      "share": 0.6,
+      "model_ids": [
+       "command-a-plus",
+       "ling-2-6",
+       "minimax-m3"
+      ]
+     },
+     {
+      "period": "2026Q2",
+      "variant": "proportional",
+      "count": 1,
+      "total": 5,
+      "share": 0.2,
+      "model_ids": [
+       "gemma-4"
+      ]
+     },
+     {
+      "period": "2026Q2",
+      "variant": "yarn",
+      "count": 1,
+      "total": 5,
+      "share": 0.2,
+      "model_ids": [
+       "deepseek-v4"
+      ]
+     },
+     {
+      "period": "2026Q3",
+      "variant": "none",
+      "count": 3,
+      "total": 4,
+      "share": 0.75,
+      "model_ids": [
+       "hy3",
+       "kimi-k3",
+       "qwen-3-8"
+      ]
+     },
+     {
+      "period": "2026Q3",
+      "variant": "yarn",
+      "count": 1,
+      "total": 4,
+      "share": 0.25,
+      "model_ids": [
+       "mistral-large-4"
+      ]
+     }
+    ]
+   },
+   "encoder": {
+    "year": [
+     {
+      "period": "2018",
+      "variant": "none",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "bert"
+      ]
+     },
+     {
+      "period": "2019",
+      "variant": "none",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "roberta"
+      ]
+     },
+     {
+      "period": "2021",
+      "variant": "none",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "deberta-v3"
+      ]
+     },
+     {
+      "period": "2024",
+      "variant": "none",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "modernbert"
+      ]
+     }
+    ],
+    "quarter": [
+     {
+      "period": "2018Q4",
+      "variant": "none",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "bert"
+      ]
+     },
+     {
+      "period": "2019Q3",
+      "variant": "none",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "roberta"
+      ]
+     },
+     {
+      "period": "2021Q4",
+      "variant": "none",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "deberta-v3"
+      ]
+     },
+     {
+      "period": "2024Q4",
+      "variant": "none",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "modernbert"
+      ]
+     }
+    ]
+   },
+   "encoder-decoder": {
+    "year": [
+     {
+      "period": "2019",
+      "variant": "none",
+      "count": 2,
+      "total": 2,
+      "share": 1.0,
+      "model_ids": [
+       "bart",
+       "t5"
+      ]
+     },
+     {
+      "period": "2020",
+      "variant": "none",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "mt5"
+      ]
+     },
+     {
+      "period": "2021",
+      "variant": "none",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "switch-transformer"
+      ]
+     }
+    ],
+    "quarter": [
+     {
+      "period": "2019Q4",
+      "variant": "none",
+      "count": 2,
+      "total": 2,
+      "share": 1.0,
+      "model_ids": [
+       "bart",
+       "t5"
+      ]
+     },
+     {
+      "period": "2020Q4",
+      "variant": "none",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "mt5"
+      ]
+     },
+     {
+      "period": "2021Q1",
+      "variant": "none",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "switch-transformer"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "normalization": {
+  "norm": {
+   "decoder": {
+    "year": [
+     {
+      "period": "2018",
+      "variant": "layernorm",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-1"
+      ]
+     },
+     {
+      "period": "2019",
+      "variant": "layernorm",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-2"
+      ]
+     },
+     {
+      "period": "2021",
+      "variant": "layernorm",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-j"
+      ]
+     },
+     {
+      "period": "2022",
+      "variant": "layernorm",
+      "count": 3,
+      "total": 3,
+      "share": 1.0,
+      "model_ids": [
+       "bloom",
+       "gpt-neox-20b",
+       "opt"
+      ]
+     },
+     {
+      "period": "2023",
+      "variant": "layernorm",
+      "count": 4,
+      "total": 10,
+      "share": 0.4,
+      "model_ids": [
+       "falcon-40b",
+       "phi-1",
+       "phi-2",
+       "pythia"
+      ]
+     },
+     {
+      "period": "2023",
+      "variant": "rmsnorm",
+      "count": 6,
+      "total": 10,
+      "share": 0.6,
+      "model_ids": [
+       "deepseek-llm",
+       "llama-2",
+       "mistral-7b",
+       "mixtral-8x7b",
+       "qwen-1",
+       "yi"
+      ]
+     },
+     {
+      "period": "2024",
+      "variant": "layernorm",
+      "count": 2,
+      "total": 21,
+      "share": 0.0952,
+      "model_ids": [
+       "command-r",
+       "olmo-1"
+      ]
+     },
+     {
+      "period": "2024",
+      "variant": "rmsnorm",
+      "count": 19,
+      "total": 21,
+      "share": 0.9048,
+      "model_ids": [
+       "deepseek-v2",
+       "deepseek-v3",
+       "deepseekmoe",
+       "gemma-1",
+       "gemma-2",
+       "glm-4",
+       "granite-3",
+       "jamba",
+       "jamba-1-5",
+       "llama-3",
+       "llama-3-1",
+       "mistral-large-2",
+       "mixtral-8x22b",
+       "olmo-2",
+       "phi-3",
+       "phi-4",
+       "qwen-1-5",
+       "qwen-2",
+       "qwen-2-5"
+      ]
+     },
+     {
+      "period": "2025",
+      "variant": "layernorm",
+      "count": 1,
+      "total": 24,
+      "share": 0.0417,
+      "model_ids": [
+       "command-a"
+      ]
+     },
+     {
+      "period": "2025",
+      "variant": "rmsnorm",
+      "count": 23,
+      "total": 24,
+      "share": 0.9583,
+      "model_ids": [
+       "deepseek-v3-2",
+       "ernie-4-5",
+       "falcon-h1",
+       "gemma-3",
+       "gemma-3n",
+       "glm-4-5",
+       "gpt-oss",
+       "granite-4",
+       "grok-2",
+       "kimi-k2",
+       "kimi-linear",
+       "llama-4",
+       "longcat-flash",
+       "mimo-v2-flash",
+       "minimax-01",
+       "minimax-m1",
+       "minimax-m2",
+       "nemotron-3",
+       "olmo-3",
+       "qwen-3",
+       "qwen3-next",
+       "qwen3-vl",
+       "smollm3"
+      ]
+     },
+     {
+      "period": "2026",
+      "variant": "layernorm",
+      "count": 1,
+      "total": 14,
+      "share": 0.0714,
+      "model_ids": [
+       "command-a-plus"
+      ]
+     },
+     {
+      "period": "2026",
+      "variant": "rmsnorm",
+      "count": 13,
+      "total": 14,
+      "share": 0.9286,
+      "model_ids": [
+       "deepseek-v4",
+       "gemma-4",
+       "glm-5",
+       "hy3",
+       "kimi-k2-5",
+       "kimi-k3",
+       "ling-2-6",
+       "minimax-m3",
+       "mistral-large-4",
+       "olmo-hybrid",
+       "qwen-3-5",
+       "qwen-3-8",
+       "step-3-5-flash"
+      ]
+     }
+    ],
+    "quarter": [
+     {
+      "period": "2018Q2",
+      "variant": "layernorm",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-1"
+      ]
+     },
+     {
+      "period": "2019Q1",
+      "variant": "layernorm",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-2"
+      ]
+     },
+     {
+      "period": "2021Q2",
+      "variant": "layernorm",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-j"
+      ]
+     },
+     {
+      "period": "2022Q2",
+      "variant": "layernorm",
+      "count": 2,
+      "total": 2,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-neox-20b",
+       "opt"
+      ]
+     },
+     {
+      "period": "2022Q3",
+      "variant": "layernorm",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "bloom"
+      ]
+     },
+     {
+      "period": "2023Q2",
+      "variant": "layernorm",
+      "count": 3,
+      "total": 3,
+      "share": 1.0,
+      "model_ids": [
+       "falcon-40b",
+       "phi-1",
+       "pythia"
+      ]
+     },
+     {
+      "period": "2023Q3",
+      "variant": "rmsnorm",
+      "count": 3,
+      "total": 3,
+      "share": 1.0,
+      "model_ids": [
+       "llama-2",
+       "mistral-7b",
+       "qwen-1"
+      ]
+     },
+     {
+      "period": "2023Q4",
+      "variant": "layernorm",
+      "count": 1,
+      "total": 4,
+      "share": 0.25,
+      "model_ids": [
+       "phi-2"
+      ]
+     },
+     {
+      "period": "2023Q4",
+      "variant": "rmsnorm",
+      "count": 3,
+      "total": 4,
+      "share": 0.75,
+      "model_ids": [
+       "deepseek-llm",
+       "mixtral-8x7b",
+       "yi"
+      ]
+     },
+     {
+      "period": "2024Q1",
+      "variant": "layernorm",
+      "count": 2,
+      "total": 6,
+      "share": 0.3333,
+      "model_ids": [
+       "command-r",
+       "olmo-1"
+      ]
+     },
+     {
+      "period": "2024Q1",
+      "variant": "rmsnorm",
+      "count": 4,
+      "total": 6,
+      "share": 0.6667,
+      "model_ids": [
+       "deepseekmoe",
+       "gemma-1",
+       "jamba",
+       "qwen-1-5"
+      ]
+     },
+     {
+      "period": "2024Q2",
+      "variant": "rmsnorm",
+      "count": 7,
+      "total": 7,
+      "share": 1.0,
+      "model_ids": [
+       "deepseek-v2",
+       "gemma-2",
+       "glm-4",
+       "llama-3",
+       "mixtral-8x22b",
+       "phi-3",
+       "qwen-2"
+      ]
+     },
+     {
+      "period": "2024Q3",
+      "variant": "rmsnorm",
+      "count": 4,
+      "total": 4,
+      "share": 1.0,
+      "model_ids": [
+       "jamba-1-5",
+       "llama-3-1",
+       "mistral-large-2",
+       "qwen-2-5"
+      ]
+     },
+     {
+      "period": "2024Q4",
+      "variant": "rmsnorm",
+      "count": 4,
+      "total": 4,
+      "share": 1.0,
+      "model_ids": [
+       "deepseek-v3",
+       "granite-3",
+       "olmo-2",
+       "phi-4"
+      ]
+     },
+     {
+      "period": "2025Q1",
+      "variant": "layernorm",
+      "count": 1,
+      "total": 3,
+      "share": 0.3333,
+      "model_ids": [
+       "command-a"
+      ]
+     },
+     {
+      "period": "2025Q1",
+      "variant": "rmsnorm",
+      "count": 2,
+      "total": 3,
+      "share": 0.6667,
+      "model_ids": [
+       "gemma-3",
+       "minimax-01"
+      ]
+     },
+     {
+      "period": "2025Q2",
+      "variant": "rmsnorm",
+      "count": 6,
+      "total": 6,
+      "share": 1.0,
+      "model_ids": [
+       "ernie-4-5",
+       "falcon-h1",
+       "gemma-3n",
+       "llama-4",
+       "minimax-m1",
+       "qwen-3"
+      ]
+     },
+     {
+      "period": "2025Q3",
+      "variant": "rmsnorm",
+      "count": 8,
+      "total": 8,
+      "share": 1.0,
+      "model_ids": [
+       "glm-4-5",
+       "gpt-oss",
+       "grok-2",
+       "kimi-k2",
+       "longcat-flash",
+       "qwen3-next",
+       "qwen3-vl",
+       "smollm3"
+      ]
+     },
+     {
+      "period": "2025Q4",
+      "variant": "rmsnorm",
+      "count": 7,
+      "total": 7,
+      "share": 1.0,
+      "model_ids": [
+       "deepseek-v3-2",
+       "granite-4",
+       "kimi-linear",
+       "mimo-v2-flash",
+       "minimax-m2",
+       "nemotron-3",
+       "olmo-3"
+      ]
+     },
+     {
+      "period": "2026Q1",
+      "variant": "rmsnorm",
+      "count": 5,
+      "total": 5,
+      "share": 1.0,
+      "model_ids": [
+       "glm-5",
+       "kimi-k2-5",
+       "olmo-hybrid",
+       "qwen-3-5",
+       "step-3-5-flash"
+      ]
+     },
+     {
+      "period": "2026Q2",
+      "variant": "layernorm",
+      "count": 1,
+      "total": 5,
+      "share": 0.2,
+      "model_ids": [
+       "command-a-plus"
+      ]
+     },
+     {
+      "period": "2026Q2",
+      "variant": "rmsnorm",
+      "count": 4,
+      "total": 5,
+      "share": 0.8,
+      "model_ids": [
+       "deepseek-v4",
+       "gemma-4",
+       "ling-2-6",
+       "minimax-m3"
+      ]
+     },
+     {
+      "period": "2026Q3",
+      "variant": "rmsnorm",
+      "count": 4,
+      "total": 4,
+      "share": 1.0,
+      "model_ids": [
+       "hy3",
+       "kimi-k3",
+       "mistral-large-4",
+       "qwen-3-8"
+      ]
+     }
+    ]
+   },
+   "encoder": {
+    "year": [
+     {
+      "period": "2018",
+      "variant": "layernorm",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "bert"
+      ]
+     },
+     {
+      "period": "2019",
+      "variant": "layernorm",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "roberta"
+      ]
+     },
+     {
+      "period": "2021",
+      "variant": "layernorm",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "deberta-v3"
+      ]
+     },
+     {
+      "period": "2024",
+      "variant": "layernorm",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "modernbert"
+      ]
+     }
+    ],
+    "quarter": [
+     {
+      "period": "2018Q4",
+      "variant": "layernorm",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "bert"
+      ]
+     },
+     {
+      "period": "2019Q3",
+      "variant": "layernorm",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "roberta"
+      ]
+     },
+     {
+      "period": "2021Q4",
+      "variant": "layernorm",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "deberta-v3"
+      ]
+     },
+     {
+      "period": "2024Q4",
+      "variant": "layernorm",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "modernbert"
+      ]
+     }
+    ]
+   },
+   "encoder-decoder": {
+    "year": [
+     {
+      "period": "2019",
+      "variant": "layernorm",
+      "count": 1,
+      "total": 2,
+      "share": 0.5,
+      "model_ids": [
+       "bart"
+      ]
+     },
+     {
+      "period": "2019",
+      "variant": "rmsnorm",
+      "count": 1,
+      "total": 2,
+      "share": 0.5,
+      "model_ids": [
+       "t5"
+      ]
+     },
+     {
+      "period": "2020",
+      "variant": "rmsnorm",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "mt5"
+      ]
+     },
+     {
+      "period": "2021",
+      "variant": "rmsnorm",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "switch-transformer"
+      ]
+     }
+    ],
+    "quarter": [
+     {
+      "period": "2019Q4",
+      "variant": "layernorm",
+      "count": 1,
+      "total": 2,
+      "share": 0.5,
+      "model_ids": [
+       "bart"
+      ]
+     },
+     {
+      "period": "2019Q4",
+      "variant": "rmsnorm",
+      "count": 1,
+      "total": 2,
+      "share": 0.5,
+      "model_ids": [
+       "t5"
+      ]
+     },
+     {
+      "period": "2020Q4",
+      "variant": "rmsnorm",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "mt5"
+      ]
+     },
+     {
+      "period": "2021Q1",
+      "variant": "rmsnorm",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "switch-transformer"
+      ]
+     }
+    ]
+   }
+  },
+  "norm_position": {
+   "decoder": {
+    "year": [
+     {
+      "period": "2018",
+      "variant": "post",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-1"
+      ]
+     },
+     {
+      "period": "2019",
+      "variant": "pre",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-2"
+      ]
+     },
+     {
+      "period": "2021",
+      "variant": "pre",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-j"
+      ]
+     },
+     {
+      "period": "2022",
+      "variant": "pre",
+      "count": 3,
+      "total": 3,
+      "share": 1.0,
+      "model_ids": [
+       "bloom",
+       "gpt-neox-20b",
+       "opt"
+      ]
+     },
+     {
+      "period": "2023",
+      "variant": "pre",
+      "count": 10,
+      "total": 10,
+      "share": 1.0,
+      "model_ids": [
+       "deepseek-llm",
+       "falcon-40b",
+       "llama-2",
+       "mistral-7b",
+       "mixtral-8x7b",
+       "phi-1",
+       "phi-2",
+       "pythia",
+       "qwen-1",
+       "yi"
+      ]
+     },
+     {
+      "period": "2024",
+      "variant": "post-sublayer",
+      "count": 1,
+      "total": 21,
+      "share": 0.0476,
+      "model_ids": [
+       "olmo-2"
+      ]
+     },
+     {
+      "period": "2024",
+      "variant": "pre",
+      "count": 19,
+      "total": 21,
+      "share": 0.9048,
+      "model_ids": [
+       "command-r",
+       "deepseek-v2",
+       "deepseek-v3",
+       "deepseekmoe",
+       "gemma-1",
+       "glm-4",
+       "granite-3",
+       "jamba",
+       "jamba-1-5",
+       "llama-3",
+       "llama-3-1",
+       "mistral-large-2",
+       "mixtral-8x22b",
+       "olmo-1",
+       "phi-3",
+       "phi-4",
+       "qwen-1-5",
+       "qwen-2",
+       "qwen-2-5"
+      ]
+     },
+     {
+      "period": "2024",
+      "variant": "sandwich",
+      "count": 1,
+      "total": 21,
+      "share": 0.0476,
+      "model_ids": [
+       "gemma-2"
+      ]
+     },
+     {
+      "period": "2025",
+      "variant": "post",
+      "count": 2,
+      "total": 24,
+      "share": 0.0833,
+      "model_ids": [
+       "minimax-01",
+       "minimax-m1"
+      ]
+     },
+     {
+      "period": "2025",
+      "variant": "post-sublayer",
+      "count": 1,
+      "total": 24,
+      "share": 0.0417,
+      "model_ids": [
+       "olmo-3"
+      ]
+     },
+     {
+      "period": "2025",
+      "variant": "pre",
+      "count": 18,
+      "total": 24,
+      "share": 0.75,
+      "model_ids": [
+       "command-a",
+       "deepseek-v3-2",
+       "ernie-4-5",
+       "falcon-h1",
+       "glm-4-5",
+       "gpt-oss",
+       "granite-4",
+       "kimi-k2",
+       "kimi-linear",
+       "llama-4",
+       "longcat-flash",
+       "mimo-v2-flash",
+       "minimax-m2",
+       "nemotron-3",
+       "qwen-3",
+       "qwen3-next",
+       "qwen3-vl",
+       "smollm3"
+      ]
+     },
+     {
+      "period": "2025",
+      "variant": "sandwich",
+      "count": 2,
+      "total": 24,
+      "share": 0.0833,
+      "model_ids": [
+       "gemma-3",
+       "gemma-3n"
+      ]
+     },
+     {
+      "period": "2025",
+      "variant": "unknown",
+      "count": 1,
+      "total": 24,
+      "share": 0.0417,
+      "model_ids": [
+       "grok-2"
+      ]
+     },
+     {
+      "period": "2026",
+      "variant": "post-sublayer",
+      "count": 1,
+      "total": 14,
+      "share": 0.0714,
+      "model_ids": [
+       "olmo-hybrid"
+      ]
+     },
+     {
+      "period": "2026",
+      "variant": "pre",
+      "count": 12,
+      "total": 14,
+      "share": 0.8571,
+      "model_ids": [
+       "command-a-plus",
+       "deepseek-v4",
+       "glm-5",
+       "hy3",
+       "kimi-k2-5",
+       "kimi-k3",
+       "ling-2-6",
+       "minimax-m3",
+       "mistral-large-4",
+       "qwen-3-5",
+       "qwen-3-8",
+       "step-3-5-flash"
+      ]
+     },
+     {
+      "period": "2026",
+      "variant": "sandwich",
+      "count": 1,
+      "total": 14,
+      "share": 0.0714,
+      "model_ids": [
+       "gemma-4"
+      ]
+     }
+    ],
+    "quarter": [
+     {
+      "period": "2018Q2",
+      "variant": "post",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-1"
+      ]
+     },
+     {
+      "period": "2019Q1",
+      "variant": "pre",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-2"
+      ]
+     },
+     {
+      "period": "2021Q2",
+      "variant": "pre",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-j"
+      ]
+     },
+     {
+      "period": "2022Q2",
+      "variant": "pre",
+      "count": 2,
+      "total": 2,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-neox-20b",
+       "opt"
+      ]
+     },
+     {
+      "period": "2022Q3",
+      "variant": "pre",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "bloom"
+      ]
+     },
+     {
+      "period": "2023Q2",
+      "variant": "pre",
+      "count": 3,
+      "total": 3,
+      "share": 1.0,
+      "model_ids": [
+       "falcon-40b",
+       "phi-1",
+       "pythia"
+      ]
+     },
+     {
+      "period": "2023Q3",
+      "variant": "pre",
+      "count": 3,
+      "total": 3,
+      "share": 1.0,
+      "model_ids": [
+       "llama-2",
+       "mistral-7b",
+       "qwen-1"
+      ]
+     },
+     {
+      "period": "2023Q4",
+      "variant": "pre",
+      "count": 4,
+      "total": 4,
+      "share": 1.0,
+      "model_ids": [
+       "deepseek-llm",
+       "mixtral-8x7b",
+       "phi-2",
+       "yi"
+      ]
+     },
+     {
+      "period": "2024Q1",
+      "variant": "pre",
+      "count": 6,
+      "total": 6,
+      "share": 1.0,
+      "model_ids": [
+       "command-r",
+       "deepseekmoe",
+       "gemma-1",
+       "jamba",
+       "olmo-1",
+       "qwen-1-5"
+      ]
+     },
+     {
+      "period": "2024Q2",
+      "variant": "pre",
+      "count": 6,
+      "total": 7,
+      "share": 0.8571,
+      "model_ids": [
+       "deepseek-v2",
+       "glm-4",
+       "llama-3",
+       "mixtral-8x22b",
+       "phi-3",
+       "qwen-2"
+      ]
+     },
+     {
+      "period": "2024Q2",
+      "variant": "sandwich",
+      "count": 1,
+      "total": 7,
+      "share": 0.1429,
+      "model_ids": [
+       "gemma-2"
+      ]
+     },
+     {
+      "period": "2024Q3",
+      "variant": "pre",
+      "count": 4,
+      "total": 4,
+      "share": 1.0,
+      "model_ids": [
+       "jamba-1-5",
+       "llama-3-1",
+       "mistral-large-2",
+       "qwen-2-5"
+      ]
+     },
+     {
+      "period": "2024Q4",
+      "variant": "post-sublayer",
+      "count": 1,
+      "total": 4,
+      "share": 0.25,
+      "model_ids": [
+       "olmo-2"
+      ]
+     },
+     {
+      "period": "2024Q4",
+      "variant": "pre",
+      "count": 3,
+      "total": 4,
+      "share": 0.75,
+      "model_ids": [
+       "deepseek-v3",
+       "granite-3",
+       "phi-4"
+      ]
+     },
+     {
+      "period": "2025Q1",
+      "variant": "post",
+      "count": 1,
+      "total": 3,
+      "share": 0.3333,
+      "model_ids": [
+       "minimax-01"
+      ]
+     },
+     {
+      "period": "2025Q1",
+      "variant": "pre",
+      "count": 1,
+      "total": 3,
+      "share": 0.3333,
+      "model_ids": [
+       "command-a"
+      ]
+     },
+     {
+      "period": "2025Q1",
+      "variant": "sandwich",
+      "count": 1,
+      "total": 3,
+      "share": 0.3333,
+      "model_ids": [
+       "gemma-3"
+      ]
+     },
+     {
+      "period": "2025Q2",
+      "variant": "post",
+      "count": 1,
+      "total": 6,
+      "share": 0.1667,
+      "model_ids": [
+       "minimax-m1"
+      ]
+     },
+     {
+      "period": "2025Q2",
+      "variant": "pre",
+      "count": 4,
+      "total": 6,
+      "share": 0.6667,
+      "model_ids": [
+       "ernie-4-5",
+       "falcon-h1",
+       "llama-4",
+       "qwen-3"
+      ]
+     },
+     {
+      "period": "2025Q2",
+      "variant": "sandwich",
+      "count": 1,
+      "total": 6,
+      "share": 0.1667,
+      "model_ids": [
+       "gemma-3n"
+      ]
+     },
+     {
+      "period": "2025Q3",
+      "variant": "pre",
+      "count": 7,
+      "total": 8,
+      "share": 0.875,
+      "model_ids": [
+       "glm-4-5",
+       "gpt-oss",
+       "kimi-k2",
+       "longcat-flash",
+       "qwen3-next",
+       "qwen3-vl",
+       "smollm3"
+      ]
+     },
+     {
+      "period": "2025Q3",
+      "variant": "unknown",
+      "count": 1,
+      "total": 8,
+      "share": 0.125,
+      "model_ids": [
+       "grok-2"
+      ]
+     },
+     {
+      "period": "2025Q4",
+      "variant": "post-sublayer",
+      "count": 1,
+      "total": 7,
+      "share": 0.1429,
+      "model_ids": [
+       "olmo-3"
+      ]
+     },
+     {
+      "period": "2025Q4",
+      "variant": "pre",
+      "count": 6,
+      "total": 7,
+      "share": 0.8571,
+      "model_ids": [
+       "deepseek-v3-2",
+       "granite-4",
+       "kimi-linear",
+       "mimo-v2-flash",
+       "minimax-m2",
+       "nemotron-3"
+      ]
+     },
+     {
+      "period": "2026Q1",
+      "variant": "post-sublayer",
+      "count": 1,
+      "total": 5,
+      "share": 0.2,
+      "model_ids": [
+       "olmo-hybrid"
+      ]
+     },
+     {
+      "period": "2026Q1",
+      "variant": "pre",
+      "count": 4,
+      "total": 5,
+      "share": 0.8,
+      "model_ids": [
+       "glm-5",
+       "kimi-k2-5",
+       "qwen-3-5",
+       "step-3-5-flash"
+      ]
+     },
+     {
+      "period": "2026Q2",
+      "variant": "pre",
+      "count": 4,
+      "total": 5,
+      "share": 0.8,
+      "model_ids": [
+       "command-a-plus",
+       "deepseek-v4",
+       "ling-2-6",
+       "minimax-m3"
+      ]
+     },
+     {
+      "period": "2026Q2",
+      "variant": "sandwich",
+      "count": 1,
+      "total": 5,
+      "share": 0.2,
+      "model_ids": [
+       "gemma-4"
+      ]
+     },
+     {
+      "period": "2026Q3",
+      "variant": "pre",
+      "count": 4,
+      "total": 4,
+      "share": 1.0,
+      "model_ids": [
+       "hy3",
+       "kimi-k3",
+       "mistral-large-4",
+       "qwen-3-8"
+      ]
+     }
+    ]
+   },
+   "encoder": {
+    "year": [
+     {
+      "period": "2018",
+      "variant": "post",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "bert"
+      ]
+     },
+     {
+      "period": "2019",
+      "variant": "post",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "roberta"
+      ]
+     },
+     {
+      "period": "2021",
+      "variant": "post",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "deberta-v3"
+      ]
+     },
+     {
+      "period": "2024",
+      "variant": "pre",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "modernbert"
+      ]
+     }
+    ],
+    "quarter": [
+     {
+      "period": "2018Q4",
+      "variant": "post",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "bert"
+      ]
+     },
+     {
+      "period": "2019Q3",
+      "variant": "post",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "roberta"
+      ]
+     },
+     {
+      "period": "2021Q4",
+      "variant": "post",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "deberta-v3"
+      ]
+     },
+     {
+      "period": "2024Q4",
+      "variant": "pre",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "modernbert"
+      ]
+     }
+    ]
+   },
+   "encoder-decoder": {
+    "year": [
+     {
+      "period": "2019",
+      "variant": "post",
+      "count": 1,
+      "total": 2,
+      "share": 0.5,
+      "model_ids": [
+       "bart"
+      ]
+     },
+     {
+      "period": "2019",
+      "variant": "pre",
+      "count": 1,
+      "total": 2,
+      "share": 0.5,
+      "model_ids": [
+       "t5"
+      ]
+     },
+     {
+      "period": "2020",
+      "variant": "pre",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "mt5"
+      ]
+     },
+     {
+      "period": "2021",
+      "variant": "pre",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "switch-transformer"
+      ]
+     }
+    ],
+    "quarter": [
+     {
+      "period": "2019Q4",
+      "variant": "post",
+      "count": 1,
+      "total": 2,
+      "share": 0.5,
+      "model_ids": [
+       "bart"
+      ]
+     },
+     {
+      "period": "2019Q4",
+      "variant": "pre",
+      "count": 1,
+      "total": 2,
+      "share": 0.5,
+      "model_ids": [
+       "t5"
+      ]
+     },
+     {
+      "period": "2020Q4",
+      "variant": "pre",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "mt5"
+      ]
+     },
+     {
+      "period": "2021Q1",
+      "variant": "pre",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "switch-transformer"
+      ]
+     }
+    ]
+   }
+  },
+  "qk_norm": {
+   "decoder": {
+    "year": [
+     {
+      "period": "2018",
+      "variant": "false",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-1"
+      ]
+     },
+     {
+      "period": "2019",
+      "variant": "false",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-2"
+      ]
+     },
+     {
+      "period": "2021",
+      "variant": "false",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-j"
+      ]
+     },
+     {
+      "period": "2022",
+      "variant": "false",
+      "count": 3,
+      "total": 3,
+      "share": 1.0,
+      "model_ids": [
+       "bloom",
+       "gpt-neox-20b",
+       "opt"
+      ]
+     },
+     {
+      "period": "2023",
+      "variant": "false",
+      "count": 10,
+      "total": 10,
+      "share": 1.0,
+      "model_ids": [
+       "deepseek-llm",
+       "falcon-40b",
+       "llama-2",
+       "mistral-7b",
+       "mixtral-8x7b",
+       "phi-1",
+       "phi-2",
+       "pythia",
+       "qwen-1",
+       "yi"
+      ]
+     },
+     {
+      "period": "2024",
+      "variant": "false",
+      "count": 20,
+      "total": 21,
+      "share": 0.9524,
+      "model_ids": [
+       "command-r",
+       "deepseek-v2",
+       "deepseek-v3",
+       "deepseekmoe",
+       "gemma-1",
+       "gemma-2",
+       "glm-4",
+       "granite-3",
+       "jamba",
+       "jamba-1-5",
+       "llama-3",
+       "llama-3-1",
+       "mistral-large-2",
+       "mixtral-8x22b",
+       "olmo-1",
+       "phi-3",
+       "phi-4",
+       "qwen-1-5",
+       "qwen-2",
+       "qwen-2-5"
+      ]
+     },
+     {
+      "period": "2024",
+      "variant": "true",
+      "count": 1,
+      "total": 21,
+      "share": 0.0476,
+      "model_ids": [
+       "olmo-2"
+      ]
+     },
+     {
+      "period": "2025",
+      "variant": "false",
+      "count": 15,
+      "total": 24,
+      "share": 0.625,
+      "model_ids": [
+       "command-a",
+       "deepseek-v3-2",
+       "ernie-4-5",
+       "falcon-h1",
+       "gpt-oss",
+       "granite-4",
+       "kimi-k2",
+       "kimi-linear",
+       "llama-4",
+       "longcat-flash",
+       "mimo-v2-flash",
+       "minimax-01",
+       "minimax-m1",
+       "nemotron-3",
+       "smollm3"
+      ]
+     },
+     {
+      "period": "2025",
+      "variant": "true",
+      "count": 8,
+      "total": 24,
+      "share": 0.3333,
+      "model_ids": [
+       "gemma-3",
+       "gemma-3n",
+       "glm-4-5",
+       "minimax-m2",
+       "olmo-3",
+       "qwen-3",
+       "qwen3-next",
+       "qwen3-vl"
+      ]
+     },
+     {
+      "period": "2025",
+      "variant": "unknown",
+      "count": 1,
+      "total": 24,
+      "share": 0.0417,
+      "model_ids": [
+       "grok-2"
+      ]
+     },
+     {
+      "period": "2026",
+      "variant": "false",
+      "count": 5,
+      "total": 14,
+      "share": 0.3571,
+      "model_ids": [
+       "command-a-plus",
+       "glm-5",
+       "kimi-k2-5",
+       "kimi-k3",
+       "mistral-large-4"
+      ]
+     },
+     {
+      "period": "2026",
+      "variant": "true",
+      "count": 9,
+      "total": 14,
+      "share": 0.6429,
+      "model_ids": [
+       "deepseek-v4",
+       "gemma-4",
+       "hy3",
+       "ling-2-6",
+       "minimax-m3",
+       "olmo-hybrid",
+       "qwen-3-5",
+       "qwen-3-8",
+       "step-3-5-flash"
+      ]
+     }
+    ],
+    "quarter": [
+     {
+      "period": "2018Q2",
+      "variant": "false",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-1"
+      ]
+     },
+     {
+      "period": "2019Q1",
+      "variant": "false",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-2"
+      ]
+     },
+     {
+      "period": "2021Q2",
+      "variant": "false",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-j"
+      ]
+     },
+     {
+      "period": "2022Q2",
+      "variant": "false",
+      "count": 2,
+      "total": 2,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-neox-20b",
+       "opt"
+      ]
+     },
+     {
+      "period": "2022Q3",
+      "variant": "false",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "bloom"
+      ]
+     },
+     {
+      "period": "2023Q2",
+      "variant": "false",
+      "count": 3,
+      "total": 3,
+      "share": 1.0,
+      "model_ids": [
+       "falcon-40b",
+       "phi-1",
+       "pythia"
+      ]
+     },
+     {
+      "period": "2023Q3",
+      "variant": "false",
+      "count": 3,
+      "total": 3,
+      "share": 1.0,
+      "model_ids": [
+       "llama-2",
+       "mistral-7b",
+       "qwen-1"
+      ]
+     },
+     {
+      "period": "2023Q4",
+      "variant": "false",
+      "count": 4,
+      "total": 4,
+      "share": 1.0,
+      "model_ids": [
+       "deepseek-llm",
+       "mixtral-8x7b",
+       "phi-2",
+       "yi"
+      ]
+     },
+     {
+      "period": "2024Q1",
+      "variant": "false",
+      "count": 6,
+      "total": 6,
+      "share": 1.0,
+      "model_ids": [
+       "command-r",
+       "deepseekmoe",
+       "gemma-1",
+       "jamba",
+       "olmo-1",
+       "qwen-1-5"
+      ]
+     },
+     {
+      "period": "2024Q2",
+      "variant": "false",
+      "count": 7,
+      "total": 7,
+      "share": 1.0,
+      "model_ids": [
+       "deepseek-v2",
+       "gemma-2",
+       "glm-4",
+       "llama-3",
+       "mixtral-8x22b",
+       "phi-3",
+       "qwen-2"
+      ]
+     },
+     {
+      "period": "2024Q3",
+      "variant": "false",
+      "count": 4,
+      "total": 4,
+      "share": 1.0,
+      "model_ids": [
+       "jamba-1-5",
+       "llama-3-1",
+       "mistral-large-2",
+       "qwen-2-5"
+      ]
+     },
+     {
+      "period": "2024Q4",
+      "variant": "false",
+      "count": 3,
+      "total": 4,
+      "share": 0.75,
+      "model_ids": [
+       "deepseek-v3",
+       "granite-3",
+       "phi-4"
+      ]
+     },
+     {
+      "period": "2024Q4",
+      "variant": "true",
+      "count": 1,
+      "total": 4,
+      "share": 0.25,
+      "model_ids": [
+       "olmo-2"
+      ]
+     },
+     {
+      "period": "2025Q1",
+      "variant": "false",
+      "count": 2,
+      "total": 3,
+      "share": 0.6667,
+      "model_ids": [
+       "command-a",
+       "minimax-01"
+      ]
+     },
+     {
+      "period": "2025Q1",
+      "variant": "true",
+      "count": 1,
+      "total": 3,
+      "share": 0.3333,
+      "model_ids": [
+       "gemma-3"
+      ]
+     },
+     {
+      "period": "2025Q2",
+      "variant": "false",
+      "count": 4,
+      "total": 6,
+      "share": 0.6667,
+      "model_ids": [
+       "ernie-4-5",
+       "falcon-h1",
+       "llama-4",
+       "minimax-m1"
+      ]
+     },
+     {
+      "period": "2025Q2",
+      "variant": "true",
+      "count": 2,
+      "total": 6,
+      "share": 0.3333,
+      "model_ids": [
+       "gemma-3n",
+       "qwen-3"
+      ]
+     },
+     {
+      "period": "2025Q3",
+      "variant": "false",
+      "count": 4,
+      "total": 8,
+      "share": 0.5,
+      "model_ids": [
+       "gpt-oss",
+       "kimi-k2",
+       "longcat-flash",
+       "smollm3"
+      ]
+     },
+     {
+      "period": "2025Q3",
+      "variant": "true",
+      "count": 3,
+      "total": 8,
+      "share": 0.375,
+      "model_ids": [
+       "glm-4-5",
+       "qwen3-next",
+       "qwen3-vl"
+      ]
+     },
+     {
+      "period": "2025Q3",
+      "variant": "unknown",
+      "count": 1,
+      "total": 8,
+      "share": 0.125,
+      "model_ids": [
+       "grok-2"
+      ]
+     },
+     {
+      "period": "2025Q4",
+      "variant": "false",
+      "count": 5,
+      "total": 7,
+      "share": 0.7143,
+      "model_ids": [
+       "deepseek-v3-2",
+       "granite-4",
+       "kimi-linear",
+       "mimo-v2-flash",
+       "nemotron-3"
+      ]
+     },
+     {
+      "period": "2025Q4",
+      "variant": "true",
+      "count": 2,
+      "total": 7,
+      "share": 0.2857,
+      "model_ids": [
+       "minimax-m2",
+       "olmo-3"
+      ]
+     },
+     {
+      "period": "2026Q1",
+      "variant": "false",
+      "count": 2,
+      "total": 5,
+      "share": 0.4,
+      "model_ids": [
+       "glm-5",
+       "kimi-k2-5"
+      ]
+     },
+     {
+      "period": "2026Q1",
+      "variant": "true",
+      "count": 3,
+      "total": 5,
+      "share": 0.6,
+      "model_ids": [
+       "olmo-hybrid",
+       "qwen-3-5",
+       "step-3-5-flash"
+      ]
+     },
+     {
+      "period": "2026Q2",
+      "variant": "false",
+      "count": 1,
+      "total": 5,
+      "share": 0.2,
+      "model_ids": [
+       "command-a-plus"
+      ]
+     },
+     {
+      "period": "2026Q2",
+      "variant": "true",
+      "count": 4,
+      "total": 5,
+      "share": 0.8,
+      "model_ids": [
+       "deepseek-v4",
+       "gemma-4",
+       "ling-2-6",
+       "minimax-m3"
+      ]
+     },
+     {
+      "period": "2026Q3",
+      "variant": "false",
+      "count": 2,
+      "total": 4,
+      "share": 0.5,
+      "model_ids": [
+       "kimi-k3",
+       "mistral-large-4"
+      ]
+     },
+     {
+      "period": "2026Q3",
+      "variant": "true",
+      "count": 2,
+      "total": 4,
+      "share": 0.5,
+      "model_ids": [
+       "hy3",
+       "qwen-3-8"
+      ]
+     }
+    ]
+   },
+   "encoder": {
+    "year": [
+     {
+      "period": "2018",
+      "variant": "false",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "bert"
+      ]
+     },
+     {
+      "period": "2019",
+      "variant": "false",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "roberta"
+      ]
+     },
+     {
+      "period": "2021",
+      "variant": "false",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "deberta-v3"
+      ]
+     },
+     {
+      "period": "2024",
+      "variant": "false",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "modernbert"
+      ]
+     }
+    ],
+    "quarter": [
+     {
+      "period": "2018Q4",
+      "variant": "false",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "bert"
+      ]
+     },
+     {
+      "period": "2019Q3",
+      "variant": "false",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "roberta"
+      ]
+     },
+     {
+      "period": "2021Q4",
+      "variant": "false",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "deberta-v3"
+      ]
+     },
+     {
+      "period": "2024Q4",
+      "variant": "false",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "modernbert"
+      ]
+     }
+    ]
+   },
+   "encoder-decoder": {
+    "year": [
+     {
+      "period": "2019",
+      "variant": "false",
+      "count": 2,
+      "total": 2,
+      "share": 1.0,
+      "model_ids": [
+       "bart",
+       "t5"
+      ]
+     },
+     {
+      "period": "2020",
+      "variant": "false",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "mt5"
+      ]
+     },
+     {
+      "period": "2021",
+      "variant": "false",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "switch-transformer"
+      ]
+     }
+    ],
+    "quarter": [
+     {
+      "period": "2019Q4",
+      "variant": "false",
+      "count": 2,
+      "total": 2,
+      "share": 1.0,
+      "model_ids": [
+       "bart",
+       "t5"
+      ]
+     },
+     {
+      "period": "2020Q4",
+      "variant": "false",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "mt5"
+      ]
+     },
+     {
+      "period": "2021Q1",
+      "variant": "false",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "switch-transformer"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "ffn": {
+  "ffn_gated": {
+   "decoder": {
+    "year": [
+     {
+      "period": "2018",
+      "variant": "false",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-1"
+      ]
+     },
+     {
+      "period": "2019",
+      "variant": "false",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-2"
+      ]
+     },
+     {
+      "period": "2021",
+      "variant": "false",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-j"
+      ]
+     },
+     {
+      "period": "2022",
+      "variant": "false",
+      "count": 3,
+      "total": 3,
+      "share": 1.0,
+      "model_ids": [
+       "bloom",
+       "gpt-neox-20b",
+       "opt"
+      ]
+     },
+     {
+      "period": "2023",
+      "variant": "false",
+      "count": 4,
+      "total": 10,
+      "share": 0.4,
+      "model_ids": [
+       "falcon-40b",
+       "phi-1",
+       "phi-2",
+       "pythia"
+      ]
+     },
+     {
+      "period": "2023",
+      "variant": "true",
+      "count": 6,
+      "total": 10,
+      "share": 0.6,
+      "model_ids": [
+       "deepseek-llm",
+       "llama-2",
+       "mistral-7b",
+       "mixtral-8x7b",
+       "qwen-1",
+       "yi"
+      ]
+     },
+     {
+      "period": "2024",
+      "variant": "true",
+      "count": 21,
+      "total": 21,
+      "share": 1.0,
+      "model_ids": [
+       "command-r",
+       "deepseek-v2",
+       "deepseek-v3",
+       "deepseekmoe",
+       "gemma-1",
+       "gemma-2",
+       "glm-4",
+       "granite-3",
+       "jamba",
+       "jamba-1-5",
+       "llama-3",
+       "llama-3-1",
+       "mistral-large-2",
+       "mixtral-8x22b",
+       "olmo-1",
+       "olmo-2",
+       "phi-3",
+       "phi-4",
+       "qwen-1-5",
+       "qwen-2",
+       "qwen-2-5"
+      ]
+     },
+     {
+      "period": "2025",
+      "variant": "false",
+      "count": 1,
+      "total": 24,
+      "share": 0.0417,
+      "model_ids": [
+       "nemotron-3"
+      ]
+     },
+     {
+      "period": "2025",
+      "variant": "true",
+      "count": 22,
+      "total": 24,
+      "share": 0.9167,
+      "model_ids": [
+       "command-a",
+       "deepseek-v3-2",
+       "ernie-4-5",
+       "falcon-h1",
+       "gemma-3",
+       "gemma-3n",
+       "glm-4-5",
+       "gpt-oss",
+       "granite-4",
+       "kimi-k2",
+       "kimi-linear",
+       "llama-4",
+       "longcat-flash",
+       "mimo-v2-flash",
+       "minimax-01",
+       "minimax-m1",
+       "minimax-m2",
+       "olmo-3",
+       "qwen-3",
+       "qwen3-next",
+       "qwen3-vl",
+       "smollm3"
+      ]
+     },
+     {
+      "period": "2025",
+      "variant": "unknown",
+      "count": 1,
+      "total": 24,
+      "share": 0.0417,
+      "model_ids": [
+       "grok-2"
+      ]
+     },
+     {
+      "period": "2026",
+      "variant": "true",
+      "count": 14,
+      "total": 14,
+      "share": 1.0,
+      "model_ids": [
+       "command-a-plus",
+       "deepseek-v4",
+       "gemma-4",
+       "glm-5",
+       "hy3",
+       "kimi-k2-5",
+       "kimi-k3",
+       "ling-2-6",
+       "minimax-m3",
+       "mistral-large-4",
+       "olmo-hybrid",
+       "qwen-3-5",
+       "qwen-3-8",
+       "step-3-5-flash"
+      ]
+     }
+    ],
+    "quarter": [
+     {
+      "period": "2018Q2",
+      "variant": "false",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-1"
+      ]
+     },
+     {
+      "period": "2019Q1",
+      "variant": "false",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-2"
+      ]
+     },
+     {
+      "period": "2021Q2",
+      "variant": "false",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-j"
+      ]
+     },
+     {
+      "period": "2022Q2",
+      "variant": "false",
+      "count": 2,
+      "total": 2,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-neox-20b",
+       "opt"
+      ]
+     },
+     {
+      "period": "2022Q3",
+      "variant": "false",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "bloom"
+      ]
+     },
+     {
+      "period": "2023Q2",
+      "variant": "false",
+      "count": 3,
+      "total": 3,
+      "share": 1.0,
+      "model_ids": [
+       "falcon-40b",
+       "phi-1",
+       "pythia"
+      ]
+     },
+     {
+      "period": "2023Q3",
+      "variant": "true",
+      "count": 3,
+      "total": 3,
+      "share": 1.0,
+      "model_ids": [
+       "llama-2",
+       "mistral-7b",
+       "qwen-1"
+      ]
+     },
+     {
+      "period": "2023Q4",
+      "variant": "false",
+      "count": 1,
+      "total": 4,
+      "share": 0.25,
+      "model_ids": [
+       "phi-2"
+      ]
+     },
+     {
+      "period": "2023Q4",
+      "variant": "true",
+      "count": 3,
+      "total": 4,
+      "share": 0.75,
+      "model_ids": [
+       "deepseek-llm",
+       "mixtral-8x7b",
+       "yi"
+      ]
+     },
+     {
+      "period": "2024Q1",
+      "variant": "true",
+      "count": 6,
+      "total": 6,
+      "share": 1.0,
+      "model_ids": [
+       "command-r",
+       "deepseekmoe",
+       "gemma-1",
+       "jamba",
+       "olmo-1",
+       "qwen-1-5"
+      ]
+     },
+     {
+      "period": "2024Q2",
+      "variant": "true",
+      "count": 7,
+      "total": 7,
+      "share": 1.0,
+      "model_ids": [
+       "deepseek-v2",
+       "gemma-2",
+       "glm-4",
+       "llama-3",
+       "mixtral-8x22b",
+       "phi-3",
+       "qwen-2"
+      ]
+     },
+     {
+      "period": "2024Q3",
+      "variant": "true",
+      "count": 4,
+      "total": 4,
+      "share": 1.0,
+      "model_ids": [
+       "jamba-1-5",
+       "llama-3-1",
+       "mistral-large-2",
+       "qwen-2-5"
+      ]
+     },
+     {
+      "period": "2024Q4",
+      "variant": "true",
+      "count": 4,
+      "total": 4,
+      "share": 1.0,
+      "model_ids": [
+       "deepseek-v3",
+       "granite-3",
+       "olmo-2",
+       "phi-4"
+      ]
+     },
+     {
+      "period": "2025Q1",
+      "variant": "true",
+      "count": 3,
+      "total": 3,
+      "share": 1.0,
+      "model_ids": [
+       "command-a",
+       "gemma-3",
+       "minimax-01"
+      ]
+     },
+     {
+      "period": "2025Q2",
+      "variant": "true",
+      "count": 6,
+      "total": 6,
+      "share": 1.0,
+      "model_ids": [
+       "ernie-4-5",
+       "falcon-h1",
+       "gemma-3n",
+       "llama-4",
+       "minimax-m1",
+       "qwen-3"
+      ]
+     },
+     {
+      "period": "2025Q3",
+      "variant": "true",
+      "count": 7,
+      "total": 8,
+      "share": 0.875,
+      "model_ids": [
+       "glm-4-5",
+       "gpt-oss",
+       "kimi-k2",
+       "longcat-flash",
+       "qwen3-next",
+       "qwen3-vl",
+       "smollm3"
+      ]
+     },
+     {
+      "period": "2025Q3",
+      "variant": "unknown",
+      "count": 1,
+      "total": 8,
+      "share": 0.125,
+      "model_ids": [
+       "grok-2"
+      ]
+     },
+     {
+      "period": "2025Q4",
+      "variant": "false",
+      "count": 1,
+      "total": 7,
+      "share": 0.1429,
+      "model_ids": [
+       "nemotron-3"
+      ]
+     },
+     {
+      "period": "2025Q4",
+      "variant": "true",
+      "count": 6,
+      "total": 7,
+      "share": 0.8571,
+      "model_ids": [
+       "deepseek-v3-2",
+       "granite-4",
+       "kimi-linear",
+       "mimo-v2-flash",
+       "minimax-m2",
+       "olmo-3"
+      ]
+     },
+     {
+      "period": "2026Q1",
+      "variant": "true",
+      "count": 5,
+      "total": 5,
+      "share": 1.0,
+      "model_ids": [
+       "glm-5",
+       "kimi-k2-5",
+       "olmo-hybrid",
+       "qwen-3-5",
+       "step-3-5-flash"
+      ]
+     },
+     {
+      "period": "2026Q2",
+      "variant": "true",
+      "count": 5,
+      "total": 5,
+      "share": 1.0,
+      "model_ids": [
+       "command-a-plus",
+       "deepseek-v4",
+       "gemma-4",
+       "ling-2-6",
+       "minimax-m3"
+      ]
+     },
+     {
+      "period": "2026Q3",
+      "variant": "true",
+      "count": 4,
+      "total": 4,
+      "share": 1.0,
+      "model_ids": [
+       "hy3",
+       "kimi-k3",
+       "mistral-large-4",
+       "qwen-3-8"
+      ]
+     }
+    ]
+   },
+   "encoder": {
+    "year": [
+     {
+      "period": "2018",
+      "variant": "false",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "bert"
+      ]
+     },
+     {
+      "period": "2019",
+      "variant": "false",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "roberta"
+      ]
+     },
+     {
+      "period": "2021",
+      "variant": "false",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "deberta-v3"
+      ]
+     },
+     {
+      "period": "2024",
+      "variant": "true",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "modernbert"
+      ]
+     }
+    ],
+    "quarter": [
+     {
+      "period": "2018Q4",
+      "variant": "false",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "bert"
+      ]
+     },
+     {
+      "period": "2019Q3",
+      "variant": "false",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "roberta"
+      ]
+     },
+     {
+      "period": "2021Q4",
+      "variant": "false",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "deberta-v3"
+      ]
+     },
+     {
+      "period": "2024Q4",
+      "variant": "true",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "modernbert"
+      ]
+     }
+    ]
+   },
+   "encoder-decoder": {
+    "year": [
+     {
+      "period": "2019",
+      "variant": "false",
+      "count": 2,
+      "total": 2,
+      "share": 1.0,
+      "model_ids": [
+       "bart",
+       "t5"
+      ]
+     },
+     {
+      "period": "2020",
+      "variant": "true",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "mt5"
+      ]
+     },
+     {
+      "period": "2021",
+      "variant": "false",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "switch-transformer"
+      ]
+     }
+    ],
+    "quarter": [
+     {
+      "period": "2019Q4",
+      "variant": "false",
+      "count": 2,
+      "total": 2,
+      "share": 1.0,
+      "model_ids": [
+       "bart",
+       "t5"
+      ]
+     },
+     {
+      "period": "2020Q4",
+      "variant": "true",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "mt5"
+      ]
+     },
+     {
+      "period": "2021Q1",
+      "variant": "false",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "switch-transformer"
+      ]
+     }
+    ]
+   }
+  },
+  "activation": {
+   "decoder": {
+    "year": [
+     {
+      "period": "2018",
+      "variant": "gelu_tanh",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-1"
+      ]
+     },
+     {
+      "period": "2019",
+      "variant": "gelu_tanh",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-2"
+      ]
+     },
+     {
+      "period": "2021",
+      "variant": "gelu_tanh",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-j"
+      ]
+     },
+     {
+      "period": "2022",
+      "variant": "gelu_tanh",
+      "count": 2,
+      "total": 3,
+      "share": 0.6667,
+      "model_ids": [
+       "bloom",
+       "gpt-neox-20b"
+      ]
+     },
+     {
+      "period": "2022",
+      "variant": "relu",
+      "count": 1,
+      "total": 3,
+      "share": 0.3333,
+      "model_ids": [
+       "opt"
+      ]
+     },
+     {
+      "period": "2023",
+      "variant": "gelu",
+      "count": 2,
+      "total": 10,
+      "share": 0.2,
+      "model_ids": [
+       "falcon-40b",
+       "pythia"
+      ]
+     },
+     {
+      "period": "2023",
+      "variant": "gelu_tanh",
+      "count": 2,
+      "total": 10,
+      "share": 0.2,
+      "model_ids": [
+       "phi-1",
+       "phi-2"
+      ]
+     },
+     {
+      "period": "2023",
+      "variant": "silu",
+      "count": 6,
+      "total": 10,
+      "share": 0.6,
+      "model_ids": [
+       "deepseek-llm",
+       "llama-2",
+       "mistral-7b",
+       "mixtral-8x7b",
+       "qwen-1",
+       "yi"
+      ]
+     },
+     {
+      "period": "2024",
+      "variant": "gelu_tanh",
+      "count": 2,
+      "total": 21,
+      "share": 0.0952,
+      "model_ids": [
+       "gemma-1",
+       "gemma-2"
+      ]
+     },
+     {
+      "period": "2024",
+      "variant": "silu",
+      "count": 19,
+      "total": 21,
+      "share": 0.9048,
+      "model_ids": [
+       "command-r",
+       "deepseek-v2",
+       "deepseek-v3",
+       "deepseekmoe",
+       "glm-4",
+       "granite-3",
+       "jamba",
+       "jamba-1-5",
+       "llama-3",
+       "llama-3-1",
+       "mistral-large-2",
+       "mixtral-8x22b",
+       "olmo-1",
+       "olmo-2",
+       "phi-3",
+       "phi-4",
+       "qwen-1-5",
+       "qwen-2",
+       "qwen-2-5"
+      ]
+     },
+     {
+      "period": "2025",
+      "variant": "gelu_tanh",
+      "count": 2,
+      "total": 24,
+      "share": 0.0833,
+      "model_ids": [
+       "gemma-3",
+       "gemma-3n"
+      ]
+     },
+     {
+      "period": "2025",
+      "variant": "relu2",
+      "count": 1,
+      "total": 24,
+      "share": 0.0417,
+      "model_ids": [
+       "nemotron-3"
+      ]
+     },
+     {
+      "period": "2025",
+      "variant": "silu",
+      "count": 19,
+      "total": 24,
+      "share": 0.7917,
+      "model_ids": [
+       "command-a",
+       "deepseek-v3-2",
+       "ernie-4-5",
+       "falcon-h1",
+       "glm-4-5",
+       "granite-4",
+       "kimi-k2",
+       "kimi-linear",
+       "llama-4",
+       "longcat-flash",
+       "mimo-v2-flash",
+       "minimax-01",
+       "minimax-m1",
+       "minimax-m2",
+       "olmo-3",
+       "qwen-3",
+       "qwen3-next",
+       "qwen3-vl",
+       "smollm3"
+      ]
+     },
+     {
+      "period": "2025",
+      "variant": "swigluoai",
+      "count": 1,
+      "total": 24,
+      "share": 0.0417,
+      "model_ids": [
+       "gpt-oss"
+      ]
+     },
+     {
+      "period": "2025",
+      "variant": "unknown",
+      "count": 1,
+      "total": 24,
+      "share": 0.0417,
+      "model_ids": [
+       "grok-2"
+      ]
+     },
+     {
+      "period": "2026",
+      "variant": "gelu_tanh",
+      "count": 1,
+      "total": 14,
+      "share": 0.0714,
+      "model_ids": [
+       "gemma-4"
+      ]
+     },
+     {
+      "period": "2026",
+      "variant": "silu",
+      "count": 11,
+      "total": 14,
+      "share": 0.7857,
+      "model_ids": [
+       "command-a-plus",
+       "deepseek-v4",
+       "glm-5",
+       "hy3",
+       "kimi-k2-5",
+       "ling-2-6",
+       "mistral-large-4",
+       "olmo-hybrid",
+       "qwen-3-5",
+       "qwen-3-8",
+       "step-3-5-flash"
+      ]
+     },
+     {
+      "period": "2026",
+      "variant": "situ",
+      "count": 1,
+      "total": 14,
+      "share": 0.0714,
+      "model_ids": [
+       "kimi-k3"
+      ]
+     },
+     {
+      "period": "2026",
+      "variant": "swigluoai",
+      "count": 1,
+      "total": 14,
+      "share": 0.0714,
+      "model_ids": [
+       "minimax-m3"
+      ]
+     }
+    ],
+    "quarter": [
+     {
+      "period": "2018Q2",
+      "variant": "gelu_tanh",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-1"
+      ]
+     },
+     {
+      "period": "2019Q1",
+      "variant": "gelu_tanh",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-2"
+      ]
+     },
+     {
+      "period": "2021Q2",
+      "variant": "gelu_tanh",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-j"
+      ]
+     },
+     {
+      "period": "2022Q2",
+      "variant": "gelu_tanh",
+      "count": 1,
+      "total": 2,
+      "share": 0.5,
+      "model_ids": [
+       "gpt-neox-20b"
+      ]
+     },
+     {
+      "period": "2022Q2",
+      "variant": "relu",
+      "count": 1,
+      "total": 2,
+      "share": 0.5,
+      "model_ids": [
+       "opt"
+      ]
+     },
+     {
+      "period": "2022Q3",
+      "variant": "gelu_tanh",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "bloom"
+      ]
+     },
+     {
+      "period": "2023Q2",
+      "variant": "gelu",
+      "count": 2,
+      "total": 3,
+      "share": 0.6667,
+      "model_ids": [
+       "falcon-40b",
+       "pythia"
+      ]
+     },
+     {
+      "period": "2023Q2",
+      "variant": "gelu_tanh",
+      "count": 1,
+      "total": 3,
+      "share": 0.3333,
+      "model_ids": [
+       "phi-1"
+      ]
+     },
+     {
+      "period": "2023Q3",
+      "variant": "silu",
+      "count": 3,
+      "total": 3,
+      "share": 1.0,
+      "model_ids": [
+       "llama-2",
+       "mistral-7b",
+       "qwen-1"
+      ]
+     },
+     {
+      "period": "2023Q4",
+      "variant": "gelu_tanh",
+      "count": 1,
+      "total": 4,
+      "share": 0.25,
+      "model_ids": [
+       "phi-2"
+      ]
+     },
+     {
+      "period": "2023Q4",
+      "variant": "silu",
+      "count": 3,
+      "total": 4,
+      "share": 0.75,
+      "model_ids": [
+       "deepseek-llm",
+       "mixtral-8x7b",
+       "yi"
+      ]
+     },
+     {
+      "period": "2024Q1",
+      "variant": "gelu_tanh",
+      "count": 1,
+      "total": 6,
+      "share": 0.1667,
+      "model_ids": [
+       "gemma-1"
+      ]
+     },
+     {
+      "period": "2024Q1",
+      "variant": "silu",
+      "count": 5,
+      "total": 6,
+      "share": 0.8333,
+      "model_ids": [
+       "command-r",
+       "deepseekmoe",
+       "jamba",
+       "olmo-1",
+       "qwen-1-5"
+      ]
+     },
+     {
+      "period": "2024Q2",
+      "variant": "gelu_tanh",
+      "count": 1,
+      "total": 7,
+      "share": 0.1429,
+      "model_ids": [
+       "gemma-2"
+      ]
+     },
+     {
+      "period": "2024Q2",
+      "variant": "silu",
+      "count": 6,
+      "total": 7,
+      "share": 0.8571,
+      "model_ids": [
+       "deepseek-v2",
+       "glm-4",
+       "llama-3",
+       "mixtral-8x22b",
+       "phi-3",
+       "qwen-2"
+      ]
+     },
+     {
+      "period": "2024Q3",
+      "variant": "silu",
+      "count": 4,
+      "total": 4,
+      "share": 1.0,
+      "model_ids": [
+       "jamba-1-5",
+       "llama-3-1",
+       "mistral-large-2",
+       "qwen-2-5"
+      ]
+     },
+     {
+      "period": "2024Q4",
+      "variant": "silu",
+      "count": 4,
+      "total": 4,
+      "share": 1.0,
+      "model_ids": [
+       "deepseek-v3",
+       "granite-3",
+       "olmo-2",
+       "phi-4"
+      ]
+     },
+     {
+      "period": "2025Q1",
+      "variant": "gelu_tanh",
+      "count": 1,
+      "total": 3,
+      "share": 0.3333,
+      "model_ids": [
+       "gemma-3"
+      ]
+     },
+     {
+      "period": "2025Q1",
+      "variant": "silu",
+      "count": 2,
+      "total": 3,
+      "share": 0.6667,
+      "model_ids": [
+       "command-a",
+       "minimax-01"
+      ]
+     },
+     {
+      "period": "2025Q2",
+      "variant": "gelu_tanh",
+      "count": 1,
+      "total": 6,
+      "share": 0.1667,
+      "model_ids": [
+       "gemma-3n"
+      ]
+     },
+     {
+      "period": "2025Q2",
+      "variant": "silu",
+      "count": 5,
+      "total": 6,
+      "share": 0.8333,
+      "model_ids": [
+       "ernie-4-5",
+       "falcon-h1",
+       "llama-4",
+       "minimax-m1",
+       "qwen-3"
+      ]
+     },
+     {
+      "period": "2025Q3",
+      "variant": "silu",
+      "count": 6,
+      "total": 8,
+      "share": 0.75,
+      "model_ids": [
+       "glm-4-5",
+       "kimi-k2",
+       "longcat-flash",
+       "qwen3-next",
+       "qwen3-vl",
+       "smollm3"
+      ]
+     },
+     {
+      "period": "2025Q3",
+      "variant": "swigluoai",
+      "count": 1,
+      "total": 8,
+      "share": 0.125,
+      "model_ids": [
+       "gpt-oss"
+      ]
+     },
+     {
+      "period": "2025Q3",
+      "variant": "unknown",
+      "count": 1,
+      "total": 8,
+      "share": 0.125,
+      "model_ids": [
+       "grok-2"
+      ]
+     },
+     {
+      "period": "2025Q4",
+      "variant": "relu2",
+      "count": 1,
+      "total": 7,
+      "share": 0.1429,
+      "model_ids": [
+       "nemotron-3"
+      ]
+     },
+     {
+      "period": "2025Q4",
+      "variant": "silu",
+      "count": 6,
+      "total": 7,
+      "share": 0.8571,
+      "model_ids": [
+       "deepseek-v3-2",
+       "granite-4",
+       "kimi-linear",
+       "mimo-v2-flash",
+       "minimax-m2",
+       "olmo-3"
+      ]
+     },
+     {
+      "period": "2026Q1",
+      "variant": "silu",
+      "count": 5,
+      "total": 5,
+      "share": 1.0,
+      "model_ids": [
+       "glm-5",
+       "kimi-k2-5",
+       "olmo-hybrid",
+       "qwen-3-5",
+       "step-3-5-flash"
+      ]
+     },
+     {
+      "period": "2026Q2",
+      "variant": "gelu_tanh",
+      "count": 1,
+      "total": 5,
+      "share": 0.2,
+      "model_ids": [
+       "gemma-4"
+      ]
+     },
+     {
+      "period": "2026Q2",
+      "variant": "silu",
+      "count": 3,
+      "total": 5,
+      "share": 0.6,
+      "model_ids": [
+       "command-a-plus",
+       "deepseek-v4",
+       "ling-2-6"
+      ]
+     },
+     {
+      "period": "2026Q2",
+      "variant": "swigluoai",
+      "count": 1,
+      "total": 5,
+      "share": 0.2,
+      "model_ids": [
+       "minimax-m3"
+      ]
+     },
+     {
+      "period": "2026Q3",
+      "variant": "silu",
+      "count": 3,
+      "total": 4,
+      "share": 0.75,
+      "model_ids": [
+       "hy3",
+       "mistral-large-4",
+       "qwen-3-8"
+      ]
+     },
+     {
+      "period": "2026Q3",
+      "variant": "situ",
+      "count": 1,
+      "total": 4,
+      "share": 0.25,
+      "model_ids": [
+       "kimi-k3"
+      ]
+     }
+    ]
+   },
+   "encoder": {
+    "year": [
+     {
+      "period": "2018",
+      "variant": "gelu",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "bert"
+      ]
+     },
+     {
+      "period": "2019",
+      "variant": "gelu",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "roberta"
+      ]
+     },
+     {
+      "period": "2021",
+      "variant": "gelu",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "deberta-v3"
+      ]
+     },
+     {
+      "period": "2024",
+      "variant": "gelu",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "modernbert"
+      ]
+     }
+    ],
+    "quarter": [
+     {
+      "period": "2018Q4",
+      "variant": "gelu",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "bert"
+      ]
+     },
+     {
+      "period": "2019Q3",
+      "variant": "gelu",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "roberta"
+      ]
+     },
+     {
+      "period": "2021Q4",
+      "variant": "gelu",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "deberta-v3"
+      ]
+     },
+     {
+      "period": "2024Q4",
+      "variant": "gelu",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "modernbert"
+      ]
+     }
+    ]
+   },
+   "encoder-decoder": {
+    "year": [
+     {
+      "period": "2019",
+      "variant": "gelu",
+      "count": 1,
+      "total": 2,
+      "share": 0.5,
+      "model_ids": [
+       "bart"
+      ]
+     },
+     {
+      "period": "2019",
+      "variant": "relu",
+      "count": 1,
+      "total": 2,
+      "share": 0.5,
+      "model_ids": [
+       "t5"
+      ]
+     },
+     {
+      "period": "2020",
+      "variant": "gelu_tanh",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "mt5"
+      ]
+     },
+     {
+      "period": "2021",
+      "variant": "relu",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "switch-transformer"
+      ]
+     }
+    ],
+    "quarter": [
+     {
+      "period": "2019Q4",
+      "variant": "gelu",
+      "count": 1,
+      "total": 2,
+      "share": 0.5,
+      "model_ids": [
+       "bart"
+      ]
+     },
+     {
+      "period": "2019Q4",
+      "variant": "relu",
+      "count": 1,
+      "total": 2,
+      "share": 0.5,
+      "model_ids": [
+       "t5"
+      ]
+     },
+     {
+      "period": "2020Q4",
+      "variant": "gelu_tanh",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "mt5"
+      ]
+     },
+     {
+      "period": "2021Q1",
+      "variant": "relu",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "switch-transformer"
+      ]
+     }
+    ]
+   }
+  },
+  "moe": {
+   "decoder": {
+    "year": [
+     {
+      "period": "2018",
+      "variant": "false",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-1"
+      ]
+     },
+     {
+      "period": "2019",
+      "variant": "false",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-2"
+      ]
+     },
+     {
+      "period": "2021",
+      "variant": "false",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-j"
+      ]
+     },
+     {
+      "period": "2022",
+      "variant": "false",
+      "count": 3,
+      "total": 3,
+      "share": 1.0,
+      "model_ids": [
+       "bloom",
+       "gpt-neox-20b",
+       "opt"
+      ]
+     },
+     {
+      "period": "2023",
+      "variant": "false",
+      "count": 9,
+      "total": 10,
+      "share": 0.9,
+      "model_ids": [
+       "deepseek-llm",
+       "falcon-40b",
+       "llama-2",
+       "mistral-7b",
+       "phi-1",
+       "phi-2",
+       "pythia",
+       "qwen-1",
+       "yi"
+      ]
+     },
+     {
+      "period": "2023",
+      "variant": "true",
+      "count": 1,
+      "total": 10,
+      "share": 0.1,
+      "model_ids": [
+       "mixtral-8x7b"
+      ]
+     },
+     {
+      "period": "2024",
+      "variant": "false",
+      "count": 15,
+      "total": 21,
+      "share": 0.7143,
+      "model_ids": [
+       "command-r",
+       "gemma-1",
+       "gemma-2",
+       "glm-4",
+       "granite-3",
+       "llama-3",
+       "llama-3-1",
+       "mistral-large-2",
+       "olmo-1",
+       "olmo-2",
+       "phi-3",
+       "phi-4",
+       "qwen-1-5",
+       "qwen-2",
+       "qwen-2-5"
+      ]
+     },
+     {
+      "period": "2024",
+      "variant": "true",
+      "count": 6,
+      "total": 21,
+      "share": 0.2857,
+      "model_ids": [
+       "deepseek-v2",
+       "deepseek-v3",
+       "deepseekmoe",
+       "jamba",
+       "jamba-1-5",
+       "mixtral-8x22b"
+      ]
+     },
+     {
+      "period": "2025",
+      "variant": "false",
+      "count": 6,
+      "total": 24,
+      "share": 0.25,
+      "model_ids": [
+       "command-a",
+       "falcon-h1",
+       "gemma-3",
+       "gemma-3n",
+       "olmo-3",
+       "smollm3"
+      ]
+     },
+     {
+      "period": "2025",
+      "variant": "true",
+      "count": 18,
+      "total": 24,
+      "share": 0.75,
+      "model_ids": [
+       "deepseek-v3-2",
+       "ernie-4-5",
+       "glm-4-5",
+       "gpt-oss",
+       "granite-4",
+       "grok-2",
+       "kimi-k2",
+       "kimi-linear",
+       "llama-4",
+       "longcat-flash",
+       "mimo-v2-flash",
+       "minimax-01",
+       "minimax-m1",
+       "minimax-m2",
+       "nemotron-3",
+       "qwen-3",
+       "qwen3-next",
+       "qwen3-vl"
+      ]
+     },
+     {
+      "period": "2026",
+      "variant": "false",
+      "count": 2,
+      "total": 14,
+      "share": 0.1429,
+      "model_ids": [
+       "gemma-4",
+       "olmo-hybrid"
+      ]
+     },
+     {
+      "period": "2026",
+      "variant": "true",
+      "count": 12,
+      "total": 14,
+      "share": 0.8571,
+      "model_ids": [
+       "command-a-plus",
+       "deepseek-v4",
+       "glm-5",
+       "hy3",
+       "kimi-k2-5",
+       "kimi-k3",
+       "ling-2-6",
+       "minimax-m3",
+       "mistral-large-4",
+       "qwen-3-5",
+       "qwen-3-8",
+       "step-3-5-flash"
+      ]
+     }
+    ],
+    "quarter": [
+     {
+      "period": "2018Q2",
+      "variant": "false",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-1"
+      ]
+     },
+     {
+      "period": "2019Q1",
+      "variant": "false",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-2"
+      ]
+     },
+     {
+      "period": "2021Q2",
+      "variant": "false",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-j"
+      ]
+     },
+     {
+      "period": "2022Q2",
+      "variant": "false",
+      "count": 2,
+      "total": 2,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-neox-20b",
+       "opt"
+      ]
+     },
+     {
+      "period": "2022Q3",
+      "variant": "false",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "bloom"
+      ]
+     },
+     {
+      "period": "2023Q2",
+      "variant": "false",
+      "count": 3,
+      "total": 3,
+      "share": 1.0,
+      "model_ids": [
+       "falcon-40b",
+       "phi-1",
+       "pythia"
+      ]
+     },
+     {
+      "period": "2023Q3",
+      "variant": "false",
+      "count": 3,
+      "total": 3,
+      "share": 1.0,
+      "model_ids": [
+       "llama-2",
+       "mistral-7b",
+       "qwen-1"
+      ]
+     },
+     {
+      "period": "2023Q4",
+      "variant": "false",
+      "count": 3,
+      "total": 4,
+      "share": 0.75,
+      "model_ids": [
+       "deepseek-llm",
+       "phi-2",
+       "yi"
+      ]
+     },
+     {
+      "period": "2023Q4",
+      "variant": "true",
+      "count": 1,
+      "total": 4,
+      "share": 0.25,
+      "model_ids": [
+       "mixtral-8x7b"
+      ]
+     },
+     {
+      "period": "2024Q1",
+      "variant": "false",
+      "count": 4,
+      "total": 6,
+      "share": 0.6667,
+      "model_ids": [
+       "command-r",
+       "gemma-1",
+       "olmo-1",
+       "qwen-1-5"
+      ]
+     },
+     {
+      "period": "2024Q1",
+      "variant": "true",
+      "count": 2,
+      "total": 6,
+      "share": 0.3333,
+      "model_ids": [
+       "deepseekmoe",
+       "jamba"
+      ]
+     },
+     {
+      "period": "2024Q2",
+      "variant": "false",
+      "count": 5,
+      "total": 7,
+      "share": 0.7143,
+      "model_ids": [
+       "gemma-2",
+       "glm-4",
+       "llama-3",
+       "phi-3",
+       "qwen-2"
+      ]
+     },
+     {
+      "period": "2024Q2",
+      "variant": "true",
+      "count": 2,
+      "total": 7,
+      "share": 0.2857,
+      "model_ids": [
+       "deepseek-v2",
+       "mixtral-8x22b"
+      ]
+     },
+     {
+      "period": "2024Q3",
+      "variant": "false",
+      "count": 3,
+      "total": 4,
+      "share": 0.75,
+      "model_ids": [
+       "llama-3-1",
+       "mistral-large-2",
+       "qwen-2-5"
+      ]
+     },
+     {
+      "period": "2024Q3",
+      "variant": "true",
+      "count": 1,
+      "total": 4,
+      "share": 0.25,
+      "model_ids": [
+       "jamba-1-5"
+      ]
+     },
+     {
+      "period": "2024Q4",
+      "variant": "false",
+      "count": 3,
+      "total": 4,
+      "share": 0.75,
+      "model_ids": [
+       "granite-3",
+       "olmo-2",
+       "phi-4"
+      ]
+     },
+     {
+      "period": "2024Q4",
+      "variant": "true",
+      "count": 1,
+      "total": 4,
+      "share": 0.25,
+      "model_ids": [
+       "deepseek-v3"
+      ]
+     },
+     {
+      "period": "2025Q1",
+      "variant": "false",
+      "count": 2,
+      "total": 3,
+      "share": 0.6667,
+      "model_ids": [
+       "command-a",
+       "gemma-3"
+      ]
+     },
+     {
+      "period": "2025Q1",
+      "variant": "true",
+      "count": 1,
+      "total": 3,
+      "share": 0.3333,
+      "model_ids": [
+       "minimax-01"
+      ]
+     },
+     {
+      "period": "2025Q2",
+      "variant": "false",
+      "count": 2,
+      "total": 6,
+      "share": 0.3333,
+      "model_ids": [
+       "falcon-h1",
+       "gemma-3n"
+      ]
+     },
+     {
+      "period": "2025Q2",
+      "variant": "true",
+      "count": 4,
+      "total": 6,
+      "share": 0.6667,
+      "model_ids": [
+       "ernie-4-5",
+       "llama-4",
+       "minimax-m1",
+       "qwen-3"
+      ]
+     },
+     {
+      "period": "2025Q3",
+      "variant": "false",
+      "count": 1,
+      "total": 8,
+      "share": 0.125,
+      "model_ids": [
+       "smollm3"
+      ]
+     },
+     {
+      "period": "2025Q3",
+      "variant": "true",
+      "count": 7,
+      "total": 8,
+      "share": 0.875,
+      "model_ids": [
+       "glm-4-5",
+       "gpt-oss",
+       "grok-2",
+       "kimi-k2",
+       "longcat-flash",
+       "qwen3-next",
+       "qwen3-vl"
+      ]
+     },
+     {
+      "period": "2025Q4",
+      "variant": "false",
+      "count": 1,
+      "total": 7,
+      "share": 0.1429,
+      "model_ids": [
+       "olmo-3"
+      ]
+     },
+     {
+      "period": "2025Q4",
+      "variant": "true",
+      "count": 6,
+      "total": 7,
+      "share": 0.8571,
+      "model_ids": [
+       "deepseek-v3-2",
+       "granite-4",
+       "kimi-linear",
+       "mimo-v2-flash",
+       "minimax-m2",
+       "nemotron-3"
+      ]
+     },
+     {
+      "period": "2026Q1",
+      "variant": "false",
+      "count": 1,
+      "total": 5,
+      "share": 0.2,
+      "model_ids": [
+       "olmo-hybrid"
+      ]
+     },
+     {
+      "period": "2026Q1",
+      "variant": "true",
+      "count": 4,
+      "total": 5,
+      "share": 0.8,
+      "model_ids": [
+       "glm-5",
+       "kimi-k2-5",
+       "qwen-3-5",
+       "step-3-5-flash"
+      ]
+     },
+     {
+      "period": "2026Q2",
+      "variant": "false",
+      "count": 1,
+      "total": 5,
+      "share": 0.2,
+      "model_ids": [
+       "gemma-4"
+      ]
+     },
+     {
+      "period": "2026Q2",
+      "variant": "true",
+      "count": 4,
+      "total": 5,
+      "share": 0.8,
+      "model_ids": [
+       "command-a-plus",
+       "deepseek-v4",
+       "ling-2-6",
+       "minimax-m3"
+      ]
+     },
+     {
+      "period": "2026Q3",
+      "variant": "true",
+      "count": 4,
+      "total": 4,
+      "share": 1.0,
+      "model_ids": [
+       "hy3",
+       "kimi-k3",
+       "mistral-large-4",
+       "qwen-3-8"
+      ]
+     }
+    ]
+   },
+   "encoder": {
+    "year": [
+     {
+      "period": "2018",
+      "variant": "false",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "bert"
+      ]
+     },
+     {
+      "period": "2019",
+      "variant": "false",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "roberta"
+      ]
+     },
+     {
+      "period": "2021",
+      "variant": "false",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "deberta-v3"
+      ]
+     },
+     {
+      "period": "2024",
+      "variant": "false",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "modernbert"
+      ]
+     }
+    ],
+    "quarter": [
+     {
+      "period": "2018Q4",
+      "variant": "false",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "bert"
+      ]
+     },
+     {
+      "period": "2019Q3",
+      "variant": "false",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "roberta"
+      ]
+     },
+     {
+      "period": "2021Q4",
+      "variant": "false",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "deberta-v3"
+      ]
+     },
+     {
+      "period": "2024Q4",
+      "variant": "false",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "modernbert"
+      ]
+     }
+    ]
+   },
+   "encoder-decoder": {
+    "year": [
+     {
+      "period": "2019",
+      "variant": "false",
+      "count": 2,
+      "total": 2,
+      "share": 1.0,
+      "model_ids": [
+       "bart",
+       "t5"
+      ]
+     },
+     {
+      "period": "2020",
+      "variant": "false",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "mt5"
+      ]
+     },
+     {
+      "period": "2021",
+      "variant": "true",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "switch-transformer"
+      ]
+     }
+    ],
+    "quarter": [
+     {
+      "period": "2019Q4",
+      "variant": "false",
+      "count": 2,
+      "total": 2,
+      "share": 1.0,
+      "model_ids": [
+       "bart",
+       "t5"
+      ]
+     },
+     {
+      "period": "2020Q4",
+      "variant": "false",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "mt5"
+      ]
+     },
+     {
+      "period": "2021Q1",
+      "variant": "true",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "switch-transformer"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "block": {
+  "layer_mix": {
+   "decoder": {
+    "year": [
+     {
+      "period": "2018",
+      "variant": "homogeneous",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-1"
+      ]
+     },
+     {
+      "period": "2019",
+      "variant": "homogeneous",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-2"
+      ]
+     },
+     {
+      "period": "2021",
+      "variant": "homogeneous",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-j"
+      ]
+     },
+     {
+      "period": "2022",
+      "variant": "homogeneous",
+      "count": 3,
+      "total": 3,
+      "share": 1.0,
+      "model_ids": [
+       "bloom",
+       "gpt-neox-20b",
+       "opt"
+      ]
+     },
+     {
+      "period": "2023",
+      "variant": "homogeneous",
+      "count": 10,
+      "total": 10,
+      "share": 1.0,
+      "model_ids": [
+       "deepseek-llm",
+       "falcon-40b",
+       "llama-2",
+       "mistral-7b",
+       "mixtral-8x7b",
+       "phi-1",
+       "phi-2",
+       "pythia",
+       "qwen-1",
+       "yi"
+      ]
+     },
+     {
+      "period": "2024",
+      "variant": "full",
+      "count": 3,
+      "total": 21,
+      "share": 0.1429,
+      "model_ids": [
+       "gemma-2",
+       "jamba",
+       "jamba-1-5"
+      ]
+     },
+     {
+      "period": "2024",
+      "variant": "homogeneous",
+      "count": 18,
+      "total": 21,
+      "share": 0.8571,
+      "model_ids": [
+       "command-r",
+       "deepseek-v2",
+       "deepseek-v3",
+       "deepseekmoe",
+       "gemma-1",
+       "glm-4",
+       "granite-3",
+       "llama-3",
+       "llama-3-1",
+       "mistral-large-2",
+       "mixtral-8x22b",
+       "olmo-1",
+       "olmo-2",
+       "phi-3",
+       "phi-4",
+       "qwen-1-5",
+       "qwen-2",
+       "qwen-2-5"
+      ]
+     },
+     {
+      "period": "2024",
+      "variant": "mamba",
+      "count": 2,
+      "total": 21,
+      "share": 0.0952,
+      "model_ids": [
+       "jamba",
+       "jamba-1-5"
+      ]
+     },
+     {
+      "period": "2024",
+      "variant": "sliding",
+      "count": 1,
+      "total": 21,
+      "share": 0.0476,
+      "model_ids": [
+       "gemma-2"
+      ]
+     },
+     {
+      "period": "2025",
+      "variant": "chunked",
+      "count": 1,
+      "total": 24,
+      "share": 0.0417,
+      "model_ids": [
+       "llama-4"
+      ]
+     },
+     {
+      "period": "2025",
+      "variant": "ffn_only",
+      "count": 1,
+      "total": 24,
+      "share": 0.0417,
+      "model_ids": [
+       "nemotron-3"
+      ]
+     },
+     {
+      "period": "2025",
+      "variant": "full",
+      "count": 14,
+      "total": 24,
+      "share": 0.5833,
+      "model_ids": [
+       "command-a",
+       "falcon-h1",
+       "gemma-3",
+       "gemma-3n",
+       "gpt-oss",
+       "granite-4",
+       "kimi-linear",
+       "llama-4",
+       "mimo-v2-flash",
+       "minimax-01",
+       "minimax-m1",
+       "nemotron-3",
+       "olmo-3",
+       "qwen3-next"
+      ]
+     },
+     {
+      "period": "2025",
+      "variant": "gated_deltanet",
+      "count": 1,
+      "total": 24,
+      "share": 0.0417,
+      "model_ids": [
+       "qwen3-next"
+      ]
+     },
+     {
+      "period": "2025",
+      "variant": "homogeneous",
+      "count": 10,
+      "total": 24,
+      "share": 0.4167,
+      "model_ids": [
+       "deepseek-v3-2",
+       "ernie-4-5",
+       "glm-4-5",
+       "grok-2",
+       "kimi-k2",
+       "longcat-flash",
+       "minimax-m2",
+       "qwen-3",
+       "qwen3-vl",
+       "smollm3"
+      ]
+     },
+     {
+      "period": "2025",
+      "variant": "kda",
+      "count": 1,
+      "total": 24,
+      "share": 0.0417,
+      "model_ids": [
+       "kimi-linear"
+      ]
+     },
+     {
+      "period": "2025",
+      "variant": "lightning",
+      "count": 2,
+      "total": 24,
+      "share": 0.0833,
+      "model_ids": [
+       "minimax-01",
+       "minimax-m1"
+      ]
+     },
+     {
+      "period": "2025",
+      "variant": "mamba2",
+      "count": 3,
+      "total": 24,
+      "share": 0.125,
+      "model_ids": [
+       "falcon-h1",
+       "granite-4",
+       "nemotron-3"
+      ]
+     },
+     {
+      "period": "2025",
+      "variant": "sliding",
+      "count": 6,
+      "total": 24,
+      "share": 0.25,
+      "model_ids": [
+       "command-a",
+       "gemma-3",
+       "gemma-3n",
+       "gpt-oss",
+       "mimo-v2-flash",
+       "olmo-3"
+      ]
+     },
+     {
+      "period": "2026",
+      "variant": "block_sparse",
+      "count": 1,
+      "total": 14,
+      "share": 0.0714,
+      "model_ids": [
+       "minimax-m3"
+      ]
+     },
+     {
+      "period": "2026",
+      "variant": "compressed_sparse",
+      "count": 1,
+      "total": 14,
+      "share": 0.0714,
+      "model_ids": [
+       "deepseek-v4"
+      ]
+     },
+     {
+      "period": "2026",
+      "variant": "full",
+      "count": 9,
+      "total": 14,
+      "share": 0.6429,
+      "model_ids": [
+       "command-a-plus",
+       "gemma-4",
+       "kimi-k3",
+       "ling-2-6",
+       "minimax-m3",
+       "olmo-hybrid",
+       "qwen-3-5",
+       "qwen-3-8",
+       "step-3-5-flash"
+      ]
+     },
+     {
+      "period": "2026",
+      "variant": "gated_deltanet",
+      "count": 3,
+      "total": 14,
+      "share": 0.2143,
+      "model_ids": [
+       "olmo-hybrid",
+       "qwen-3-5",
+       "qwen-3-8"
+      ]
+     },
+     {
+      "period": "2026",
+      "variant": "heavily_compressed",
+      "count": 1,
+      "total": 14,
+      "share": 0.0714,
+      "model_ids": [
+       "deepseek-v4"
+      ]
+     },
+     {
+      "period": "2026",
+      "variant": "homogeneous",
+      "count": 4,
+      "total": 14,
+      "share": 0.2857,
+      "model_ids": [
+       "glm-5",
+       "hy3",
+       "kimi-k2-5",
+       "mistral-large-4"
+      ]
+     },
+     {
+      "period": "2026",
+      "variant": "kda",
+      "count": 1,
+      "total": 14,
+      "share": 0.0714,
+      "model_ids": [
+       "kimi-k3"
+      ]
+     },
+     {
+      "period": "2026",
+      "variant": "linear",
+      "count": 1,
+      "total": 14,
+      "share": 0.0714,
+      "model_ids": [
+       "ling-2-6"
+      ]
+     },
+     {
+      "period": "2026",
+      "variant": "sliding",
+      "count": 3,
+      "total": 14,
+      "share": 0.2143,
+      "model_ids": [
+       "command-a-plus",
+       "gemma-4",
+       "step-3-5-flash"
+      ]
+     }
+    ],
+    "quarter": [
+     {
+      "period": "2018Q2",
+      "variant": "homogeneous",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-1"
+      ]
+     },
+     {
+      "period": "2019Q1",
+      "variant": "homogeneous",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-2"
+      ]
+     },
+     {
+      "period": "2021Q2",
+      "variant": "homogeneous",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-j"
+      ]
+     },
+     {
+      "period": "2022Q2",
+      "variant": "homogeneous",
+      "count": 2,
+      "total": 2,
+      "share": 1.0,
+      "model_ids": [
+       "gpt-neox-20b",
+       "opt"
+      ]
+     },
+     {
+      "period": "2022Q3",
+      "variant": "homogeneous",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "bloom"
+      ]
+     },
+     {
+      "period": "2023Q2",
+      "variant": "homogeneous",
+      "count": 3,
+      "total": 3,
+      "share": 1.0,
+      "model_ids": [
+       "falcon-40b",
+       "phi-1",
+       "pythia"
+      ]
+     },
+     {
+      "period": "2023Q3",
+      "variant": "homogeneous",
+      "count": 3,
+      "total": 3,
+      "share": 1.0,
+      "model_ids": [
+       "llama-2",
+       "mistral-7b",
+       "qwen-1"
+      ]
+     },
+     {
+      "period": "2023Q4",
+      "variant": "homogeneous",
+      "count": 4,
+      "total": 4,
+      "share": 1.0,
+      "model_ids": [
+       "deepseek-llm",
+       "mixtral-8x7b",
+       "phi-2",
+       "yi"
+      ]
+     },
+     {
+      "period": "2024Q1",
+      "variant": "full",
+      "count": 1,
+      "total": 6,
+      "share": 0.1667,
+      "model_ids": [
+       "jamba"
+      ]
+     },
+     {
+      "period": "2024Q1",
+      "variant": "homogeneous",
+      "count": 5,
+      "total": 6,
+      "share": 0.8333,
+      "model_ids": [
+       "command-r",
+       "deepseekmoe",
+       "gemma-1",
+       "olmo-1",
+       "qwen-1-5"
+      ]
+     },
+     {
+      "period": "2024Q1",
+      "variant": "mamba",
+      "count": 1,
+      "total": 6,
+      "share": 0.1667,
+      "model_ids": [
+       "jamba"
+      ]
+     },
+     {
+      "period": "2024Q2",
+      "variant": "full",
+      "count": 1,
+      "total": 7,
+      "share": 0.1429,
+      "model_ids": [
+       "gemma-2"
+      ]
+     },
+     {
+      "period": "2024Q2",
+      "variant": "homogeneous",
+      "count": 6,
+      "total": 7,
+      "share": 0.8571,
+      "model_ids": [
+       "deepseek-v2",
+       "glm-4",
+       "llama-3",
+       "mixtral-8x22b",
+       "phi-3",
+       "qwen-2"
+      ]
+     },
+     {
+      "period": "2024Q2",
+      "variant": "sliding",
+      "count": 1,
+      "total": 7,
+      "share": 0.1429,
+      "model_ids": [
+       "gemma-2"
+      ]
+     },
+     {
+      "period": "2024Q3",
+      "variant": "full",
+      "count": 1,
+      "total": 4,
+      "share": 0.25,
+      "model_ids": [
+       "jamba-1-5"
+      ]
+     },
+     {
+      "period": "2024Q3",
+      "variant": "homogeneous",
+      "count": 3,
+      "total": 4,
+      "share": 0.75,
+      "model_ids": [
+       "llama-3-1",
+       "mistral-large-2",
+       "qwen-2-5"
+      ]
+     },
+     {
+      "period": "2024Q3",
+      "variant": "mamba",
+      "count": 1,
+      "total": 4,
+      "share": 0.25,
+      "model_ids": [
+       "jamba-1-5"
+      ]
+     },
+     {
+      "period": "2024Q4",
+      "variant": "homogeneous",
+      "count": 4,
+      "total": 4,
+      "share": 1.0,
+      "model_ids": [
+       "deepseek-v3",
+       "granite-3",
+       "olmo-2",
+       "phi-4"
+      ]
+     },
+     {
+      "period": "2025Q1",
+      "variant": "full",
+      "count": 3,
+      "total": 3,
+      "share": 1.0,
+      "model_ids": [
+       "command-a",
+       "gemma-3",
+       "minimax-01"
+      ]
+     },
+     {
+      "period": "2025Q1",
+      "variant": "lightning",
+      "count": 1,
+      "total": 3,
+      "share": 0.3333,
+      "model_ids": [
+       "minimax-01"
+      ]
+     },
+     {
+      "period": "2025Q1",
+      "variant": "sliding",
+      "count": 2,
+      "total": 3,
+      "share": 0.6667,
+      "model_ids": [
+       "command-a",
+       "gemma-3"
+      ]
+     },
+     {
+      "period": "2025Q2",
+      "variant": "chunked",
+      "count": 1,
+      "total": 6,
+      "share": 0.1667,
+      "model_ids": [
+       "llama-4"
+      ]
+     },
+     {
+      "period": "2025Q2",
+      "variant": "full",
+      "count": 4,
+      "total": 6,
+      "share": 0.6667,
+      "model_ids": [
+       "falcon-h1",
+       "gemma-3n",
+       "llama-4",
+       "minimax-m1"
+      ]
+     },
+     {
+      "period": "2025Q2",
+      "variant": "homogeneous",
+      "count": 2,
+      "total": 6,
+      "share": 0.3333,
+      "model_ids": [
+       "ernie-4-5",
+       "qwen-3"
+      ]
+     },
+     {
+      "period": "2025Q2",
+      "variant": "lightning",
+      "count": 1,
+      "total": 6,
+      "share": 0.1667,
+      "model_ids": [
+       "minimax-m1"
+      ]
+     },
+     {
+      "period": "2025Q2",
+      "variant": "mamba2",
+      "count": 1,
+      "total": 6,
+      "share": 0.1667,
+      "model_ids": [
+       "falcon-h1"
+      ]
+     },
+     {
+      "period": "2025Q2",
+      "variant": "sliding",
+      "count": 1,
+      "total": 6,
+      "share": 0.1667,
+      "model_ids": [
+       "gemma-3n"
+      ]
+     },
+     {
+      "period": "2025Q3",
+      "variant": "full",
+      "count": 2,
+      "total": 8,
+      "share": 0.25,
+      "model_ids": [
+       "gpt-oss",
+       "qwen3-next"
+      ]
+     },
+     {
+      "period": "2025Q3",
+      "variant": "gated_deltanet",
+      "count": 1,
+      "total": 8,
+      "share": 0.125,
+      "model_ids": [
+       "qwen3-next"
+      ]
+     },
+     {
+      "period": "2025Q3",
+      "variant": "homogeneous",
+      "count": 6,
+      "total": 8,
+      "share": 0.75,
+      "model_ids": [
+       "glm-4-5",
+       "grok-2",
+       "kimi-k2",
+       "longcat-flash",
+       "qwen3-vl",
+       "smollm3"
+      ]
+     },
+     {
+      "period": "2025Q3",
+      "variant": "sliding",
+      "count": 1,
+      "total": 8,
+      "share": 0.125,
+      "model_ids": [
+       "gpt-oss"
+      ]
+     },
+     {
+      "period": "2025Q4",
+      "variant": "ffn_only",
+      "count": 1,
+      "total": 7,
+      "share": 0.1429,
+      "model_ids": [
+       "nemotron-3"
+      ]
+     },
+     {
+      "period": "2025Q4",
+      "variant": "full",
+      "count": 5,
+      "total": 7,
+      "share": 0.7143,
+      "model_ids": [
+       "granite-4",
+       "kimi-linear",
+       "mimo-v2-flash",
+       "nemotron-3",
+       "olmo-3"
+      ]
+     },
+     {
+      "period": "2025Q4",
+      "variant": "homogeneous",
+      "count": 2,
+      "total": 7,
+      "share": 0.2857,
+      "model_ids": [
+       "deepseek-v3-2",
+       "minimax-m2"
+      ]
+     },
+     {
+      "period": "2025Q4",
+      "variant": "kda",
+      "count": 1,
+      "total": 7,
+      "share": 0.1429,
+      "model_ids": [
+       "kimi-linear"
+      ]
+     },
+     {
+      "period": "2025Q4",
+      "variant": "mamba2",
+      "count": 2,
+      "total": 7,
+      "share": 0.2857,
+      "model_ids": [
+       "granite-4",
+       "nemotron-3"
+      ]
+     },
+     {
+      "period": "2025Q4",
+      "variant": "sliding",
+      "count": 2,
+      "total": 7,
+      "share": 0.2857,
+      "model_ids": [
+       "mimo-v2-flash",
+       "olmo-3"
+      ]
+     },
+     {
+      "period": "2026Q1",
+      "variant": "full",
+      "count": 3,
+      "total": 5,
+      "share": 0.6,
+      "model_ids": [
+       "olmo-hybrid",
+       "qwen-3-5",
+       "step-3-5-flash"
+      ]
+     },
+     {
+      "period": "2026Q1",
+      "variant": "gated_deltanet",
+      "count": 2,
+      "total": 5,
+      "share": 0.4,
+      "model_ids": [
+       "olmo-hybrid",
+       "qwen-3-5"
+      ]
+     },
+     {
+      "period": "2026Q1",
+      "variant": "homogeneous",
+      "count": 2,
+      "total": 5,
+      "share": 0.4,
+      "model_ids": [
+       "glm-5",
+       "kimi-k2-5"
+      ]
+     },
+     {
+      "period": "2026Q1",
+      "variant": "sliding",
+      "count": 1,
+      "total": 5,
+      "share": 0.2,
+      "model_ids": [
+       "step-3-5-flash"
+      ]
+     },
+     {
+      "period": "2026Q2",
+      "variant": "block_sparse",
+      "count": 1,
+      "total": 5,
+      "share": 0.2,
+      "model_ids": [
+       "minimax-m3"
+      ]
+     },
+     {
+      "period": "2026Q2",
+      "variant": "compressed_sparse",
+      "count": 1,
+      "total": 5,
+      "share": 0.2,
+      "model_ids": [
+       "deepseek-v4"
+      ]
+     },
+     {
+      "period": "2026Q2",
+      "variant": "full",
+      "count": 4,
+      "total": 5,
+      "share": 0.8,
+      "model_ids": [
+       "command-a-plus",
+       "gemma-4",
+       "ling-2-6",
+       "minimax-m3"
+      ]
+     },
+     {
+      "period": "2026Q2",
+      "variant": "heavily_compressed",
+      "count": 1,
+      "total": 5,
+      "share": 0.2,
+      "model_ids": [
+       "deepseek-v4"
+      ]
+     },
+     {
+      "period": "2026Q2",
+      "variant": "linear",
+      "count": 1,
+      "total": 5,
+      "share": 0.2,
+      "model_ids": [
+       "ling-2-6"
+      ]
+     },
+     {
+      "period": "2026Q2",
+      "variant": "sliding",
+      "count": 2,
+      "total": 5,
+      "share": 0.4,
+      "model_ids": [
+       "command-a-plus",
+       "gemma-4"
+      ]
+     },
+     {
+      "period": "2026Q3",
+      "variant": "full",
+      "count": 2,
+      "total": 4,
+      "share": 0.5,
+      "model_ids": [
+       "kimi-k3",
+       "qwen-3-8"
+      ]
+     },
+     {
+      "period": "2026Q3",
+      "variant": "gated_deltanet",
+      "count": 1,
+      "total": 4,
+      "share": 0.25,
+      "model_ids": [
+       "qwen-3-8"
+      ]
+     },
+     {
+      "period": "2026Q3",
+      "variant": "homogeneous",
+      "count": 2,
+      "total": 4,
+      "share": 0.5,
+      "model_ids": [
+       "hy3",
+       "mistral-large-4"
+      ]
+     },
+     {
+      "period": "2026Q3",
+      "variant": "kda",
+      "count": 1,
+      "total": 4,
+      "share": 0.25,
+      "model_ids": [
+       "kimi-k3"
+      ]
+     }
+    ]
+   },
+   "encoder": {
+    "year": [
+     {
+      "period": "2018",
+      "variant": "homogeneous",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "bert"
+      ]
+     },
+     {
+      "period": "2019",
+      "variant": "homogeneous",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "roberta"
+      ]
+     },
+     {
+      "period": "2021",
+      "variant": "homogeneous",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "deberta-v3"
+      ]
+     },
+     {
+      "period": "2024",
+      "variant": "full",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "modernbert"
+      ]
+     },
+     {
+      "period": "2024",
+      "variant": "sliding",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "modernbert"
+      ]
+     }
+    ],
+    "quarter": [
+     {
+      "period": "2018Q4",
+      "variant": "homogeneous",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "bert"
+      ]
+     },
+     {
+      "period": "2019Q3",
+      "variant": "homogeneous",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "roberta"
+      ]
+     },
+     {
+      "period": "2021Q4",
+      "variant": "homogeneous",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "deberta-v3"
+      ]
+     },
+     {
+      "period": "2024Q4",
+      "variant": "full",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "modernbert"
+      ]
+     },
+     {
+      "period": "2024Q4",
+      "variant": "sliding",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "modernbert"
+      ]
+     }
+    ]
+   },
+   "encoder-decoder": {
+    "year": [
+     {
+      "period": "2019",
+      "variant": "homogeneous",
+      "count": 2,
+      "total": 2,
+      "share": 1.0,
+      "model_ids": [
+       "bart",
+       "t5"
+      ]
+     },
+     {
+      "period": "2020",
+      "variant": "homogeneous",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "mt5"
+      ]
+     },
+     {
+      "period": "2021",
+      "variant": "homogeneous",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "switch-transformer"
+      ]
+     }
+    ],
+    "quarter": [
+     {
+      "period": "2019Q4",
+      "variant": "homogeneous",
+      "count": 2,
+      "total": 2,
+      "share": 1.0,
+      "model_ids": [
+       "bart",
+       "t5"
+      ]
+     },
+     {
+      "period": "2020Q4",
+      "variant": "homogeneous",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "mt5"
+      ]
+     },
+     {
+      "period": "2021Q1",
+      "variant": "homogeneous",
+      "count": 1,
+      "total": 1,
+      "share": 1.0,
+      "model_ids": [
+       "switch-transformer"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

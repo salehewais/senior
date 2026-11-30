@@ -1,0 +1,703 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Closed models · Since Attention</title>
+<meta name="description" content="Sourced claims about closed Transformer models, with dates and confidence levels.">
+<script>(function(){var d=document.documentElement;try{var m=localStorage.getItem('te-mode');if(m)d.dataset.mode=m;}catch(e){}})();</script>
+<link rel="preload" href="fonts/cmunrm.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="fonts/stix-two-text-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" src="assets/closed-CQnuN9fU.js"></script>
+  <link rel="modulepreload" href="assets/shell-Cv16GUQ4.js">
+  <link rel="stylesheet" href="assets/shell-T4o0LNhP.css">
+</head>
+<body>
+<header class="nav container">
+  <a class="wordmark" href="index.html" aria-label="Since Attention, home">since<span class="wordmark-sep">/</span>attention</a>
+  <nav aria-label="Site">
+    <a href="lane.html">Parts</a>
+    <a href="model.html">Models</a>
+    <a href="closed.html" aria-current="page">Closed models</a>
+    <a href="trends.html">Trends</a>
+    <a href="data.html">Data</a>
+    <button type="button" class="mode" id="mode" aria-pressed="false" hidden>Blackboard</button>
+  </nav>
+</header>
+
+<main id="top" class="page container">
+  <h1>Closed models</h1>
+  <p class="lead">Reported, not measured: these claims never enter the adoption charts.</p>
+  <div class="reported-models">
+    <section class="reported-model" id="chinchilla">
+  <h2 id="chinchilla-name">Chinchilla</h2>
+  <p class="reported-model-meta">DeepMind, 2022-03</p>
+  <table class="claim-table" aria-labelledby="chinchilla-name">
+    <thead><tr><th scope="col">Field</th><th scope="col">Reported value</th><th scope="col">Date</th><th scope="col">Source</th></tr></thead>
+    <tbody><tr data-confidence="confirmed">
+    <th scope="row">attention</th>
+    <td>MHA <span class="claim-confidence">confirmed</span></td>
+    <td><span class="num">2022-03</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://arxiv.org/abs/2203.15556">arXiv:2203.15556</a>
+      <span class="claim-source-meta">vendor report</span>
+    </td>
+  </tr>
+<tr data-confidence="confirmed">
+    <th scope="row">norm</th>
+    <td>rmsnorm <span class="claim-confidence">confirmed</span></td>
+    <td><span class="num">2022-03</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://arxiv.org/abs/2203.15556">arXiv:2203.15556</a>
+      <span class="claim-source-meta">vendor report</span>
+    </td>
+  </tr>
+<tr data-confidence="confirmed">
+    <th scope="row">norm_<wbr>position</th>
+    <td>pre <span class="claim-confidence">confirmed</span></td>
+    <td><span class="num">2022-03</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://arxiv.org/abs/2203.15556">arXiv:2203.15556</a>
+      <span class="claim-source-meta">vendor report</span>
+    </td>
+  </tr>
+<tr data-confidence="confirmed">
+    <th scope="row">positional</th>
+    <td>relative (Transformer-XL) <span class="claim-confidence">confirmed</span></td>
+    <td><span class="num">2022-03</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://arxiv.org/abs/2203.15556">arXiv:2203.15556</a>
+      <span class="claim-source-meta">vendor report</span>
+    </td>
+  </tr>
+<tr data-confidence="speculative">
+    <th scope="row">activation</th>
+    <td>gelu <span class="claim-confidence">speculative</span></td>
+    <td><span class="num">2022-03</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://arxiv.org/abs/2112.11446">arXiv:2112.11446</a>
+      <span class="claim-source-meta">vendor report</span>
+    </td>
+  </tr>
+<tr data-confidence="confirmed">
+    <th scope="row">context</th>
+    <td>2048 <span class="claim-confidence">confirmed</span></td>
+    <td><span class="num">2022-03</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://arxiv.org/abs/2203.15556">arXiv:2203.15556</a>
+      <span class="claim-source-meta">vendor report</span>
+    </td>
+  </tr>
+<tr data-confidence="confirmed">
+    <th scope="row">vocab</th>
+    <td>32000 <span class="claim-confidence">confirmed</span></td>
+    <td><span class="num">2022-03</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://arxiv.org/abs/2203.15556">arXiv:2203.15556</a>
+      <span class="claim-source-meta">vendor report</span>
+    </td>
+  </tr></tbody>
+  </table>
+</section>
+<section class="reported-model" id="claude-2">
+  <h2 id="claude-2-name">Claude 2</h2>
+  <p class="reported-model-meta">Anthropic, 2023-07</p>
+  <table class="claim-table" aria-labelledby="claude-2-name">
+    <thead><tr><th scope="col">Field</th><th scope="col">Reported value</th><th scope="col">Date</th><th scope="col">Source</th></tr></thead>
+    <tbody><tr data-confidence="confirmed">
+    <th scope="row">context</th>
+    <td>100000 <span class="claim-confidence">confirmed</span></td>
+    <td><span class="num">2023-07</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://www.anthropic.com/news/claude-2">anthropic.com/news/claude-2</a>
+      <span class="claim-source-meta">vendor blog</span>
+    </td>
+  </tr>
+<tr data-confidence="strongly-reported">
+    <th scope="row">arch_<wbr>family</th>
+    <td>decoder <span class="claim-confidence">strongly reported</span></td>
+    <td><span class="num">2023-07</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://www-cdn.anthropic.com/bd2a28d2535bfb0494cc8e2a3bf135d2e7523226/Model-Card-Claude-2.pdf">www-cdn.anthropic.com/…/Model-Card-Claude-2.pdf</a>
+      <span class="claim-source-meta">model card</span>
+    </td>
+  </tr></tbody>
+  </table>
+</section>
+<section class="reported-model" id="claude-3">
+  <h2 id="claude-3-name">Claude 3</h2>
+  <p class="reported-model-meta">Anthropic, 2024-03</p>
+  <table class="claim-table" aria-labelledby="claude-3-name">
+    <thead><tr><th scope="col">Field</th><th scope="col">Reported value</th><th scope="col">Date</th><th scope="col">Source</th></tr></thead>
+    <tbody><tr data-confidence="confirmed">
+    <th scope="row">context</th>
+    <td>200000 <span class="claim-confidence">confirmed</span></td>
+    <td><span class="num">2024-03</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://www.anthropic.com/news/claude-3-family">anthropic.com/news/claude-3-family</a>
+      <span class="claim-source-meta">vendor blog</span>
+    </td>
+  </tr>
+<tr data-confidence="confirmed">
+    <th scope="row">modality</th>
+    <td>text+image input <span class="claim-confidence">confirmed</span></td>
+    <td><span class="num">2024-03</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://www.anthropic.com/news/claude-3-family">anthropic.com/news/claude-3-family</a>
+      <span class="claim-source-meta">vendor blog</span>
+    </td>
+  </tr></tbody>
+  </table>
+</section>
+<section class="reported-model" id="claude-4">
+  <h2 id="claude-4-name">Claude 4</h2>
+  <p class="reported-model-meta">Anthropic, 2025-05</p>
+  <table class="claim-table" aria-labelledby="claude-4-name">
+    <thead><tr><th scope="col">Field</th><th scope="col">Reported value</th><th scope="col">Date</th><th scope="col">Source</th></tr></thead>
+    <tbody><tr data-confidence="confirmed">
+    <th scope="row">context</th>
+    <td>200000 <span class="claim-confidence">confirmed</span></td>
+    <td><span class="num">2025-05</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://www.anthropic.com/news/claude-4">anthropic.com/news/claude-4</a>
+      <span class="claim-source-meta">vendor blog</span>
+    </td>
+  </tr>
+<tr data-confidence="confirmed">
+    <th scope="row">reasoning</th>
+    <td>hybrid (extended thinking toggle) <span class="claim-confidence">confirmed</span></td>
+    <td><span class="num">2025-05</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://www.anthropic.com/news/claude-4">anthropic.com/news/claude-4</a>
+      <span class="claim-source-meta">vendor blog</span>
+    </td>
+  </tr></tbody>
+  </table>
+</section>
+<section class="reported-model" id="gemini-1">
+  <h2 id="gemini-1-name">Gemini 1.0</h2>
+  <p class="reported-model-meta">Google DeepMind, 2023-12</p>
+  <table class="claim-table" aria-labelledby="gemini-1-name">
+    <thead><tr><th scope="col">Field</th><th scope="col">Reported value</th><th scope="col">Date</th><th scope="col">Source</th></tr></thead>
+    <tbody><tr data-confidence="confirmed">
+    <th scope="row">attention</th>
+    <td>MQA <span class="claim-confidence">confirmed</span></td>
+    <td><span class="num">2023-12</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://arxiv.org/abs/2312.11805">arXiv:2312.11805</a>
+      <span class="claim-source-meta">vendor report</span>
+    </td>
+  </tr>
+<tr data-confidence="confirmed">
+    <th scope="row">context</th>
+    <td>32768 <span class="claim-confidence">confirmed</span></td>
+    <td><span class="num">2023-12</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://arxiv.org/abs/2312.11805">arXiv:2312.11805</a>
+      <span class="claim-source-meta">vendor report</span>
+    </td>
+  </tr>
+<tr data-confidence="confirmed">
+    <th scope="row">modality</th>
+    <td>native multimodal (interleaved text, image, audio, video) <span class="claim-confidence">confirmed</span></td>
+    <td><span class="num">2023-12</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://arxiv.org/abs/2312.11805">arXiv:2312.11805</a>
+      <span class="claim-source-meta">vendor report</span>
+    </td>
+  </tr></tbody>
+  </table>
+</section>
+<section class="reported-model" id="gemini-1-5">
+  <h2 id="gemini-1-5-name">Gemini 1.5</h2>
+  <p class="reported-model-meta">Google DeepMind, 2024-02</p>
+  <table class="claim-table" aria-labelledby="gemini-1-5-name">
+    <thead><tr><th scope="col">Field</th><th scope="col">Reported value</th><th scope="col">Date</th><th scope="col">Source</th></tr></thead>
+    <tbody><tr data-confidence="confirmed">
+    <th scope="row">moe_<wbr>experts</th>
+    <td>sparse MoE (count undisclosed) <span class="claim-confidence">confirmed</span></td>
+    <td><span class="num">2024-02</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://arxiv.org/abs/2403.05530">arXiv:2403.05530</a>
+      <span class="claim-source-meta">vendor report</span>
+    </td>
+  </tr>
+<tr data-confidence="confirmed">
+    <th scope="row">context</th>
+    <td>1000000 <span class="claim-confidence">confirmed</span></td>
+    <td><span class="num">2024-02</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://arxiv.org/abs/2403.05530">arXiv:2403.05530</a>
+      <span class="claim-source-meta">vendor report</span>
+    </td>
+  </tr></tbody>
+  </table>
+</section>
+<section class="reported-model" id="gemini-2-5">
+  <h2 id="gemini-2-5-name">Gemini 2.5</h2>
+  <p class="reported-model-meta">Google DeepMind, 2025-03</p>
+  <table class="claim-table" aria-labelledby="gemini-2-5-name">
+    <thead><tr><th scope="col">Field</th><th scope="col">Reported value</th><th scope="col">Date</th><th scope="col">Source</th></tr></thead>
+    <tbody><tr data-confidence="confirmed">
+    <th scope="row">moe_<wbr>experts</th>
+    <td>sparse MoE (count undisclosed) <span class="claim-confidence">confirmed</span></td>
+    <td><span class="num">2025-03</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://arxiv.org/abs/2507.06261">arXiv:2507.06261</a>
+      <span class="claim-source-meta">vendor report</span>
+    </td>
+  </tr>
+<tr data-confidence="confirmed">
+    <th scope="row">context</th>
+    <td>1000000 <span class="claim-confidence">confirmed</span></td>
+    <td><span class="num">2025-03</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://arxiv.org/abs/2507.06261">arXiv:2507.06261</a>
+      <span class="claim-source-meta">vendor report</span>
+    </td>
+  </tr>
+<tr data-confidence="confirmed">
+    <th scope="row">reasoning</th>
+    <td>thinking model with thinking budget <span class="claim-confidence">confirmed</span></td>
+    <td><span class="num">2025-03</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://arxiv.org/abs/2507.06261">arXiv:2507.06261</a>
+      <span class="claim-source-meta">vendor report</span>
+    </td>
+  </tr></tbody>
+  </table>
+</section>
+<section class="reported-model" id="gemini-3">
+  <h2 id="gemini-3-name">Gemini 3</h2>
+  <p class="reported-model-meta">Google DeepMind, 2025-11</p>
+  <table class="claim-table" aria-labelledby="gemini-3-name">
+    <thead><tr><th scope="col">Field</th><th scope="col">Reported value</th><th scope="col">Date</th><th scope="col">Source</th></tr></thead>
+    <tbody><tr data-confidence="confirmed">
+    <th scope="row">moe_<wbr>experts</th>
+    <td>sparse MoE (count undisclosed) <span class="claim-confidence">confirmed</span></td>
+    <td><span class="num">2025-11</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-3-Pro-Model-Card.pdf">storage.googleapis.com/…/Gemini-3-Pro-Model-Card.pdf</a>
+      <span class="claim-source-meta">model card</span>
+    </td>
+  </tr>
+<tr data-confidence="confirmed">
+    <th scope="row">context</th>
+    <td>1000000 <span class="claim-confidence">confirmed</span></td>
+    <td><span class="num">2025-11</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-3-Pro-Model-Card.pdf">storage.googleapis.com/…/Gemini-3-Pro-Model-Card.pdf</a>
+      <span class="claim-source-meta">model card</span>
+    </td>
+  </tr>
+<tr data-confidence="confirmed">
+    <th scope="row">modality</th>
+    <td>native multimodal text/vision/audio input, 64K output <span class="claim-confidence">confirmed</span></td>
+    <td><span class="num">2025-11</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-3-Pro-Model-Card.pdf">storage.googleapis.com/…/Gemini-3-Pro-Model-Card.pdf</a>
+      <span class="claim-source-meta">model card</span>
+    </td>
+  </tr></tbody>
+  </table>
+</section>
+<section class="reported-model" id="gopher">
+  <h2 id="gopher-name">Gopher</h2>
+  <p class="reported-model-meta">DeepMind, 2021-12</p>
+  <table class="claim-table" aria-labelledby="gopher-name">
+    <thead><tr><th scope="col">Field</th><th scope="col">Reported value</th><th scope="col">Date</th><th scope="col">Source</th></tr></thead>
+    <tbody><tr data-confidence="confirmed">
+    <th scope="row">norm</th>
+    <td>rmsnorm <span class="claim-confidence">confirmed</span></td>
+    <td><span class="num">2021-12</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://arxiv.org/abs/2112.11446">arXiv:2112.11446</a>
+      <span class="claim-source-meta">vendor report</span>
+    </td>
+  </tr>
+<tr data-confidence="confirmed">
+    <th scope="row">positional</th>
+    <td>relative (Transformer-XL) <span class="claim-confidence">confirmed</span></td>
+    <td><span class="num">2021-12</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://arxiv.org/abs/2112.11446">arXiv:2112.11446</a>
+      <span class="claim-source-meta">vendor report</span>
+    </td>
+  </tr>
+<tr data-confidence="speculative">
+    <th scope="row">activation</th>
+    <td>gelu <span class="claim-confidence">speculative</span></td>
+    <td><span class="num">2021-12</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://arxiv.org/abs/2112.11446">arXiv:2112.11446</a>
+      <span class="claim-source-meta">vendor report</span>
+    </td>
+  </tr>
+<tr data-confidence="confirmed">
+    <th scope="row">context</th>
+    <td>2048 <span class="claim-confidence">confirmed</span></td>
+    <td><span class="num">2021-12</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://arxiv.org/abs/2112.11446">arXiv:2112.11446</a>
+      <span class="claim-source-meta">vendor report</span>
+    </td>
+  </tr>
+<tr data-confidence="confirmed">
+    <th scope="row">vocab</th>
+    <td>32000 <span class="claim-confidence">confirmed</span></td>
+    <td><span class="num">2021-12</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://arxiv.org/abs/2112.11446">arXiv:2112.11446</a>
+      <span class="claim-source-meta">vendor report</span>
+    </td>
+  </tr></tbody>
+  </table>
+</section>
+<section class="reported-model" id="gpt-3">
+  <h2 id="gpt-3-name">GPT-3</h2>
+  <p class="reported-model-meta">OpenAI, 2020-05</p>
+  <table class="claim-table" aria-labelledby="gpt-3-name">
+    <thead><tr><th scope="col">Field</th><th scope="col">Reported value</th><th scope="col">Date</th><th scope="col">Source</th></tr></thead>
+    <tbody><tr data-confidence="confirmed">
+    <th scope="row">attention</th>
+    <td>MHA, alternating dense and locally banded sparse attention <span class="claim-confidence">confirmed</span></td>
+    <td><span class="num">2020-05</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://arxiv.org/abs/2005.14165">arXiv:2005.14165</a>
+      <span class="claim-source-meta">vendor report</span>
+    </td>
+  </tr>
+<tr data-confidence="confirmed">
+    <th scope="row">norm_<wbr>position</th>
+    <td>pre <span class="claim-confidence">confirmed</span></td>
+    <td><span class="num">2020-05</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://arxiv.org/abs/2005.14165">arXiv:2005.14165</a>
+      <span class="claim-source-meta">vendor report</span>
+    </td>
+  </tr>
+<tr data-confidence="confirmed">
+    <th scope="row">context</th>
+    <td>2048 <span class="claim-confidence">confirmed</span></td>
+    <td><span class="num">2020-05</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://arxiv.org/abs/2005.14165">arXiv:2005.14165</a>
+      <span class="claim-source-meta">vendor report</span>
+    </td>
+  </tr>
+<tr data-confidence="strongly-reported">
+    <th scope="row">vocab</th>
+    <td>50257 <span class="claim-confidence">strongly reported</span></td>
+    <td><span class="num">2020-05</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://arxiv.org/abs/2005.14165">arXiv:2005.14165</a>
+      <span class="claim-source-meta">vendor report</span>
+    </td>
+  </tr></tbody>
+  </table>
+</section>
+<section class="reported-model" id="gpt-4">
+  <h2 id="gpt-4-name">GPT-4</h2>
+  <p class="reported-model-meta">OpenAI, 2023-03</p>
+  <table class="claim-table" aria-labelledby="gpt-4-name">
+    <thead><tr><th scope="col">Field</th><th scope="col">Reported value</th><th scope="col">Date</th><th scope="col">Source</th></tr></thead>
+    <tbody><tr data-confidence="speculative">
+    <th scope="row">moe_<wbr>experts</th>
+    <td>16 <span class="claim-confidence">speculative</span></td>
+    <td><span class="num">2023-03</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://semianalysis.com/2023/07/10/gpt-4-architecture-infrastructure/">semianalysis.com/…/gpt-4-architecture-infrastructure</a>
+      <span class="claim-source-meta">third party</span>
+    </td>
+  </tr>
+<tr data-confidence="confirmed">
+    <th scope="row">context</th>
+    <td>32768 <span class="claim-confidence">confirmed</span></td>
+    <td><span class="num">2023-03</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://openai.com/index/gpt-4-research/">openai.com/index/gpt-4-research</a>
+      <span class="claim-source-meta">vendor blog</span>
+    </td>
+  </tr>
+<tr data-confidence="strongly-reported">
+    <th scope="row">vocab</th>
+    <td>100256 <span class="claim-confidence">strongly reported</span></td>
+    <td><span class="num">2023-03</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://github.com/openai/tiktoken">github.com/openai/tiktoken</a>
+      <span class="claim-source-meta">vendor repository</span>
+    </td>
+  </tr>
+<tr data-confidence="confirmed">
+    <th scope="row">modality</th>
+    <td>text+image input <span class="claim-confidence">confirmed</span></td>
+    <td><span class="num">2023-03</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://arxiv.org/abs/2303.08774">arXiv:2303.08774</a>
+      <span class="claim-source-meta">vendor report</span>
+    </td>
+  </tr>
+<tr data-confidence="confirmed">
+    <th scope="row">arch_<wbr>family</th>
+    <td>decoder <span class="claim-confidence">confirmed</span></td>
+    <td><span class="num">2023-03</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://arxiv.org/abs/2303.08774">arXiv:2303.08774</a>
+      <span class="claim-source-meta">vendor report</span>
+    </td>
+  </tr></tbody>
+  </table>
+</section>
+<section class="reported-model" id="gpt-4o">
+  <h2 id="gpt-4o-name">GPT-4o</h2>
+  <p class="reported-model-meta">OpenAI, 2024-05</p>
+  <table class="claim-table" aria-labelledby="gpt-4o-name">
+    <thead><tr><th scope="col">Field</th><th scope="col">Reported value</th><th scope="col">Date</th><th scope="col">Source</th></tr></thead>
+    <tbody><tr data-confidence="confirmed">
+    <th scope="row">context</th>
+    <td>128000 <span class="claim-confidence">confirmed</span></td>
+    <td><span class="num">2024-05</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://platform.openai.com/docs/models/gpt-4o">platform.openai.com/docs/models/gpt-4o</a>
+      <span class="claim-source-meta">vendor blog</span>
+    </td>
+  </tr>
+<tr data-confidence="strongly-reported">
+    <th scope="row">vocab</th>
+    <td>200019 <span class="claim-confidence">strongly reported</span></td>
+    <td><span class="num">2024-05</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://github.com/openai/tiktoken">github.com/openai/tiktoken</a>
+      <span class="claim-source-meta">vendor repository</span>
+    </td>
+  </tr>
+<tr data-confidence="confirmed">
+    <th scope="row">modality</th>
+    <td>single end-to-end model over text, vision, audio <span class="claim-confidence">confirmed</span></td>
+    <td><span class="num">2024-05</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://openai.com/index/hello-gpt-4o/">openai.com/index/hello-gpt-4o</a>
+      <span class="claim-source-meta">vendor blog</span>
+    </td>
+  </tr></tbody>
+  </table>
+</section>
+<section class="reported-model" id="gpt-5">
+  <h2 id="gpt-5-name">GPT-5</h2>
+  <p class="reported-model-meta">OpenAI, 2025-08</p>
+  <table class="claim-table" aria-labelledby="gpt-5-name">
+    <thead><tr><th scope="col">Field</th><th scope="col">Reported value</th><th scope="col">Date</th><th scope="col">Source</th></tr></thead>
+    <tbody><tr data-confidence="confirmed">
+    <th scope="row">context</th>
+    <td>400000 <span class="claim-confidence">confirmed</span></td>
+    <td><span class="num">2025-08</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://platform.openai.com/docs/models/gpt-5">platform.openai.com/docs/models/gpt-5</a>
+      <span class="claim-source-meta">vendor blog</span>
+    </td>
+  </tr>
+<tr data-confidence="confirmed">
+    <th scope="row">system</th>
+    <td>real-time router between a fast model and a thinking model <span class="claim-confidence">confirmed</span></td>
+    <td><span class="num">2025-08</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://openai.com/index/introducing-gpt-5/">openai.com/index/introducing-gpt-5</a>
+      <span class="claim-source-meta">vendor blog</span>
+    </td>
+  </tr></tbody>
+  </table>
+</section>
+<section class="reported-model" id="megatron-lm">
+  <h2 id="megatron-lm-name">Megatron-LM</h2>
+  <p class="reported-model-meta">NVIDIA, 2019-09</p>
+  <table class="claim-table" aria-labelledby="megatron-lm-name">
+    <thead><tr><th scope="col">Field</th><th scope="col">Reported value</th><th scope="col">Date</th><th scope="col">Source</th></tr></thead>
+    <tbody><tr data-confidence="confirmed">
+    <th scope="row">attention</th>
+    <td>MHA <span class="claim-confidence">confirmed</span></td>
+    <td><span class="num">2019-09</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://arxiv.org/abs/1909.08053">arXiv:1909.08053</a>
+      <span class="claim-source-meta">vendor report</span>
+    </td>
+  </tr>
+<tr data-confidence="confirmed">
+    <th scope="row">norm</th>
+    <td>layernorm <span class="claim-confidence">confirmed</span></td>
+    <td><span class="num">2019-09</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://arxiv.org/abs/1909.08053">arXiv:1909.08053</a>
+      <span class="claim-source-meta">vendor report</span>
+    </td>
+  </tr>
+<tr data-confidence="confirmed">
+    <th scope="row">norm_<wbr>position</th>
+    <td>pre <span class="claim-confidence">confirmed</span></td>
+    <td><span class="num">2019-09</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://arxiv.org/abs/1909.08053">arXiv:1909.08053</a>
+      <span class="claim-source-meta">vendor report</span>
+    </td>
+  </tr>
+<tr data-confidence="confirmed">
+    <th scope="row">positional</th>
+    <td>learned-absolute <span class="claim-confidence">confirmed</span></td>
+    <td><span class="num">2019-09</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://arxiv.org/abs/1909.08053">arXiv:1909.08053</a>
+      <span class="claim-source-meta">vendor report</span>
+    </td>
+  </tr>
+<tr data-confidence="confirmed">
+    <th scope="row">activation</th>
+    <td>gelu <span class="claim-confidence">confirmed</span></td>
+    <td><span class="num">2019-09</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://arxiv.org/abs/1909.08053">arXiv:1909.08053</a>
+      <span class="claim-source-meta">vendor report</span>
+    </td>
+  </tr>
+<tr data-confidence="confirmed">
+    <th scope="row">context</th>
+    <td>1024 <span class="claim-confidence">confirmed</span></td>
+    <td><span class="num">2019-09</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://arxiv.org/abs/1909.08053">arXiv:1909.08053</a>
+      <span class="claim-source-meta">vendor report</span>
+    </td>
+  </tr>
+<tr data-confidence="confirmed">
+    <th scope="row">vocab</th>
+    <td>51200 <span class="claim-confidence">confirmed</span></td>
+    <td><span class="num">2019-09</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://arxiv.org/abs/1909.08053">arXiv:1909.08053</a>
+      <span class="claim-source-meta">vendor report</span>
+    </td>
+  </tr></tbody>
+  </table>
+</section>
+<section class="reported-model" id="mt-nlg">
+  <h2 id="mt-nlg-name">Megatron-Turing NLG 530B</h2>
+  <p class="reported-model-meta">Microsoft, NVIDIA, 2022-01</p>
+  <table class="claim-table" aria-labelledby="mt-nlg-name">
+    <thead><tr><th scope="col">Field</th><th scope="col">Reported value</th><th scope="col">Date</th><th scope="col">Source</th></tr></thead>
+    <tbody><tr data-confidence="strongly-reported">
+    <th scope="row">norm_<wbr>position</th>
+    <td>pre <span class="claim-confidence">strongly reported</span></td>
+    <td><span class="num">2022-01</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://arxiv.org/abs/2201.11990">arXiv:2201.11990</a>
+      <span class="claim-source-meta">vendor report</span>
+    </td>
+  </tr>
+<tr data-confidence="confirmed">
+    <th scope="row">context</th>
+    <td>2048 <span class="claim-confidence">confirmed</span></td>
+    <td><span class="num">2022-01</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://arxiv.org/abs/2201.11990">arXiv:2201.11990</a>
+      <span class="claim-source-meta">vendor report</span>
+    </td>
+  </tr>
+<tr data-confidence="strongly-reported">
+    <th scope="row">vocab</th>
+    <td>50257 <span class="claim-confidence">strongly reported</span></td>
+    <td><span class="num">2022-01</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://arxiv.org/abs/2201.11990">arXiv:2201.11990</a>
+      <span class="claim-source-meta">vendor report</span>
+    </td>
+  </tr></tbody>
+  </table>
+</section>
+<section class="reported-model" id="o1">
+  <h2 id="o1-name">OpenAI o1</h2>
+  <p class="reported-model-meta">OpenAI, 2024-09</p>
+  <table class="claim-table" aria-labelledby="o1-name">
+    <thead><tr><th scope="col">Field</th><th scope="col">Reported value</th><th scope="col">Date</th><th scope="col">Source</th></tr></thead>
+    <tbody><tr data-confidence="confirmed">
+    <th scope="row">context</th>
+    <td>200000 <span class="claim-confidence">confirmed</span></td>
+    <td><span class="num">2024-09</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://platform.openai.com/docs/models/o1">platform.openai.com/docs/models/o1</a>
+      <span class="claim-source-meta">vendor blog</span>
+    </td>
+  </tr></tbody>
+  </table>
+</section>
+<section class="reported-model" id="palm">
+  <h2 id="palm-name">PaLM</h2>
+  <p class="reported-model-meta">Google, 2022-04</p>
+  <table class="claim-table" aria-labelledby="palm-name">
+    <thead><tr><th scope="col">Field</th><th scope="col">Reported value</th><th scope="col">Date</th><th scope="col">Source</th></tr></thead>
+    <tbody><tr data-confidence="confirmed">
+    <th scope="row">attention</th>
+    <td>MQA, parallel attention+FFN, no biases <span class="claim-confidence">confirmed</span></td>
+    <td><span class="num">2022-04</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://arxiv.org/abs/2204.02311">arXiv:2204.02311</a>
+      <span class="claim-source-meta">vendor report</span>
+    </td>
+  </tr>
+<tr data-confidence="confirmed">
+    <th scope="row">positional</th>
+    <td>rope <span class="claim-confidence">confirmed</span></td>
+    <td><span class="num">2022-04</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://arxiv.org/abs/2204.02311">arXiv:2204.02311</a>
+      <span class="claim-source-meta">vendor report</span>
+    </td>
+  </tr>
+<tr data-confidence="confirmed">
+    <th scope="row">activation</th>
+    <td>swiglu <span class="claim-confidence">confirmed</span></td>
+    <td><span class="num">2022-04</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://arxiv.org/abs/2204.02311">arXiv:2204.02311</a>
+      <span class="claim-source-meta">vendor report</span>
+    </td>
+  </tr>
+<tr data-confidence="confirmed">
+    <th scope="row">context</th>
+    <td>2048 <span class="claim-confidence">confirmed</span></td>
+    <td><span class="num">2022-04</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://arxiv.org/abs/2204.02311">arXiv:2204.02311</a>
+      <span class="claim-source-meta">vendor report</span>
+    </td>
+  </tr>
+<tr data-confidence="confirmed">
+    <th scope="row">vocab</th>
+    <td>256000 <span class="claim-confidence">confirmed</span></td>
+    <td><span class="num">2022-04</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://arxiv.org/abs/2204.02311">arXiv:2204.02311</a>
+      <span class="claim-source-meta">vendor report</span>
+    </td>
+  </tr></tbody>
+  </table>
+</section>
+<section class="reported-model" id="palm-2">
+  <h2 id="palm-2-name">PaLM 2</h2>
+  <p class="reported-model-meta">Google, 2023-05</p>
+  <table class="claim-table" aria-labelledby="palm-2-name">
+    <thead><tr><th scope="col">Field</th><th scope="col">Reported value</th><th scope="col">Date</th><th scope="col">Source</th></tr></thead>
+    <tbody><tr data-confidence="strongly-reported">
+    <th scope="row">arch_<wbr>family</th>
+    <td>decoder <span class="claim-confidence">strongly reported</span></td>
+    <td><span class="num">2023-05</span>
+      <span class="claim-date-basis">(model release)</span></td>
+    <td><a href="https://arxiv.org/abs/2305.10403">arXiv:2305.10403</a>
+      <span class="claim-source-meta">vendor report</span>
+    </td>
+  </tr></tbody>
+  </table>
+</section>
+  </div>
+</main>
+
+<footer class="foot container"><p>Built 2026-11-29 from 931 papers and 83 model configs read at pinned commits (89 open releases tracked; 0 gated, 6 missing). Data commit 00ed15d. <a href="fonts/OFL.txt">Font licences</a>.</p></footer>
+</body>
+</html>
