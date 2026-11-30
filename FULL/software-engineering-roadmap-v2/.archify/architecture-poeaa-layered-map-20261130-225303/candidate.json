@@ -1,0 +1,1002 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "الخريطة الشاملة — PoEAA × Layered Architecture",
+    "subtitle": "51 نمطًا · 10 مجموعات كتالوج · 4 طبقات معمارية + Cross-Layer",
+    "output": "assets/diagrams/poeaa-layered-map.html",
+    "quality_profile": "showcase",
+    "locale": "ar",
+    "legend": {
+      "mode": "auto",
+      "entries": {
+        "frontend": {
+          "label": "Presentation — استقبال وعرض"
+        },
+        "backend": {
+          "label": "Application — تنسيق العمليات"
+        },
+        "cloud": {
+          "label": "Domain — قواعد العمل"
+        },
+        "database": {
+          "label": "Infrastructure — مصدر البيانات"
+        },
+        "messagebus": {
+          "label": "Infrastructure — تخطيط OR"
+        },
+        "security": {
+          "label": "Infrastructure — تزامن وجلسات"
+        },
+        "external": {
+          "label": "Cross-Layer — أنماط أساسية"
+        }
+      }
+    }
+  },
+  "components": [
+    {
+      "id": "p01",
+      "type": "frontend",
+      "label": "01 · MVC",
+      "pos": [
+        40,
+        60
+      ],
+      "size": [
+        168,
+        40
+      ]
+    },
+    {
+      "id": "p02",
+      "type": "frontend",
+      "label": "02 · Page Controller",
+      "pos": [
+        224,
+        60
+      ],
+      "size": [
+        168,
+        40
+      ]
+    },
+    {
+      "id": "p03",
+      "type": "frontend",
+      "label": "03 · Front Controller",
+      "pos": [
+        408,
+        60
+      ],
+      "size": [
+        168,
+        40
+      ]
+    },
+    {
+      "id": "p04",
+      "type": "frontend",
+      "label": "04 · Template View",
+      "pos": [
+        592,
+        60
+      ],
+      "size": [
+        168,
+        40
+      ]
+    },
+    {
+      "id": "p05",
+      "type": "frontend",
+      "label": "05 · Transform View",
+      "pos": [
+        40,
+        118
+      ],
+      "size": [
+        168,
+        40
+      ]
+    },
+    {
+      "id": "p06",
+      "type": "frontend",
+      "label": "06 · Two Step View",
+      "pos": [
+        224,
+        118
+      ],
+      "size": [
+        168,
+        40
+      ]
+    },
+    {
+      "id": "p07",
+      "type": "frontend",
+      "label": "07 · App Controller",
+      "pos": [
+        408,
+        118
+      ],
+      "size": [
+        168,
+        40
+      ]
+    },
+    {
+      "id": "p10",
+      "type": "frontend",
+      "label": "10 · Client Session",
+      "pos": [
+        592,
+        118
+      ],
+      "size": [
+        168,
+        40
+      ]
+    },
+    {
+      "id": "p11",
+      "type": "backend",
+      "label": "11 · Transaction Script",
+      "pos": [
+        808,
+        60
+      ],
+      "size": [
+        168,
+        40
+      ]
+    },
+    {
+      "id": "p12",
+      "type": "backend",
+      "label": "12 · Service Layer",
+      "pos": [
+        992,
+        60
+      ],
+      "size": [
+        168,
+        40
+      ]
+    },
+    {
+      "id": "p13",
+      "type": "backend",
+      "label": "13 · Separated Interface",
+      "pos": [
+        900,
+        118
+      ],
+      "size": [
+        168,
+        40
+      ]
+    },
+    {
+      "id": "p08",
+      "type": "cloud",
+      "label": "08 · Remote Facade",
+      "pos": [
+        1208,
+        60
+      ],
+      "size": [
+        168,
+        40
+      ],
+      "tag": "Dist"
+    },
+    {
+      "id": "p09",
+      "type": "cloud",
+      "label": "09 · DTO",
+      "pos": [
+        1486,
+        60
+      ],
+      "size": [
+        168,
+        40
+      ],
+      "tag": "Dist"
+    },
+    {
+      "id": "p14",
+      "type": "cloud",
+      "label": "14 · Domain Model",
+      "pos": [
+        1208,
+        118
+      ],
+      "size": [
+        168,
+        40
+      ]
+    },
+    {
+      "id": "p15",
+      "type": "cloud",
+      "label": "15 · Table Module",
+      "pos": [
+        1486,
+        118
+      ],
+      "size": [
+        168,
+        40
+      ]
+    },
+    {
+      "id": "p16",
+      "type": "cloud",
+      "label": "16 · Value Object",
+      "pos": [
+        1208,
+        258
+      ],
+      "size": [
+        168,
+        40
+      ]
+    },
+    {
+      "id": "p17",
+      "type": "cloud",
+      "label": "17 · Money",
+      "pos": [
+        1486,
+        258
+      ],
+      "size": [
+        168,
+        40
+      ]
+    },
+    {
+      "id": "p18",
+      "type": "cloud",
+      "label": "18 · Special Case",
+      "pos": [
+        1431,
+        316
+      ],
+      "size": [
+        168,
+        40
+      ]
+    },
+    {
+      "id": "p45",
+      "type": "external",
+      "label": "45 · Gateway",
+      "pos": [
+        40,
+        392
+      ],
+      "size": [
+        168,
+        40
+      ]
+    },
+    {
+      "id": "p46",
+      "type": "external",
+      "label": "46 · Service Stub",
+      "pos": [
+        318,
+        392
+      ],
+      "size": [
+        168,
+        40
+      ]
+    },
+    {
+      "id": "p48",
+      "type": "external",
+      "label": "48 · Mapper",
+      "pos": [
+        592,
+        392
+      ],
+      "size": [
+        168,
+        40
+      ]
+    },
+    {
+      "id": "p47",
+      "type": "external",
+      "label": "47 · Record Set",
+      "pos": [
+        1268,
+        392
+      ],
+      "size": [
+        168,
+        40
+      ]
+    },
+    {
+      "id": "p49",
+      "type": "external",
+      "label": "49 · Registry",
+      "pos": [
+        1084,
+        392
+      ],
+      "size": [
+        168,
+        40
+      ]
+    },
+    {
+      "id": "p50",
+      "type": "external",
+      "label": "50 · Plugin",
+      "pos": [
+        900,
+        392
+      ],
+      "size": [
+        168,
+        40
+      ]
+    },
+    {
+      "id": "p51",
+      "type": "external",
+      "label": "51 · Layer Supertype",
+      "pos": [
+        1452,
+        392
+      ],
+      "size": [
+        168,
+        40
+      ]
+    },
+    {
+      "id": "p19",
+      "type": "database",
+      "label": "19 · Table Data Gateway",
+      "pos": [
+        40,
+        494
+      ],
+      "size": [
+        168,
+        40
+      ]
+    },
+    {
+      "id": "p20",
+      "type": "database",
+      "label": "20 · Row Data Gateway",
+      "pos": [
+        224,
+        494
+      ],
+      "size": [
+        168,
+        40
+      ]
+    },
+    {
+      "id": "p21",
+      "type": "database",
+      "label": "21 · Active Record",
+      "pos": [
+        408,
+        494
+      ],
+      "size": [
+        168,
+        40
+      ]
+    },
+    {
+      "id": "p22",
+      "type": "database",
+      "label": "22 · Data Mapper",
+      "pos": [
+        592,
+        494
+      ],
+      "size": [
+        168,
+        40
+      ]
+    },
+    {
+      "id": "p23",
+      "type": "messagebus",
+      "label": "23 · Unit of Work",
+      "pos": [
+        800,
+        494
+      ],
+      "size": [
+        168,
+        40
+      ]
+    },
+    {
+      "id": "p24",
+      "type": "messagebus",
+      "label": "24 · Identity Map",
+      "pos": [
+        1078,
+        494
+      ],
+      "size": [
+        168,
+        40
+      ]
+    },
+    {
+      "id": "p25",
+      "type": "messagebus",
+      "label": "25 · Lazy Load",
+      "pos": [
+        1262,
+        494
+      ],
+      "size": [
+        168,
+        40
+      ]
+    },
+    {
+      "id": "p26",
+      "type": "messagebus",
+      "label": "26 · Identity Field",
+      "pos": [
+        40,
+        580
+      ],
+      "size": [
+        168,
+        40
+      ]
+    },
+    {
+      "id": "p27",
+      "type": "messagebus",
+      "label": "27 · FK Mapping",
+      "pos": [
+        224,
+        580
+      ],
+      "size": [
+        168,
+        40
+      ]
+    },
+    {
+      "id": "p28",
+      "type": "messagebus",
+      "label": "28 · Assoc. Table Mapping",
+      "pos": [
+        408,
+        580
+      ],
+      "size": [
+        168,
+        40
+      ]
+    },
+    {
+      "id": "p29",
+      "type": "messagebus",
+      "label": "29 · Dependent Mapping",
+      "pos": [
+        592,
+        580
+      ],
+      "size": [
+        168,
+        40
+      ]
+    },
+    {
+      "id": "p30",
+      "type": "messagebus",
+      "label": "30 · Embedded Value",
+      "pos": [
+        776,
+        580
+      ],
+      "size": [
+        168,
+        40
+      ]
+    },
+    {
+      "id": "p31",
+      "type": "messagebus",
+      "label": "31 · Serialized LOB",
+      "pos": [
+        40,
+        638
+      ],
+      "size": [
+        168,
+        40
+      ]
+    },
+    {
+      "id": "p32",
+      "type": "messagebus",
+      "label": "32 · Single Table Inh.",
+      "pos": [
+        224,
+        638
+      ],
+      "size": [
+        168,
+        40
+      ]
+    },
+    {
+      "id": "p33",
+      "type": "messagebus",
+      "label": "33 · Class Table Inh.",
+      "pos": [
+        408,
+        638
+      ],
+      "size": [
+        168,
+        40
+      ]
+    },
+    {
+      "id": "p34",
+      "type": "messagebus",
+      "label": "34 · Concrete Table Inh.",
+      "pos": [
+        592,
+        638
+      ],
+      "size": [
+        168,
+        40
+      ]
+    },
+    {
+      "id": "p35",
+      "type": "messagebus",
+      "label": "35 · Inheritance Mappers",
+      "pos": [
+        776,
+        638
+      ],
+      "size": [
+        168,
+        40
+      ]
+    },
+    {
+      "id": "p36",
+      "type": "messagebus",
+      "label": "36 · Metadata Mapping",
+      "pos": [
+        988,
+        580
+      ],
+      "size": [
+        168,
+        40
+      ]
+    },
+    {
+      "id": "p37",
+      "type": "messagebus",
+      "label": "37 · Query Object",
+      "pos": [
+        1172,
+        580
+      ],
+      "size": [
+        168,
+        40
+      ]
+    },
+    {
+      "id": "p38",
+      "type": "messagebus",
+      "label": "38 · Repository",
+      "pos": [
+        1356,
+        580
+      ],
+      "size": [
+        168,
+        40
+      ]
+    },
+    {
+      "id": "p39",
+      "type": "security",
+      "label": "39 · Optimistic Lock",
+      "pos": [
+        40,
+        724
+      ],
+      "size": [
+        168,
+        40
+      ]
+    },
+    {
+      "id": "p41",
+      "type": "security",
+      "label": "41 · Coarse-Grained Lock",
+      "pos": [
+        318,
+        724
+      ],
+      "size": [
+        168,
+        40
+      ]
+    },
+    {
+      "id": "p40",
+      "type": "security",
+      "label": "40 · Pessimistic Lock",
+      "pos": [
+        502,
+        724
+      ],
+      "size": [
+        168,
+        40
+      ]
+    },
+    {
+      "id": "p42",
+      "type": "security",
+      "label": "42 · Implicit Lock",
+      "pos": [
+        686,
+        724
+      ],
+      "size": [
+        168,
+        40
+      ]
+    },
+    {
+      "id": "p43",
+      "type": "security",
+      "label": "43 · Server Session",
+      "pos": [
+        890,
+        724
+      ],
+      "size": [
+        168,
+        40
+      ]
+    },
+    {
+      "id": "p44",
+      "type": "security",
+      "label": "44 · Database Session",
+      "pos": [
+        1074,
+        724
+      ],
+      "size": [
+        168,
+        40
+      ]
+    }
+  ],
+  "boundaries": [
+    {
+      "kind": "region",
+      "label": "1. Presentation",
+      "wraps": [
+        "p01",
+        "p02",
+        "p03",
+        "p04",
+        "p05",
+        "p06",
+        "p07",
+        "p10"
+      ],
+      "pad": 12
+    },
+    {
+      "kind": "region",
+      "label": "2. Application",
+      "wraps": [
+        "p11",
+        "p12",
+        "p13"
+      ],
+      "pad": 12
+    },
+    {
+      "kind": "region",
+      "label": "3. Domain",
+      "wraps": [
+        "p08",
+        "p09",
+        "p14",
+        "p15",
+        "p16",
+        "p17",
+        "p18"
+      ],
+      "pad": 12
+    },
+    {
+      "kind": "region",
+      "label": "5. Cross-Layer Base",
+      "wraps": [
+        "p45",
+        "p46",
+        "p48",
+        "p47",
+        "p49",
+        "p50",
+        "p51"
+      ],
+      "pad": 12
+    },
+    {
+      "kind": "region",
+      "label": "4. Infrastructure",
+      "wraps": [
+        "p19",
+        "p20",
+        "p21",
+        "p22",
+        "p23",
+        "p24",
+        "p25",
+        "p26",
+        "p27",
+        "p28",
+        "p29",
+        "p30",
+        "p31",
+        "p32",
+        "p33",
+        "p34",
+        "p35",
+        "p36",
+        "p37",
+        "p38",
+        "p39",
+        "p40",
+        "p41",
+        "p42",
+        "p43",
+        "p44"
+      ],
+      "pad": 14
+    },
+    {
+      "kind": "region",
+      "label": "Data Source",
+      "wraps": [
+        "p19",
+        "p20",
+        "p21",
+        "p22"
+      ],
+      "pad": 5
+    },
+    {
+      "kind": "region",
+      "label": "OR Behavioral",
+      "wraps": [
+        "p23",
+        "p24",
+        "p25"
+      ],
+      "pad": 5
+    },
+    {
+      "kind": "region",
+      "label": "OR Structural",
+      "wraps": [
+        "p26",
+        "p27",
+        "p28",
+        "p29",
+        "p30",
+        "p31",
+        "p32",
+        "p33",
+        "p34",
+        "p35"
+      ],
+      "pad": 5
+    },
+    {
+      "kind": "region",
+      "label": "OR Metadata",
+      "wraps": [
+        "p36",
+        "p37",
+        "p38"
+      ],
+      "pad": 5
+    },
+    {
+      "kind": "region",
+      "label": "Offline Concurrency",
+      "wraps": [
+        "p39",
+        "p40",
+        "p41",
+        "p42"
+      ],
+      "pad": 5
+    },
+    {
+      "kind": "region",
+      "label": "Session State",
+      "wraps": [
+        "p43",
+        "p44"
+      ],
+      "pad": 5
+    }
+  ],
+  "connections": [
+    {
+      "id": "stub-gw",
+      "from": "p46",
+      "to": "p45",
+      "label": "Test substitute",
+      "variant": "dashed"
+    },
+    {
+      "id": "gw-tdg",
+      "from": "p45",
+      "to": "p19",
+      "label": "Gateway spec.",
+      "variant": "dashed"
+    },
+    {
+      "id": "gw-rdg",
+      "from": "p46",
+      "to": "p20",
+      "label": "Gateway spec.",
+      "variant": "dashed"
+    },
+    {
+      "id": "mapper-dm",
+      "from": "p48",
+      "to": "p22",
+      "label": "Specialized mapping",
+      "variant": "dashed"
+    },
+    {
+      "id": "mapper-inh",
+      "from": "p48",
+      "to": "p35",
+      "label": "Mapping hierarchy",
+      "variant": "dashed"
+    },
+    {
+      "id": "rs-qo",
+      "from": "p47",
+      "to": "p37",
+      "label": "Query result repr.",
+      "variant": "dashed"
+    },
+    {
+      "id": "rs-tm",
+      "from": "p47",
+      "to": "p15",
+      "label": "Persistence repr.",
+      "variant": "dashed"
+    },
+    {
+      "id": "reg-sl",
+      "from": "p49",
+      "to": "p12",
+      "label": "Can locate services",
+      "variant": "dashed"
+    },
+    {
+      "id": "plugin-si",
+      "from": "p50",
+      "to": "p13",
+      "label": "Configured impl.",
+      "variant": "dashed"
+    },
+    {
+      "id": "supertype",
+      "from": "p51",
+      "to": "p14",
+      "label": "Can support",
+      "variant": "dashed"
+    },
+    {
+      "id": "si-repo",
+      "from": "p13",
+      "to": "p38",
+      "label": "Separates contract",
+      "variant": "dashed"
+    },
+    {
+      "id": "money-vo",
+      "from": "p17",
+      "to": "p16",
+      "label": "Specialized value",
+      "variant": "dashed"
+    },
+    {
+      "id": "dm-vo",
+      "from": "p14",
+      "to": "p16",
+      "label": "Domain behavior",
+      "variant": "dashed"
+    },
+    {
+      "id": "dto-rf",
+      "from": "p09",
+      "to": "p08",
+      "label": "Often transports",
+      "variant": "dashed"
+    },
+    {
+      "id": "uow-im",
+      "from": "p23",
+      "to": "p24",
+      "label": "Coordinates changes",
+      "variant": "dashed"
+    },
+    {
+      "id": "cgl-locks",
+      "from": "p41",
+      "to": "p39",
+      "label": "Can coordinate locks",
+      "variant": "dashed"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "قراءة الخريطة",
+      "items": [
+        "مرجع معماري واحد لـ 51 نمطًا من كتالوج Fowler — ليست قائمة مسطحة.",
+        "الخطوط المتقطعة = استخدام/تخصص مفاهيمي شائع، وليست اعتماديات إلزامية.",
+        "وجود نمط في طبقة لا يعني وجوب استخدامه في كل تطبيق."
+      ]
+    },
+    {
+      "dot": "amber",
+      "title": "ملاحظات حدودية",
+      "items": [
+        "Layer Supertype = #51 في Cross-Layer.",
+        "Separated Interface و Repository يمتدان عبر حدود Application ↔ Infrastructure.",
+        "Remote Facade و DTO وُضعا مع Domain كسطح توزيع بعيد."
+      ]
+    },
+    {
+      "dot": "emerald",
+      "title": "فهرس المجموعات (51)",
+      "items": [
+        "1 Domain Logic 4 · 2 Data Source 4 · 3 OR Behavioral 3 · 4 OR Structural 10 · 5 OR Metadata 3",
+        "6 Web Presentation 7 · 7 Distribution 2 · 8 Offline Concurrency 4 · 9 Session State 3 · 10 Base 11"
+      ]
+    }
+  ]
+}

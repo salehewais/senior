@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "ff5aa8e8-920d-4782-a13b-cc6f0412de51",
+  "status": "current",
+  "command": "deliver",
+  "type": "architecture",
+  "input": "/home/asm/senior/FULL/software-engineering-roadmap-v2/.archify/architecture-poeaa-layered-map-20261130-225303/candidate.json",
+  "output": "/home/asm/senior/FULL/software-engineering-roadmap-v2/assets/diagrams/poeaa-layered-map.html",
+  "specification": {
+    "sha256": "e38033f1ea90ed878bf08a4f60b245f22f51852db58cebe0014ec764d5305a07",
+    "bytes": 16804
+  },
+  "artifact": {
+    "sha256": "60510c1d9b6afd180892dedc2d0a9e2cc5ce19abb245376894b7ef552b4d5c6a",
+    "bytes": 1016498
+  }
+}

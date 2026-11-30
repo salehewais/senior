@@ -1,0 +1,1223 @@
+{
+  "schemaVersion": 1,
+  "ok": false,
+  "command": "finalize",
+  "status": "fail",
+  "type": "architecture",
+  "quality": "showcase",
+  "startedAt": "2026-11-30T20:59:58.055Z",
+  "specification": {
+    "path": "/home/asm/senior/FULL/software-engineering-roadmap-v2/.archify/architecture-poeaa-layered-map-20261130-225303/candidate.json",
+    "sha256": "7176ce2c8d7f59e160324abd4e6421453389a1fc08bb7ffed325dd17708657d0",
+    "bytes": 16802
+  },
+  "artifact": {
+    "path": "/home/asm/senior/FULL/software-engineering-roadmap-v2/assets/diagrams/poeaa-layered-map.html",
+    "sha256": "60510c1d9b6afd180892dedc2d0a9e2cc5ce19abb245376894b7ef552b4d5c6a",
+    "bytes": 1016498
+  },
+  "stages": {
+    "validate": {
+      "status": "fail",
+      "exitCode": 1,
+      "durationMs": null,
+      "command": [
+        "/home/asm/.nvm/versions/node/v24.14.1/bin/node",
+        "/home/asm/.agents/skills/archify/bin/archify.mjs",
+        "deliver",
+        "architecture",
+        "/home/asm/senior/FULL/software-engineering-roadmap-v2/.archify/architecture-poeaa-layered-map-20261130-225303/candidate.json",
+        "/home/asm/senior/FULL/software-engineering-roadmap-v2/assets/diagrams/poeaa-layered-map.html",
+        "--quality",
+        "showcase",
+        "--json"
+      ],
+      "receipt": {
+        "schemaVersion": 1,
+        "ok": false,
+        "command": "deliver",
+        "receiptId": "c571bbc7-11cf-4361-b2dd-00c768fd0233",
+        "stage": "render",
+        "type": "architecture",
+        "input": "/home/asm/senior/FULL/software-engineering-roadmap-v2/.archify/architecture-poeaa-layered-map-20261130-225303/candidate.json",
+        "output": "/home/asm/senior/FULL/software-engineering-roadmap-v2/assets/diagrams/poeaa-layered-map.html",
+        "error": "Architecture layout validation failed:\n- Components \"p28\" and \"p36\" are less than 8px apart — move one or shrink its size.\n  \"p28\" [408, 580, 168, 40]; \"p36\" [532, 580, 168, 40]\n  Suggested fix: move \"p36\" pos to [584, 580] (right of \"p28\") or [532, 628] (below)\n- Components \"p29\" and \"p36\" are less than 8px apart — move one or shrink its size.\n  \"p29\" [592, 580, 168, 40]; \"p36\" [532, 580, 168, 40]\n  Suggested fix: move \"p36\" pos to [768, 580] (right of \"p29\") or [532, 628] (below)\n- Components \"p29\" and \"p37\" are less than 8px apart — move one or shrink its size.\n  \"p29\" [592, 580, 168, 40]; \"p37\" [716, 580, 168, 40]\n  Suggested fix: move \"p37\" pos to [768, 580] (right of \"p29\") or [716, 628] (below)\n- Components \"p30\" and \"p37\" are less than 8px apart — move one or shrink its size.\n  \"p30\" [776, 580, 168, 40]; \"p37\" [716, 580, 168, 40]\n  Suggested fix: move \"p37\" pos to [952, 580] (right of \"p30\") or [716, 628] (below)\n- Components \"p30\" and \"p38\" are less than 8px apart — move one or shrink its size.\n  \"p30\" [776, 580, 168, 40]; \"p38\" [900, 580, 168, 40]\n  Suggested fix: move \"p38\" pos to [952, 580] (right of \"p30\") or [900, 628] (below)\n- Component \"p36\" is not wrapped by boundary \"OR Structural\" but sits inside its frame — move it outside the frame, place the wrapped members in one compact axis-aligned cluster (no empty bay for a non-member), or add it to wraps only when it truly belongs there.\n- Component \"p37\" is not wrapped by boundary \"OR Structural\" but sits inside its frame — move it outside the frame, place the wrapped members in one compact axis-aligned cluster (no empty bay for a non-member), or add it to wraps only when it truly belongs there.\n- Component \"p29\" is not wrapped by boundary \"OR Metadata\" but sits inside its frame — move it outside the frame, place the wrapped members in one compact axis-aligned cluster (no empty bay for a non-member), or add it to wraps only when it truly belongs there.\n- Component \"p30\" is not wrapped by boundary \"OR Metadata\" but sits inside its frame — move it outside the frame, place the wrapped members in one compact axis-aligned cluster (no empty bay for a non-member), or add it to wraps only when it truly belongs there.\n- [clean-flow/edge-through-node] architecture connections[5] id \"rs-qo\" \"p47\" -> \"p37\" crosses component \"p49\" (unrelated to this relationship) on segment 0 [1486, 412] -> [1185, 412] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.\n- [clean-flow/edge-through-node] architecture connections[5] id \"rs-qo\" \"p47\" -> \"p37\" crosses component \"p51\" (unrelated to this relationship) on segment 0 [1486, 412] -> [1185, 412] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.\n- [clean-flow/edge-through-node] architecture connections[5] id \"rs-qo\" \"p47\" -> \"p37\" crosses component \"p24\" (unrelated to this relationship) on segment 1 [1185, 412] -> [1185, 600] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.\n- [clean-flow/edge-through-node] architecture connections[5] id \"rs-qo\" \"p47\" -> \"p37\" crosses component \"p30\" (unrelated to this relationship) on segment 2 [1185, 600] -> [884, 600] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.\n- [clean-flow/edge-through-node] architecture connections[5] id \"rs-qo\" \"p47\" -> \"p37\" crosses component \"p38\" (unrelated to this relationship) on segment 2 [1185, 600] -> [884, 600] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+        "diagnostics": [
+          {
+            "code": "clean-flow/edge-through-node",
+            "severity": "error",
+            "message": "[clean-flow/edge-through-node] architecture connections[5] id \"rs-qo\" \"p47\" -> \"p37\" crosses component \"p49\" (unrelated to this relationship) on segment 0 [1486, 412] -> [1185, 412] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+            "subject": {
+              "diagramType": "architecture",
+              "collection": "connections",
+              "index": 5,
+              "id": "rs-qo",
+              "from": "p47",
+              "to": "p37"
+            },
+            "evidence": {
+              "obstacleKind": "component",
+              "obstacleId": "p49",
+              "segmentIndex": 0,
+              "from": [
+                1486,
+                412
+              ],
+              "to": [
+                1185,
+                412
+              ],
+              "clearancePx": 2
+            },
+            "supportedFixes": [
+              "adjust fromSide/toSide, set route/via, or move the component"
+            ]
+          },
+          {
+            "code": "clean-flow/edge-through-node",
+            "severity": "error",
+            "message": "[clean-flow/edge-through-node] architecture connections[5] id \"rs-qo\" \"p47\" -> \"p37\" crosses component \"p51\" (unrelated to this relationship) on segment 0 [1486, 412] -> [1185, 412] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+            "subject": {
+              "diagramType": "architecture",
+              "collection": "connections",
+              "index": 5,
+              "id": "rs-qo",
+              "from": "p47",
+              "to": "p37"
+            },
+            "evidence": {
+              "obstacleKind": "component",
+              "obstacleId": "p51",
+              "segmentIndex": 0,
+              "from": [
+                1486,
+                412
+              ],
+              "to": [
+                1185,
+                412
+              ],
+              "clearancePx": 2
+            },
+            "supportedFixes": [
+              "adjust fromSide/toSide, set route/via, or move the component"
+            ]
+          },
+          {
+            "code": "clean-flow/edge-through-node",
+            "severity": "error",
+            "message": "[clean-flow/edge-through-node] architecture connections[5] id \"rs-qo\" \"p47\" -> \"p37\" crosses component \"p24\" (unrelated to this relationship) on segment 1 [1185, 412] -> [1185, 600] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+            "subject": {
+              "diagramType": "architecture",
+              "collection": "connections",
+              "index": 5,
+              "id": "rs-qo",
+              "from": "p47",
+              "to": "p37"
+            },
+            "evidence": {
+              "obstacleKind": "component",
+              "obstacleId": "p24",
+              "segmentIndex": 1,
+              "from": [
+                1185,
+                412
+              ],
+              "to": [
+                1185,
+                600
+              ],
+              "clearancePx": 2
+            },
+            "supportedFixes": [
+              "adjust fromSide/toSide, set route/via, or move the component"
+            ]
+          },
+          {
+            "code": "clean-flow/edge-through-node",
+            "severity": "error",
+            "message": "[clean-flow/edge-through-node] architecture connections[5] id \"rs-qo\" \"p47\" -> \"p37\" crosses component \"p30\" (unrelated to this relationship) on segment 2 [1185, 600] -> [884, 600] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+            "subject": {
+              "diagramType": "architecture",
+              "collection": "connections",
+              "index": 5,
+              "id": "rs-qo",
+              "from": "p47",
+              "to": "p37"
+            },
+            "evidence": {
+              "obstacleKind": "component",
+              "obstacleId": "p30",
+              "segmentIndex": 2,
+              "from": [
+                1185,
+                600
+              ],
+              "to": [
+                884,
+                600
+              ],
+              "clearancePx": 2
+            },
+            "supportedFixes": [
+              "adjust fromSide/toSide, set route/via, or move the component"
+            ]
+          },
+          {
+            "code": "clean-flow/edge-through-node",
+            "severity": "error",
+            "message": "[clean-flow/edge-through-node] architecture connections[5] id \"rs-qo\" \"p47\" -> \"p37\" crosses component \"p38\" (unrelated to this relationship) on segment 2 [1185, 600] -> [884, 600] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+            "subject": {
+              "diagramType": "architecture",
+              "collection": "connections",
+              "index": 5,
+              "id": "rs-qo",
+              "from": "p47",
+              "to": "p37"
+            },
+            "evidence": {
+              "obstacleKind": "component",
+              "obstacleId": "p38",
+              "segmentIndex": 2,
+              "from": [
+                1185,
+                600
+              ],
+              "to": [
+                884,
+                600
+              ],
+              "clearancePx": 2
+            },
+            "supportedFixes": [
+              "adjust fromSide/toSide, set route/via, or move the component"
+            ]
+          },
+          {
+            "code": "layout/component-overlap",
+            "severity": "error",
+            "message": "Components \"p28\" and \"p36\" are less than 8px apart — move one or shrink its size.\n  \"p28\" [408, 580, 168, 40]; \"p36\" [532, 580, 168, 40]\n  Suggested fix: move \"p36\" pos to [584, 580] (right of \"p28\") or [532, 628] (below)",
+            "subject": {
+              "diagramType": "architecture",
+              "nodeId": "p28"
+            },
+            "evidence": {
+              "otherId": "p36",
+              "minimumGapPx": 8,
+              "boxes": [
+                {
+                  "id": "p28",
+                  "type": "messagebus",
+                  "label": "28 · Assoc. Table Mapping",
+                  "x": 408,
+                  "y": 580,
+                  "width": 168,
+                  "height": 40,
+                  "pos": [
+                    408,
+                    580
+                  ]
+                },
+                {
+                  "id": "p36",
+                  "type": "messagebus",
+                  "label": "36 · Metadata Mapping",
+                  "x": 532,
+                  "y": 580,
+                  "width": 168,
+                  "height": 40,
+                  "pos": [
+                    532,
+                    580
+                  ]
+                }
+              ]
+            },
+            "supportedFixes": [
+              "move component \"p36\" pos to [584, 580] (right of \"p28\")",
+              "or move component \"p36\" pos to [532, 628] (below)",
+              "or shrink \"p28\" or \"p36\" while keeping every label and sublabel readable"
+            ]
+          },
+          {
+            "code": "layout/component-overlap",
+            "severity": "error",
+            "message": "Components \"p29\" and \"p36\" are less than 8px apart — move one or shrink its size.\n  \"p29\" [592, 580, 168, 40]; \"p36\" [532, 580, 168, 40]\n  Suggested fix: move \"p36\" pos to [768, 580] (right of \"p29\") or [532, 628] (below)",
+            "subject": {
+              "diagramType": "architecture",
+              "nodeId": "p29"
+            },
+            "evidence": {
+              "otherId": "p36",
+              "minimumGapPx": 8,
+              "boxes": [
+                {
+                  "id": "p29",
+                  "type": "messagebus",
+                  "label": "29 · Dependent Mapping",
+                  "x": 592,
+                  "y": 580,
+                  "width": 168,
+                  "height": 40,
+                  "pos": [
+                    592,
+                    580
+                  ]
+                },
+                {
+                  "id": "p36",
+                  "type": "messagebus",
+                  "label": "36 · Metadata Mapping",
+                  "x": 532,
+                  "y": 580,
+                  "width": 168,
+                  "height": 40,
+                  "pos": [
+                    532,
+                    580
+                  ]
+                }
+              ]
+            },
+            "supportedFixes": [
+              "move component \"p36\" pos to [768, 580] (right of \"p29\")",
+              "or move component \"p36\" pos to [532, 628] (below)",
+              "or shrink \"p29\" or \"p36\" while keeping every label and sublabel readable"
+            ]
+          },
+          {
+            "code": "layout/component-overlap",
+            "severity": "error",
+            "message": "Components \"p29\" and \"p37\" are less than 8px apart — move one or shrink its size.\n  \"p29\" [592, 580, 168, 40]; \"p37\" [716, 580, 168, 40]\n  Suggested fix: move \"p37\" pos to [768, 580] (right of \"p29\") or [716, 628] (below)",
+            "subject": {
+              "diagramType": "architecture",
+              "nodeId": "p29"
+            },
+            "evidence": {
+              "otherId": "p37",
+              "minimumGapPx": 8,
+              "boxes": [
+                {
+                  "id": "p29",
+                  "type": "messagebus",
+                  "label": "29 · Dependent Mapping",
+                  "x": 592,
+                  "y": 580,
+                  "width": 168,
+                  "height": 40,
+                  "pos": [
+                    592,
+                    580
+                  ]
+                },
+                {
+                  "id": "p37",
+                  "type": "messagebus",
+                  "label": "37 · Query Object",
+                  "x": 716,
+                  "y": 580,
+                  "width": 168,
+                  "height": 40,
+                  "pos": [
+                    716,
+                    580
+                  ]
+                }
+              ]
+            },
+            "supportedFixes": [
+              "move component \"p37\" pos to [768, 580] (right of \"p29\")",
+              "or move component \"p37\" pos to [716, 628] (below)",
+              "or shrink \"p29\" or \"p37\" while keeping every label and sublabel readable"
+            ]
+          },
+          {
+            "code": "layout/component-overlap",
+            "severity": "error",
+            "message": "Components \"p30\" and \"p37\" are less than 8px apart — move one or shrink its size.\n  \"p30\" [776, 580, 168, 40]; \"p37\" [716, 580, 168, 40]\n  Suggested fix: move \"p37\" pos to [952, 580] (right of \"p30\") or [716, 628] (below)",
+            "subject": {
+              "diagramType": "architecture",
+              "nodeId": "p30"
+            },
+            "evidence": {
+              "otherId": "p37",
+              "minimumGapPx": 8,
+              "boxes": [
+                {
+                  "id": "p30",
+                  "type": "messagebus",
+                  "label": "30 · Embedded Value",
+                  "x": 776,
+                  "y": 580,
+                  "width": 168,
+                  "height": 40,
+                  "pos": [
+                    776,
+                    580
+                  ]
+                },
+                {
+                  "id": "p37",
+                  "type": "messagebus",
+                  "label": "37 · Query Object",
+                  "x": 716,
+                  "y": 580,
+                  "width": 168,
+                  "height": 40,
+                  "pos": [
+                    716,
+                    580
+                  ]
+                }
+              ]
+            },
+            "supportedFixes": [
+              "move component \"p37\" pos to [952, 580] (right of \"p30\")",
+              "or move component \"p37\" pos to [716, 628] (below)",
+              "or shrink \"p30\" or \"p37\" while keeping every label and sublabel readable"
+            ]
+          },
+          {
+            "code": "layout/component-overlap",
+            "severity": "error",
+            "message": "Components \"p30\" and \"p38\" are less than 8px apart — move one or shrink its size.\n  \"p30\" [776, 580, 168, 40]; \"p38\" [900, 580, 168, 40]\n  Suggested fix: move \"p38\" pos to [952, 580] (right of \"p30\") or [900, 628] (below)",
+            "subject": {
+              "diagramType": "architecture",
+              "nodeId": "p30"
+            },
+            "evidence": {
+              "otherId": "p38",
+              "minimumGapPx": 8,
+              "boxes": [
+                {
+                  "id": "p30",
+                  "type": "messagebus",
+                  "label": "30 · Embedded Value",
+                  "x": 776,
+                  "y": 580,
+                  "width": 168,
+                  "height": 40,
+                  "pos": [
+                    776,
+                    580
+                  ]
+                },
+                {
+                  "id": "p38",
+                  "type": "messagebus",
+                  "label": "38 · Repository",
+                  "x": 900,
+                  "y": 580,
+                  "width": 168,
+                  "height": 40,
+                  "pos": [
+                    900,
+                    580
+                  ]
+                }
+              ]
+            },
+            "supportedFixes": [
+              "move component \"p38\" pos to [952, 580] (right of \"p30\")",
+              "or move component \"p38\" pos to [900, 628] (below)",
+              "or shrink \"p30\" or \"p38\" while keeping every label and sublabel readable"
+            ]
+          },
+          {
+            "code": "layout/boundary-encloses-non-member",
+            "severity": "error",
+            "message": "Component \"p36\" is not wrapped by boundary \"OR Structural\" but sits inside its frame — move it outside the frame, place the wrapped members in one compact axis-aligned cluster (no empty bay for a non-member), or add it to wraps only when it truly belongs there.",
+            "subject": {
+              "diagramType": "architecture",
+              "boundary": {
+                "kind": "region",
+                "label": "OR Structural",
+                "wraps": [
+                  "p26",
+                  "p27",
+                  "p28",
+                  "p29",
+                  "p30",
+                  "p31",
+                  "p32",
+                  "p33",
+                  "p34",
+                  "p35"
+                ]
+              },
+              "component": "p36"
+            },
+            "evidence": {
+              "bounds": {
+                "x": 35,
+                "y": 553,
+                "width": 914,
+                "height": 145
+              },
+              "component": {
+                "id": "p36",
+                "type": "messagebus",
+                "label": "36 · Metadata Mapping",
+                "x": 532,
+                "y": 580,
+                "width": 168,
+                "height": 40,
+                "pos": [
+                  532,
+                  580
+                ]
+              }
+            },
+            "supportedFixes": [
+              "move \"p36\" outside the boundary frame",
+              "reposition the wrapped members into one compact axis-aligned cluster (no empty bay) that leaves non-members outside"
+            ]
+          },
+          {
+            "code": "layout/boundary-encloses-non-member",
+            "severity": "error",
+            "message": "Component \"p37\" is not wrapped by boundary \"OR Structural\" but sits inside its frame — move it outside the frame, place the wrapped members in one compact axis-aligned cluster (no empty bay for a non-member), or add it to wraps only when it truly belongs there.",
+            "subject": {
+              "diagramType": "architecture",
+              "boundary": {
+                "kind": "region",
+                "label": "OR Structural",
+                "wraps": [
+                  "p26",
+                  "p27",
+                  "p28",
+                  "p29",
+                  "p30",
+                  "p31",
+                  "p32",
+                  "p33",
+                  "p34",
+                  "p35"
+                ]
+              },
+              "component": "p37"
+            },
+            "evidence": {
+              "bounds": {
+                "x": 35,
+                "y": 553,
+                "width": 914,
+                "height": 145
+              },
+              "component": {
+                "id": "p37",
+                "type": "messagebus",
+                "label": "37 · Query Object",
+                "x": 716,
+                "y": 580,
+                "width": 168,
+                "height": 40,
+                "pos": [
+                  716,
+                  580
+                ]
+              }
+            },
+            "supportedFixes": [
+              "move \"p37\" outside the boundary frame",
+              "reposition the wrapped members into one compact axis-aligned cluster (no empty bay) that leaves non-members outside"
+            ]
+          },
+          {
+            "code": "layout/boundary-encloses-non-member",
+            "severity": "error",
+            "message": "Component \"p29\" is not wrapped by boundary \"OR Metadata\" but sits inside its frame — move it outside the frame, place the wrapped members in one compact axis-aligned cluster (no empty bay for a non-member), or add it to wraps only when it truly belongs there.",
+            "subject": {
+              "diagramType": "architecture",
+              "boundary": {
+                "kind": "region",
+                "label": "OR Metadata",
+                "wraps": [
+                  "p36",
+                  "p37",
+                  "p38"
+                ]
+              },
+              "component": "p29"
+            },
+            "evidence": {
+              "bounds": {
+                "x": 527,
+                "y": 553,
+                "width": 546,
+                "height": 87
+              },
+              "component": {
+                "id": "p29",
+                "type": "messagebus",
+                "label": "29 · Dependent Mapping",
+                "x": 592,
+                "y": 580,
+                "width": 168,
+                "height": 40,
+                "pos": [
+                  592,
+                  580
+                ]
+              }
+            },
+            "supportedFixes": [
+              "move \"p29\" outside the boundary frame",
+              "reposition the wrapped members into one compact axis-aligned cluster (no empty bay) that leaves non-members outside"
+            ]
+          },
+          {
+            "code": "layout/boundary-encloses-non-member",
+            "severity": "error",
+            "message": "Component \"p30\" is not wrapped by boundary \"OR Metadata\" but sits inside its frame — move it outside the frame, place the wrapped members in one compact axis-aligned cluster (no empty bay for a non-member), or add it to wraps only when it truly belongs there.",
+            "subject": {
+              "diagramType": "architecture",
+              "boundary": {
+                "kind": "region",
+                "label": "OR Metadata",
+                "wraps": [
+                  "p36",
+                  "p37",
+                  "p38"
+                ]
+              },
+              "component": "p30"
+            },
+            "evidence": {
+              "bounds": {
+                "x": 527,
+                "y": 553,
+                "width": 546,
+                "height": 87
+              },
+              "component": {
+                "id": "p30",
+                "type": "messagebus",
+                "label": "30 · Embedded Value",
+                "x": 776,
+                "y": 580,
+                "width": 168,
+                "height": 40,
+                "pos": [
+                  776,
+                  580
+                ]
+              }
+            },
+            "supportedFixes": [
+              "move \"p30\" outside the boundary frame",
+              "reposition the wrapped members into one compact axis-aligned cluster (no empty bay) that leaves non-members outside"
+            ]
+          }
+        ],
+        "provenance": "failed",
+        "update": {
+          "status": "unavailable",
+          "installedVersion": null,
+          "availableVersion": null,
+          "releaseNotes": null,
+          "checkedAt": null,
+          "source": null,
+          "noticeRequired": false,
+          "noticeText": null,
+          "reason": "disabled"
+        }
+      },
+      "execution": "embedded-in-deliver"
+    },
+    "deliver": {
+      "status": "not-run",
+      "execution": "blocked-by-validate"
+    }
+  },
+  "browserCheck": {
+    "requested": true,
+    "ran": false
+  },
+  "diagnostics": [
+    {
+      "code": "clean-flow/edge-through-node",
+      "severity": "error",
+      "message": "[clean-flow/edge-through-node] architecture connections[5] id \"rs-qo\" \"p47\" -> \"p37\" crosses component \"p49\" (unrelated to this relationship) on segment 0 [1486, 412] -> [1185, 412] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 5,
+        "id": "rs-qo",
+        "from": "p47",
+        "to": "p37"
+      },
+      "evidence": {
+        "obstacleKind": "component",
+        "obstacleId": "p49",
+        "segmentIndex": 0,
+        "from": [
+          1486,
+          412
+        ],
+        "to": [
+          1185,
+          412
+        ],
+        "clearancePx": 2
+      },
+      "supportedFixes": [
+        "adjust fromSide/toSide, set route/via, or move the component"
+      ]
+    },
+    {
+      "code": "clean-flow/edge-through-node",
+      "severity": "error",
+      "message": "[clean-flow/edge-through-node] architecture connections[5] id \"rs-qo\" \"p47\" -> \"p37\" crosses component \"p51\" (unrelated to this relationship) on segment 0 [1486, 412] -> [1185, 412] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 5,
+        "id": "rs-qo",
+        "from": "p47",
+        "to": "p37"
+      },
+      "evidence": {
+        "obstacleKind": "component",
+        "obstacleId": "p51",
+        "segmentIndex": 0,
+        "from": [
+          1486,
+          412
+        ],
+        "to": [
+          1185,
+          412
+        ],
+        "clearancePx": 2
+      },
+      "supportedFixes": [
+        "adjust fromSide/toSide, set route/via, or move the component"
+      ]
+    },
+    {
+      "code": "clean-flow/edge-through-node",
+      "severity": "error",
+      "message": "[clean-flow/edge-through-node] architecture connections[5] id \"rs-qo\" \"p47\" -> \"p37\" crosses component \"p24\" (unrelated to this relationship) on segment 1 [1185, 412] -> [1185, 600] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 5,
+        "id": "rs-qo",
+        "from": "p47",
+        "to": "p37"
+      },
+      "evidence": {
+        "obstacleKind": "component",
+        "obstacleId": "p24",
+        "segmentIndex": 1,
+        "from": [
+          1185,
+          412
+        ],
+        "to": [
+          1185,
+          600
+        ],
+        "clearancePx": 2
+      },
+      "supportedFixes": [
+        "adjust fromSide/toSide, set route/via, or move the component"
+      ]
+    },
+    {
+      "code": "clean-flow/edge-through-node",
+      "severity": "error",
+      "message": "[clean-flow/edge-through-node] architecture connections[5] id \"rs-qo\" \"p47\" -> \"p37\" crosses component \"p30\" (unrelated to this relationship) on segment 2 [1185, 600] -> [884, 600] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 5,
+        "id": "rs-qo",
+        "from": "p47",
+        "to": "p37"
+      },
+      "evidence": {
+        "obstacleKind": "component",
+        "obstacleId": "p30",
+        "segmentIndex": 2,
+        "from": [
+          1185,
+          600
+        ],
+        "to": [
+          884,
+          600
+        ],
+        "clearancePx": 2
+      },
+      "supportedFixes": [
+        "adjust fromSide/toSide, set route/via, or move the component"
+      ]
+    },
+    {
+      "code": "clean-flow/edge-through-node",
+      "severity": "error",
+      "message": "[clean-flow/edge-through-node] architecture connections[5] id \"rs-qo\" \"p47\" -> \"p37\" crosses component \"p38\" (unrelated to this relationship) on segment 2 [1185, 600] -> [884, 600] (2px clearance) — adjust fromSide/toSide, set route/via, or move the component.",
+      "subject": {
+        "diagramType": "architecture",
+        "collection": "connections",
+        "index": 5,
+        "id": "rs-qo",
+        "from": "p47",
+        "to": "p37"
+      },
+      "evidence": {
+        "obstacleKind": "component",
+        "obstacleId": "p38",
+        "segmentIndex": 2,
+        "from": [
+          1185,
+          600
+        ],
+        "to": [
+          884,
+          600
+        ],
+        "clearancePx": 2
+      },
+      "supportedFixes": [
+        "adjust fromSide/toSide, set route/via, or move the component"
+      ]
+    },
+    {
+      "code": "layout/component-overlap",
+      "severity": "error",
+      "message": "Components \"p28\" and \"p36\" are less than 8px apart — move one or shrink its size.\n  \"p28\" [408, 580, 168, 40]; \"p36\" [532, 580, 168, 40]\n  Suggested fix: move \"p36\" pos to [584, 580] (right of \"p28\") or [532, 628] (below)",
+      "subject": {
+        "diagramType": "architecture",
+        "nodeId": "p28"
+      },
+      "evidence": {
+        "otherId": "p36",
+        "minimumGapPx": 8,
+        "boxes": [
+          {
+            "id": "p28",
+            "type": "messagebus",
+            "label": "28 · Assoc. Table Mapping",
+            "x": 408,
+            "y": 580,
+            "width": 168,
+            "height": 40,
+            "pos": [
+              408,
+              580
+            ]
+          },
+          {
+            "id": "p36",
+            "type": "messagebus",
+            "label": "36 · Metadata Mapping",
+            "x": 532,
+            "y": 580,
+            "width": 168,
+            "height": 40,
+            "pos": [
+              532,
+              580
+            ]
+          }
+        ]
+      },
+      "supportedFixes": [
+        "move component \"p36\" pos to [584, 580] (right of \"p28\")",
+        "or move component \"p36\" pos to [532, 628] (below)",
+        "or shrink \"p28\" or \"p36\" while keeping every label and sublabel readable"
+      ]
+    },
+    {
+      "code": "layout/component-overlap",
+      "severity": "error",
+      "message": "Components \"p29\" and \"p36\" are less than 8px apart — move one or shrink its size.\n  \"p29\" [592, 580, 168, 40]; \"p36\" [532, 580, 168, 40]\n  Suggested fix: move \"p36\" pos to [768, 580] (right of \"p29\") or [532, 628] (below)",
+      "subject": {
+        "diagramType": "architecture",
+        "nodeId": "p29"
+      },
+      "evidence": {
+        "otherId": "p36",
+        "minimumGapPx": 8,
+        "boxes": [
+          {
+            "id": "p29",
+            "type": "messagebus",
+            "label": "29 · Dependent Mapping",
+            "x": 592,
+            "y": 580,
+            "width": 168,
+            "height": 40,
+            "pos": [
+              592,
+              580
+            ]
+          },
+          {
+            "id": "p36",
+            "type": "messagebus",
+            "label": "36 · Metadata Mapping",
+            "x": 532,
+            "y": 580,
+            "width": 168,
+            "height": 40,
+            "pos": [
+              532,
+              580
+            ]
+          }
+        ]
+      },
+      "supportedFixes": [
+        "move component \"p36\" pos to [768, 580] (right of \"p29\")",
+        "or move component \"p36\" pos to [532, 628] (below)",
+        "or shrink \"p29\" or \"p36\" while keeping every label and sublabel readable"
+      ]
+    },
+    {
+      "code": "layout/component-overlap",
+      "severity": "error",
+      "message": "Components \"p29\" and \"p37\" are less than 8px apart — move one or shrink its size.\n  \"p29\" [592, 580, 168, 40]; \"p37\" [716, 580, 168, 40]\n  Suggested fix: move \"p37\" pos to [768, 580] (right of \"p29\") or [716, 628] (below)",
+      "subject": {
+        "diagramType": "architecture",
+        "nodeId": "p29"
+      },
+      "evidence": {
+        "otherId": "p37",
+        "minimumGapPx": 8,
+        "boxes": [
+          {
+            "id": "p29",
+            "type": "messagebus",
+            "label": "29 · Dependent Mapping",
+            "x": 592,
+            "y": 580,
+            "width": 168,
+            "height": 40,
+            "pos": [
+              592,
+              580
+            ]
+          },
+          {
+            "id": "p37",
+            "type": "messagebus",
+            "label": "37 · Query Object",
+            "x": 716,
+            "y": 580,
+            "width": 168,
+            "height": 40,
+            "pos": [
+              716,
+              580
+            ]
+          }
+        ]
+      },
+      "supportedFixes": [
+        "move component \"p37\" pos to [768, 580] (right of \"p29\")",
+        "or move component \"p37\" pos to [716, 628] (below)",
+        "or shrink \"p29\" or \"p37\" while keeping every label and sublabel readable"
+      ]
+    },
+    {
+      "code": "layout/component-overlap",
+      "severity": "error",
+      "message": "Components \"p30\" and \"p37\" are less than 8px apart — move one or shrink its size.\n  \"p30\" [776, 580, 168, 40]; \"p37\" [716, 580, 168, 40]\n  Suggested fix: move \"p37\" pos to [952, 580] (right of \"p30\") or [716, 628] (below)",
+      "subject": {
+        "diagramType": "architecture",
+        "nodeId": "p30"
+      },
+      "evidence": {
+        "otherId": "p37",
+        "minimumGapPx": 8,
+        "boxes": [
+          {
+            "id": "p30",
+            "type": "messagebus",
+            "label": "30 · Embedded Value",
+            "x": 776,
+            "y": 580,
+            "width": 168,
+            "height": 40,
+            "pos": [
+              776,
+              580
+            ]
+          },
+          {
+            "id": "p37",
+            "type": "messagebus",
+            "label": "37 · Query Object",
+            "x": 716,
+            "y": 580,
+            "width": 168,
+            "height": 40,
+            "pos": [
+              716,
+              580
+            ]
+          }
+        ]
+      },
+      "supportedFixes": [
+        "move component \"p37\" pos to [952, 580] (right of \"p30\")",
+        "or move component \"p37\" pos to [716, 628] (below)",
+        "or shrink \"p30\" or \"p37\" while keeping every label and sublabel readable"
+      ]
+    },
+    {
+      "code": "layout/component-overlap",
+      "severity": "error",
+      "message": "Components \"p30\" and \"p38\" are less than 8px apart — move one or shrink its size.\n  \"p30\" [776, 580, 168, 40]; \"p38\" [900, 580, 168, 40]\n  Suggested fix: move \"p38\" pos to [952, 580] (right of \"p30\") or [900, 628] (below)",
+      "subject": {
+        "diagramType": "architecture",
+        "nodeId": "p30"
+      },
+      "evidence": {
+        "otherId": "p38",
+        "minimumGapPx": 8,
+        "boxes": [
+          {
+            "id": "p30",
+            "type": "messagebus",
+            "label": "30 · Embedded Value",
+            "x": 776,
+            "y": 580,
+            "width": 168,
+            "height": 40,
+            "pos": [
+              776,
+              580
+            ]
+          },
+          {
+            "id": "p38",
+            "type": "messagebus",
+            "label": "38 · Repository",
+            "x": 900,
+            "y": 580,
+            "width": 168,
+            "height": 40,
+            "pos": [
+              900,
+              580
+            ]
+          }
+        ]
+      },
+      "supportedFixes": [
+        "move component \"p38\" pos to [952, 580] (right of \"p30\")",
+        "or move component \"p38\" pos to [900, 628] (below)",
+        "or shrink \"p30\" or \"p38\" while keeping every label and sublabel readable"
+      ]
+    },
+    {
+      "code": "layout/boundary-encloses-non-member",
+      "severity": "error",
+      "message": "Component \"p36\" is not wrapped by boundary \"OR Structural\" but sits inside its frame — move it outside the frame, place the wrapped members in one compact axis-aligned cluster (no empty bay for a non-member), or add it to wraps only when it truly belongs there.",
+      "subject": {
+        "diagramType": "architecture",
+        "boundary": {
+          "kind": "region",
+          "label": "OR Structural",
+          "wraps": [
+            "p26",
+            "p27",
+            "p28",
+            "p29",
+            "p30",
+            "p31",
+            "p32",
+            "p33",
+            "p34",
+            "p35"
+          ]
+        },
+        "component": "p36"
+      },
+      "evidence": {
+        "bounds": {
+          "x": 35,
+          "y": 553,
+          "width": 914,
+          "height": 145
+        },
+        "component": {
+          "id": "p36",
+          "type": "messagebus",
+          "label": "36 · Metadata Mapping",
+          "x": 532,
+          "y": 580,
+          "width": 168,
+          "height": 40,
+          "pos": [
+            532,
+            580
+          ]
+        }
+      },
+      "supportedFixes": [
+        "move \"p36\" outside the boundary frame",
+        "reposition the wrapped members into one compact axis-aligned cluster (no empty bay) that leaves non-members outside"
+      ]
+    },
+    {
+      "code": "layout/boundary-encloses-non-member",
+      "severity": "error",
+      "message": "Component \"p37\" is not wrapped by boundary \"OR Structural\" but sits inside its frame — move it outside the frame, place the wrapped members in one compact axis-aligned cluster (no empty bay for a non-member), or add it to wraps only when it truly belongs there.",
+      "subject": {
+        "diagramType": "architecture",
+        "boundary": {
+          "kind": "region",
+          "label": "OR Structural",
+          "wraps": [
+            "p26",
+            "p27",
+            "p28",
+            "p29",
+            "p30",
+            "p31",
+            "p32",
+            "p33",
+            "p34",
+            "p35"
+          ]
+        },
+        "component": "p37"
+      },
+      "evidence": {
+        "bounds": {
+          "x": 35,
+          "y": 553,
+          "width": 914,
+          "height": 145
+        },
+        "component": {
+          "id": "p37",
+          "type": "messagebus",
+          "label": "37 · Query Object",
+          "x": 716,
+          "y": 580,
+          "width": 168,
+          "height": 40,
+          "pos": [
+            716,
+            580
+          ]
+        }
+      },
+      "supportedFixes": [
+        "move \"p37\" outside the boundary frame",
+        "reposition the wrapped members into one compact axis-aligned cluster (no empty bay) that leaves non-members outside"
+      ]
+    },
+    {
+      "code": "layout/boundary-encloses-non-member",
+      "severity": "error",
+      "message": "Component \"p29\" is not wrapped by boundary \"OR Metadata\" but sits inside its frame — move it outside the frame, place the wrapped members in one compact axis-aligned cluster (no empty bay for a non-member), or add it to wraps only when it truly belongs there.",
+      "subject": {
+        "diagramType": "architecture",
+        "boundary": {
+          "kind": "region",
+          "label": "OR Metadata",
+          "wraps": [
+            "p36",
+            "p37",
+            "p38"
+          ]
+        },
+        "component": "p29"
+      },
+      "evidence": {
+        "bounds": {
+          "x": 527,
+          "y": 553,
+          "width": 546,
+          "height": 87
+        },
+        "component": {
+          "id": "p29",
+          "type": "messagebus",
+          "label": "29 · Dependent Mapping",
+          "x": 592,
+          "y": 580,
+          "width": 168,
+          "height": 40,
+          "pos": [
+            592,
+            580
+          ]
+        }
+      },
+      "supportedFixes": [
+        "move \"p29\" outside the boundary frame",
+        "reposition the wrapped members into one compact axis-aligned cluster (no empty bay) that leaves non-members outside"
+      ]
+    },
+    {
+      "code": "layout/boundary-encloses-non-member",
+      "severity": "error",
+      "message": "Component \"p30\" is not wrapped by boundary \"OR Metadata\" but sits inside its frame — move it outside the frame, place the wrapped members in one compact axis-aligned cluster (no empty bay for a non-member), or add it to wraps only when it truly belongs there.",
+      "subject": {
+        "diagramType": "architecture",
+        "boundary": {
+          "kind": "region",
+          "label": "OR Metadata",
+          "wraps": [
+            "p36",
+            "p37",
+            "p38"
+          ]
+        },
+        "component": "p30"
+      },
+      "evidence": {
+        "bounds": {
+          "x": 527,
+          "y": 553,
+          "width": 546,
+          "height": 87
+        },
+        "component": {
+          "id": "p30",
+          "type": "messagebus",
+          "label": "30 · Embedded Value",
+          "x": 776,
+          "y": 580,
+          "width": 168,
+          "height": 40,
+          "pos": [
+            776,
+            580
+          ]
+        }
+      },
+      "supportedFixes": [
+        "move \"p30\" outside the boundary frame",
+        "reposition the wrapped members into one compact axis-aligned cluster (no empty bay) that leaves non-members outside"
+      ]
+    }
+  ],
+  "evidence": {
+    "receipt": "/home/asm/senior/FULL/software-engineering-roadmap-v2/.archify/architecture-poeaa-layered-map-20261130-225303/review-2/poeaa-layered-map.finalize.json",
+    "summaryReceipt": "/home/asm/senior/FULL/software-engineering-roadmap-v2/.archify/architecture-poeaa-layered-map-20261130-225303/review-2/poeaa-layered-map.finalize-summary.json"
+  },
+  "visualReview": "not-requested",
+  "failedStage": "validate",
+  "finishedAt": "2026-11-30T21:00:01.960Z",
+  "durationMs": 3904,
+  "update": {
+    "status": "current",
+    "installedVersion": "3.3.2",
+    "availableVersion": "3.3.2",
+    "releaseNotes": null,
+    "checkedAt": "2026-11-30T20:57:21.669Z",
+    "source": "cache",
+    "noticeRequired": false,
+    "noticeText": null
+  }
+}

@@ -140,6 +140,15 @@
       src: "assets/diagrams/poeaa-stack.html",
     },
 
+    // Last registered for this section injects first: layered map → stack → catalog-core → catalog-support
+    "poeaa-layered-map": {
+      sectionId: "06-patterns-of-enterprise-application-architecture-poeaa",
+      title: "الخريطة الشاملة — PoEAA × Layered Architecture",
+      explanation:
+        "مرجع معماري لـ 51 نمطًا على 4 طبقات + Cross-Layer؛ الخطوط المتقطعة علاقات استخدام/تخصص مفاهيمية وليست اعتماديات إلزامية.",
+      src: "assets/diagrams/poeaa-layered-map.html",
+    },
+
     // Page HTML is rendered by architecture-relationships.js
     "architecture-relationships-map": {
       sectionId: "architecture-relationships",

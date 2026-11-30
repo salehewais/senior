@@ -3121,6 +3121,108 @@ window.ROADMAP_CONTENT = {
       "level": 1,
       "blocks": [
         {
+          "type": "paragraph",
+          "text": "مرجع معماري واحد يجمع الـ 51 Pattern من كتالوج Martin Fowler — مش قائمة مسطحة. العدد موزَّع على 10 مجموعات كتالوج و4 طبقات معمارية (مع Cross-Layer للأنماط الأساسية العابرة)."
+        },
+        {
+          "type": "blockquote",
+          "text": "تنبيه: الروابط المتقطعة في الخريطة علاقات استخدام أو تخصص مفاهيمي شائع، وليست Dependencies إلزامية نص عليها Fowler. وجود Pattern في طبقة لا يعني وجوب استخدامه في كل تطبيق."
+        },
+        {
+          "type": "paragraph",
+          "text": "مفتاح الألوان: أزرق Presentation (استقبال وعرض) · أخضر Application (تنسيق العمليات) · بنفسجي Domain (قواعد العمل) · برتقالي Infrastructure (تنفيذ وتقنيات) · أصفر Cross-Layer (قد يظهر عبر أكثر من طبقة)."
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "text": "مفتاح الخطوط: المتقطع = مساعدة/تخصص مفاهيمي بين نمط وآخر — وليس مسار طلب إلزامي.",
+              "ordered": false,
+              "children": [],
+              "id": "06-patterns-of-enterprise-application-architecture-poeaa--line-key-dashed"
+            },
+            {
+              "text": "الخط العادي بين الطبقات غير مقصود في هذه الخريطة؛ التركيز على علاقات الأنماط.",
+              "ordered": false,
+              "children": [],
+              "id": "06-patterns-of-enterprise-application-architecture-poeaa--line-key-solid"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "فهرس المجموعات العشر (الإجمالي 51):"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "text": "1 Domain Logic — 4",
+              "ordered": true,
+              "children": [],
+              "id": "06-patterns-of-enterprise-application-architecture-poeaa--group-domain-logic"
+            },
+            {
+              "text": "2 Data Source Architectural — 4",
+              "ordered": true,
+              "children": [],
+              "id": "06-patterns-of-enterprise-application-architecture-poeaa--group-data-source"
+            },
+            {
+              "text": "3 Object-Relational Behavioral — 3",
+              "ordered": true,
+              "children": [],
+              "id": "06-patterns-of-enterprise-application-architecture-poeaa--group-or-behavioral"
+            },
+            {
+              "text": "4 Object-Relational Structural — 10",
+              "ordered": true,
+              "children": [],
+              "id": "06-patterns-of-enterprise-application-architecture-poeaa--group-or-structural"
+            },
+            {
+              "text": "5 Object-Relational Metadata Mapping — 3",
+              "ordered": true,
+              "children": [],
+              "id": "06-patterns-of-enterprise-application-architecture-poeaa--group-or-metadata"
+            },
+            {
+              "text": "6 Web Presentation — 7",
+              "ordered": true,
+              "children": [],
+              "id": "06-patterns-of-enterprise-application-architecture-poeaa--group-web-presentation"
+            },
+            {
+              "text": "7 Distribution — 2",
+              "ordered": true,
+              "children": [],
+              "id": "06-patterns-of-enterprise-application-architecture-poeaa--group-distribution"
+            },
+            {
+              "text": "8 Offline Concurrency — 4",
+              "ordered": true,
+              "children": [],
+              "id": "06-patterns-of-enterprise-application-architecture-poeaa--group-offline-concurrency"
+            },
+            {
+              "text": "9 Session State — 3",
+              "ordered": true,
+              "children": [],
+              "id": "06-patterns-of-enterprise-application-architecture-poeaa--group-session-state"
+            },
+            {
+              "text": "10 Base Patterns — 11",
+              "ordered": true,
+              "children": [],
+              "id": "06-patterns-of-enterprise-application-architecture-poeaa--group-base"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "ملاحظات: Layer Supertype هو النمط #51 وموضوع في Cross-Layer. Separated Interface و Repository يمتدان عبر حدود Application ↔ Infrastructure. المصدر: كتالوج Fowler مع توزيع معماري توضيحي على الطبقات."
+        },
+        {
           "type": "blockquote",
           "text": "Reference classification: Martin Fowler's Patterns of Enterprise Application Architecture. Pattern names are retained, with spelling and grouping normalized. Some patterns have relationships or subtypes; those are noted below."
         }

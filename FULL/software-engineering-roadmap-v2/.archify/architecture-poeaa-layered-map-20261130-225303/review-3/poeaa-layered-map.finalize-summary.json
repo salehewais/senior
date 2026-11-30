@@ -1,0 +1,197 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "architecture",
+  "quality": "showcase",
+  "specification": {
+    "path": "/home/asm/senior/FULL/software-engineering-roadmap-v2/.archify/architecture-poeaa-layered-map-20261130-225303/candidate.json",
+    "sha256": "e38033f1ea90ed878bf08a4f60b245f22f51852db58cebe0014ec764d5305a07",
+    "bytes": 16804
+  },
+  "artifact": {
+    "path": "/home/asm/senior/FULL/software-engineering-roadmap-v2/assets/diagrams/poeaa-layered-map.html",
+    "sha256": "60510c1d9b6afd180892dedc2d0a9e2cc5ce19abb245376894b7ef552b4d5c6a",
+    "bytes": 1016498
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "pass"
+  },
+  "diagnostics": [],
+  "diagnosticSummary": {
+    "total": 0,
+    "shown": 0,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "/home/asm/senior/FULL/software-engineering-roadmap-v2/.archify/architecture-poeaa-layered-map-20261130-225303/review-3/poeaa-layered-map.finalize.json",
+    "summaryReceipt": "/home/asm/senior/FULL/software-engineering-roadmap-v2/.archify/architecture-poeaa-layered-map-20261130-225303/review-3/poeaa-layered-map.finalize-summary.json",
+    "browserCheckReceipt": "/home/asm/senior/FULL/software-engineering-roadmap-v2/.archify/architecture-poeaa-layered-map-20261130-225303/review-3/poeaa-layered-map.browser-check.json"
+  },
+  "update": {
+    "status": "current",
+    "installedVersion": "3.3.2",
+    "availableVersion": "3.3.2",
+    "releaseNotes": null,
+    "checkedAt": "2026-11-30T20:57:21.669Z",
+    "source": "cache",
+    "noticeRequired": false,
+    "noticeText": null
+  },
+  "visualReview": "not-requested",
+  "durationMs": 2564,
+  "browserCheck": {
+    "requested": true,
+    "ran": true
+  },
+  "visualReviewRecommendation": {
+    "action": "inspect-route-readability",
+    "signals": {
+      "resolvedCrossovers": 5,
+      "routesOverSuggestedBends": 1
+    },
+    "reason": "Automated gates passed, but crossings or detours still need perceptual review before claiming visual quality.",
+    "affectedRoutes": {
+      "crossings": [
+        {
+          "left": {
+            "id": "rs-tm",
+            "from": "p47",
+            "to": "p15",
+            "label": "Persistence repr.",
+            "collectionIndex": 6,
+            "artifactIndex": 7
+          },
+          "right": {
+            "id": "supertype",
+            "from": "p51",
+            "to": "p14",
+            "label": "Can support",
+            "collectionIndex": 9,
+            "artifactIndex": 10
+          },
+          "point": [
+            1400,
+            182
+          ]
+        },
+        {
+          "left": {
+            "id": "rs-tm",
+            "from": "p47",
+            "to": "p15",
+            "label": "Persistence repr.",
+            "collectionIndex": 6,
+            "artifactIndex": 7
+          },
+          "right": {
+            "id": "si-repo",
+            "from": "p13",
+            "to": "p38",
+            "label": "Separates contract",
+            "collectionIndex": 10,
+            "artifactIndex": 11
+          },
+          "point": [
+            1379,
+            369
+          ]
+        },
+        {
+          "left": {
+            "id": "rs-tm",
+            "from": "p47",
+            "to": "p15",
+            "label": "Persistence repr.",
+            "collectionIndex": 6,
+            "artifactIndex": 7
+          },
+          "right": {
+            "id": "money-vo",
+            "from": "p17",
+            "to": "p16",
+            "label": "Specialized value",
+            "collectionIndex": 11,
+            "artifactIndex": 12
+          },
+          "point": [
+            1379,
+            278
+          ]
+        },
+        {
+          "left": {
+            "id": "reg-sl",
+            "from": "p49",
+            "to": "p12",
+            "label": "Can locate services",
+            "collectionIndex": 7,
+            "artifactIndex": 8
+          },
+          "right": {
+            "id": "si-repo",
+            "from": "p13",
+            "to": "p38",
+            "label": "Separates contract",
+            "collectionIndex": 10,
+            "artifactIndex": 11
+          },
+          "point": [
+            1144,
+            369
+          ]
+        },
+        {
+          "left": {
+            "id": "supertype",
+            "from": "p51",
+            "to": "p14",
+            "label": "Can support",
+            "collectionIndex": 9,
+            "artifactIndex": 10
+          },
+          "right": {
+            "id": "money-vo",
+            "from": "p17",
+            "to": "p16",
+            "label": "Specialized value",
+            "collectionIndex": 11,
+            "artifactIndex": 12
+          },
+          "point": [
+            1400,
+            278
+          ]
+        }
+      ],
+      "detours": [
+        {
+          "relationship": {
+            "id": "supertype",
+            "from": "p51",
+            "to": "p14",
+            "label": "Can support",
+            "collectionIndex": 9,
+            "artifactIndex": 10
+          },
+          "bends": 3,
+          "stretch": 1
+        }
+      ],
+      "truncated": false
+    },
+    "hints": [
+      "p47 → p15 crosses p51 → p14: move the node of whichever is a branch, return, or second entrance to the other side of the main path, so that relationship runs through an empty corridor.",
+      "p47 → p15 crosses p13 → p38: move the node of whichever is a branch, return, or second entrance to the other side of the main path, so that relationship runs through an empty corridor.",
+      "p47 → p15 crosses p17 → p16: move the node of whichever is a branch, return, or second entrance to the other side of the main path, so that relationship runs through an empty corridor.",
+      "p49 → p12 crosses p13 → p38: move the node of whichever is a branch, return, or second entrance to the other side of the main path, so that relationship runs through an empty corridor.",
+      "p51 → p14 crosses p17 → p16: move the node of whichever is a branch, return, or second entrance to the other side of the main path, so that relationship runs through an empty corridor.",
+      "p51 → p14 needs 3 bends: move node p51 or p14 so they share a row or column with matching centers, or sit diagonally with a clear corner."
+    ],
+    "repair": "Trace these relationships at the desktop viewport. For Architecture, use references/architecture-layout-repair.md: reflow a blocked main path or tangled connected scene, and repair an isolated defect locally only when the surrounding composition is accepted. Preserve all semantic content and user-fixed geometry. Rerun finalize once after the edit."
+  }
+}
