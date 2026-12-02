@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "architecture",
+  "quality": "showcase",
+  "specification": {
+    "path": "/home/asm/senior/Application Layers/Full/new arch/.archify/architecture-clean-layers-20261202-023638/candidate.json",
+    "sha256": "74e1131d8f52bcfeba7159ff0d57a20e018a46314a452603c23ecc45841084fb",
+    "bytes": 6050
+  },
+  "artifact": {
+    "path": "/home/asm/senior/Application Layers/Full/new arch/.archify/architecture-clean-layers-20261202-023638/clean-architecture-layers.html",
+    "sha256": "f08b058f4d62c1e3628e81e417874ecf64bd4c59fd87f9b477844ed665c68b10",
+    "bytes": 966054
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "pass"
+  },
+  "diagnostics": [],
+  "diagnosticSummary": {
+    "total": 0,
+    "shown": 0,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "/home/asm/senior/Application Layers/Full/new arch/.archify/architecture-clean-layers-20261202-023638/clean-architecture-layers.finalize.json",
+    "summaryReceipt": "/home/asm/senior/Application Layers/Full/new arch/.archify/architecture-clean-layers-20261202-023638/clean-architecture-layers.finalize-summary.json",
+    "browserCheckReceipt": "/home/asm/senior/Application Layers/Full/new arch/.archify/architecture-clean-layers-20261202-023638/clean-architecture-layers.browser-check.json"
+  },
+  "update": {
+    "status": "update_available",
+    "installedVersion": "3.3.2",
+    "availableVersion": "3.3.4",
+    "releaseNotes": "https://github.com/tt-a1i/archify/releases/tag/v3.3.4",
+    "severity": "normal",
+    "summary": "Defaults Explainer to lightweight offer mode with opt-in proactive and opt-out on-demand, and links contributor card replies to archify.si.",
+    "checkedAt": "2026-12-02T00:37:22.686Z",
+    "source": "network",
+    "noticeRequired": true,
+    "noticeText": "Archify update: 3.3.2 → 3.3.4. A newer release is available. Release notes: https://github.com/tt-a1i/archify/releases/tag/v3.3.4. Would you like me to update Archify?",
+    "eventKey": "archify@sha256:5fe3dc8ea44ba520fb85bdd7ab7f0ceff6ee8c8957eef91d6540dc947d8c5f99"
+  },
+  "visualReview": "not-requested",
+  "durationMs": 2403,
+  "browserCheck": {
+    "requested": true,
+    "ran": true
+  },
+  "visualReviewRecommendation": {
+    "action": "inspect-route-readability",
+    "signals": {
+      "routesOverSuggestedBends": 1
+    },
+    "reason": "Automated gates passed, but crossings or detours still need perceptual review before claiming visual quality.",
+    "affectedRoutes": {
+      "crossings": [],
+      "detours": [
+        {
+          "relationship": {
+            "id": "c-ds-pg",
+            "from": "datasource",
+            "to": "pg",
+            "label": "postgres",
+            "collectionIndex": 9,
+            "artifactIndex": 10
+          },
+          "bends": 4,
+          "stretch": 1
+        }
+      ],
+      "truncated": false
+    },
+    "hints": [
+      "datasource → pg needs 4 bends: move node datasource or pg so they share a row or column with matching centers, or sit diagonally with a clear corner."
+    ],
+    "repair": "Trace these relationships at the desktop viewport. For Architecture, use references/architecture-layout-repair.md: reflow a blocked main path or tangled connected scene, and repair an isolated defect locally only when the surrounding composition is accepted. Preserve all semantic content and user-fixed geometry. Rerun finalize once after the edit."
+  }
+}

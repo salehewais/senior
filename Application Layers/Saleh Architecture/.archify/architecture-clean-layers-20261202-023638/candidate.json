@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Clean Architecture — Users Multi-DB",
+    "locale": "ar",
+    "output": ".archify/architecture-clean-layers-20261202-023638/clean-architecture-layers.html",
+    "quality_profile": "showcase"
+  },
+  "layout": { "mode": "auto" },
+  "components": [
+    {
+      "id": "client",
+      "type": "external",
+      "label": "Client",
+      "sublabel": "HTTP / curl",
+      "explanation": "External caller that posts JSON to create a user."
+    },
+    {
+      "id": "controller",
+      "type": "backend",
+      "label": "UserController",
+      "sublabel": "presentation/api",
+      "tag": "FastAPI",
+      "explanation": "HTTP adapter: validates request body and maps status codes; calls CreateUser only."
+    },
+    {
+      "id": "usecase",
+      "type": "backend",
+      "label": "CreateUser",
+      "sublabel": "application/use_cases",
+      "explanation": "Application use case: uniqueness check, builds User entity, persists via the repository port."
+    },
+    {
+      "id": "port",
+      "type": "backend",
+      "label": "IUserRepository",
+      "sublabel": "application/interfaces",
+      "tag": "Port",
+      "explanation": "Application-owned persistence contract. Domain and use cases never import infrastructure."
+    },
+    {
+      "id": "entity",
+      "type": "backend",
+      "label": "User",
+      "sublabel": "domain/entities",
+      "tag": "Entity",
+      "explanation": "Pure domain entity with email/name invariants and no framework or SQL imports."
+    },
+    {
+      "id": "repo",
+      "type": "backend",
+      "label": "UserRepository",
+      "sublabel": "persistence/repositories",
+      "tag": "Adapter",
+      "explanation": "Infrastructure adapter that implements IUserRepository using mapper, queries, and a data source."
+    },
+    {
+      "id": "mapper",
+      "type": "backend",
+      "label": "UserMapper",
+      "sublabel": "persistence/mappers",
+      "explanation": "Converts between domain User and persistence UserModel."
+    },
+    {
+      "id": "model",
+      "type": "database",
+      "label": "UserModel",
+      "sublabel": "data_access/models",
+      "explanation": "Row-shaped persistence model used at the data-access boundary."
+    },
+    {
+      "id": "queries",
+      "type": "backend",
+      "label": "UserQueries",
+      "sublabel": "dialect SQL",
+      "explanation": "Per-dialect SQL (Postgres / MySQL / SQLite) selected from the data-source dialect."
+    },
+    {
+      "id": "datasource",
+      "type": "backend",
+      "label": "DataSource",
+      "sublabel": "connection + config",
+      "explanation": "Abstract DB-API adapter with Postgres, MySQL, and SQLite implementations."
+    },
+    {
+      "id": "pg",
+      "type": "database",
+      "label": "PostgreSQL",
+      "sublabel": "psycopg2",
+      "explanation": "Optional relational backend selected via DB_DRIVER=postgres."
+    },
+    {
+      "id": "mysql",
+      "type": "database",
+      "label": "MySQL",
+      "sublabel": "PyMySQL",
+      "explanation": "Optional relational backend selected via DB_DRIVER=mysql."
+    },
+    {
+      "id": "sqlite",
+      "type": "database",
+      "label": "SQLite",
+      "sublabel": "stdlib default",
+      "explanation": "Default local backend for development (DB_DRIVER=sqlite)."
+    }
+  ],
+  "boundaries": [
+    {
+      "kind": "region",
+      "label": "Presentation",
+      "wraps": ["controller"]
+    },
+    {
+      "kind": "region",
+      "label": "Application",
+      "wraps": ["usecase", "port"]
+    },
+    {
+      "kind": "region",
+      "label": "Domain",
+      "wraps": ["entity"]
+    },
+    {
+      "kind": "region",
+      "label": "Infrastructure",
+      "wraps": ["repo", "mapper", "model", "queries", "datasource", "pg", "mysql", "sqlite"]
+    }
+  ],
+  "connections": [
+    {
+      "id": "c-client-api",
+      "from": "client",
+      "to": "controller",
+      "label": "POST /users",
+      "variant": "emphasis"
+    },
+    {
+      "id": "c-api-uc",
+      "from": "controller",
+      "to": "usecase",
+      "label": "execute()"
+    },
+    {
+      "id": "c-uc-entity",
+      "from": "usecase",
+      "to": "entity",
+      "label": "creates"
+    },
+    {
+      "id": "c-uc-port",
+      "from": "usecase",
+      "to": "port",
+      "label": "save / find"
+    },
+    {
+      "id": "c-repo-port",
+      "from": "repo",
+      "to": "port",
+      "label": "implements",
+      "variant": "dashed"
+    },
+    {
+      "id": "c-repo-mapper",
+      "from": "repo",
+      "to": "mapper",
+      "label": "map"
+    },
+    {
+      "id": "c-mapper-model",
+      "from": "mapper",
+      "to": "model",
+      "label": "to/from"
+    },
+    {
+      "id": "c-repo-queries",
+      "from": "repo",
+      "to": "queries",
+      "label": "SQL"
+    },
+    {
+      "id": "c-repo-ds",
+      "from": "repo",
+      "to": "datasource",
+      "label": "execute"
+    },
+    {
+      "id": "c-ds-pg",
+      "from": "datasource",
+      "to": "pg",
+      "label": "postgres",
+      "variant": "dashed"
+    },
+    {
+      "id": "c-ds-mysql",
+      "from": "datasource",
+      "to": "mysql",
+      "label": "mysql",
+      "variant": "dashed"
+    },
+    {
+      "id": "c-ds-sqlite",
+      "from": "datasource",
+      "to": "sqlite",
+      "label": "sqlite",
+      "variant": "emphasis"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "emerald",
+      "title": "Dependency rule",
+      "items": [
+        "Dependencies point inward: presentation → application → domain",
+        "Infrastructure implements application ports; domain imports nothing outward"
+      ]
+    },
+    {
+      "dot": "cyan",
+      "title": "Create-user path",
+      "items": [
+        "Controller → CreateUser → IUserRepository → UserRepository",
+        "Mapper + dialect queries + DataSource reach Postgres, MySQL, or SQLite"
+      ]
+    },
+    {
+      "dot": "amber",
+      "title": "Swap DB",
+      "items": [
+        "DB_DRIVER=sqlite|postgres|mysql selects the data source",
+        "Use-case and domain stay unchanged when the backend changes"
+      ]
+    }
+  ]
+}

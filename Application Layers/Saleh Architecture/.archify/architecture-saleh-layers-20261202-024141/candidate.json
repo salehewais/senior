@@ -1,0 +1,262 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Clean Architecture — Users (multi-DB)",
+    "locale": "ar",
+    "output": ".archify/architecture-saleh-layers-20261202-024141/saleh-architecture-layers.html",
+    "quality_profile": "showcase"
+  },
+  "layout": { "mode": "auto" },
+  "components": [
+    {
+      "id": "client",
+      "type": "external",
+      "label": "Client",
+      "sublabel": "HTTP / curl",
+      "explanation": "عميل خارجي يرسل JSON لإنشاء مستخدم عبر POST /users."
+    },
+    {
+      "id": "composition",
+      "type": "backend",
+      "label": "Composition Root",
+      "sublabel": "src/composition.py",
+      "tag": "Wiring",
+      "explanation": "يربط الطبقات: يختار DataSource حسب DB_DRIVER، يبني UserRepository و CreateUser، ويحقنها في FastAPI بدون تسريب البنية التحتية للأعلى."
+    },
+    {
+      "id": "controller",
+      "type": "backend",
+      "label": "UserController",
+      "sublabel": "presentation/api",
+      "tag": "FastAPI",
+      "explanation": "محول HTTP: يتحقق من الجسم ويربط رموز الحالة، ويستدعي CreateUser.execute فقط."
+    },
+    {
+      "id": "usecase",
+      "type": "backend",
+      "label": "CreateUser",
+      "sublabel": "application/use_cases",
+      "explanation": "حالة الاستخدام: فحص تفرّد البريد، بناء كيان User، والحفظ عبر منفذ المستودع."
+    },
+    {
+      "id": "port",
+      "type": "backend",
+      "label": "IUserRepository",
+      "sublabel": "application/interfaces",
+      "tag": "Port",
+      "explanation": "عقد استمرارية تملكه طبقة التطبيق. المجال وحالات الاستخدام لا تستورد البنية التحتية."
+    },
+    {
+      "id": "entity",
+      "type": "backend",
+      "label": "User",
+      "sublabel": "domain/entities",
+      "tag": "Entity",
+      "explanation": "كيان مجال نقي بقواعد البريد/الاسم دون إطارات أو SQL."
+    },
+    {
+      "id": "repo",
+      "type": "backend",
+      "label": "UserRepository",
+      "sublabel": "persistence/repositories",
+      "tag": "Adapter",
+      "explanation": "محول البنية التحتية الذي ينفّذ IUserRepository عبر Mapper و Queries و DataSource."
+    },
+    {
+      "id": "mapper",
+      "type": "backend",
+      "label": "UserMapper",
+      "sublabel": "persistence/mappers",
+      "explanation": "تحويل بين كيان User في المجال ونموذج UserModel للاستمرارية."
+    },
+    {
+      "id": "model",
+      "type": "database",
+      "label": "UserModel",
+      "sublabel": "data_access/models",
+      "explanation": "نموذج صف عند حدود الوصول للبيانات (ليس كيان مجال)."
+    },
+    {
+      "id": "queries",
+      "type": "backend",
+      "label": "UserQueries",
+      "sublabel": "dialect SQL",
+      "explanation": "SQL لكل لهجة (Postgres / MySQL / SQLite) يُختار من لهجة DataSource."
+    },
+    {
+      "id": "datasource",
+      "type": "backend",
+      "label": "DataSource",
+      "sublabel": "connection + config",
+      "explanation": "عقد DB-API مجرّد مع تنفيذات Postgres و MySQL و SQLite."
+    },
+    {
+      "id": "pg",
+      "type": "database",
+      "label": "PostgreSQL",
+      "sublabel": "psycopg2",
+      "explanation": "خلفية اختيارية عبر DB_DRIVER=postgres."
+    },
+    {
+      "id": "mysql",
+      "type": "database",
+      "label": "MySQL",
+      "sublabel": "PyMySQL",
+      "explanation": "خلفية اختيارية عبر DB_DRIVER=mysql."
+    },
+    {
+      "id": "sqlite",
+      "type": "database",
+      "label": "SQLite",
+      "sublabel": "stdlib default",
+      "explanation": "الخلفية الافتراضية للتطوير (DB_DRIVER=sqlite)."
+    }
+  ],
+  "boundaries": [
+    {
+      "kind": "region",
+      "label": "Composition",
+      "wraps": ["composition"]
+    },
+    {
+      "kind": "region",
+      "label": "Presentation",
+      "wraps": ["controller"]
+    },
+    {
+      "kind": "region",
+      "label": "Application",
+      "wraps": ["usecase", "port"]
+    },
+    {
+      "kind": "region",
+      "label": "Domain",
+      "wraps": ["entity"]
+    },
+    {
+      "kind": "region",
+      "label": "Infrastructure",
+      "wraps": ["repo", "mapper", "model", "queries", "datasource", "pg", "mysql", "sqlite"]
+    }
+  ],
+  "connections": [
+    {
+      "id": "c-client-api",
+      "from": "client",
+      "to": "controller",
+      "label": "POST /users",
+      "variant": "emphasis"
+    },
+    {
+      "id": "c-comp-wire",
+      "from": "composition",
+      "to": "controller",
+      "label": "injects CreateUser",
+      "variant": "dashed"
+    },
+    {
+      "id": "c-comp-ds",
+      "from": "composition",
+      "to": "datasource",
+      "label": "DB_DRIVER",
+      "variant": "dashed"
+    },
+    {
+      "id": "c-api-uc",
+      "from": "controller",
+      "to": "usecase",
+      "label": "execute()"
+    },
+    {
+      "id": "c-uc-entity",
+      "from": "usecase",
+      "to": "entity",
+      "label": "creates"
+    },
+    {
+      "id": "c-uc-port",
+      "from": "usecase",
+      "to": "port",
+      "label": "save / find"
+    },
+    {
+      "id": "c-repo-port",
+      "from": "repo",
+      "to": "port",
+      "label": "implements",
+      "variant": "dashed"
+    },
+    {
+      "id": "c-repo-mapper",
+      "from": "repo",
+      "to": "mapper",
+      "label": "map"
+    },
+    {
+      "id": "c-mapper-model",
+      "from": "mapper",
+      "to": "model",
+      "label": "to/from"
+    },
+    {
+      "id": "c-repo-queries",
+      "from": "repo",
+      "to": "queries",
+      "label": "SQL"
+    },
+    {
+      "id": "c-repo-ds",
+      "from": "repo",
+      "to": "datasource",
+      "label": "execute"
+    },
+    {
+      "id": "c-ds-pg",
+      "from": "datasource",
+      "to": "pg",
+      "label": "postgres",
+      "variant": "dashed"
+    },
+    {
+      "id": "c-ds-mysql",
+      "from": "datasource",
+      "to": "mysql",
+      "label": "mysql",
+      "variant": "dashed"
+    },
+    {
+      "id": "c-ds-sqlite",
+      "from": "datasource",
+      "to": "sqlite",
+      "label": "sqlite",
+      "variant": "emphasis"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "emerald",
+      "title": "قاعدة الاعتماد",
+      "items": [
+        "الاعتمادات تتجه للداخل: presentation → application → domain",
+        "Infrastructure ينفّذ منافذ التطبيق؛ Domain لا يستورد للخارج"
+      ]
+    },
+    {
+      "dot": "cyan",
+      "title": "مسار إنشاء المستخدم",
+      "items": [
+        "Controller → CreateUser → IUserRepository → UserRepository",
+        "Mapper + dialect SQL + DataSource تصل إلى Postgres أو MySQL أو SQLite"
+      ]
+    },
+    {
+      "dot": "amber",
+      "title": "تبديل قاعدة البيانات",
+      "items": [
+        "DB_DRIVER=sqlite|postgres|mysql يختار مصدر البيانات في Composition Root",
+        "حالة الاستخدام والمجال لا يتغيران عند تبديل الخلفية"
+      ]
+    }
+  ]
+}

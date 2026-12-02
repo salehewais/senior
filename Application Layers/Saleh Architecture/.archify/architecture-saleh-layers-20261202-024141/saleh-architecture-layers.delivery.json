@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "f76b6709-106e-438c-8ce6-dd2337c066f2",
+  "status": "current",
+  "command": "deliver",
+  "type": "architecture",
+  "input": "/home/asm/senior/Application Layers/Saleh Architecture/.archify/architecture-saleh-layers-20261202-024141/candidate.json",
+  "output": "/home/asm/senior/Application Layers/Saleh Architecture/.archify/architecture-saleh-layers-20261202-024141/saleh-architecture-layers.html",
+  "specification": {
+    "sha256": "e57161e8e30932f4e56ac344d4cbb884bdf31cfa8c00a90ab77fd15104d88fff",
+    "bytes": 7285
+  },
+  "artifact": {
+    "sha256": "bd145aa32f4609ef04a789005edebbf6d564f9d318c5beabcc0abead0b36b8b0",
+    "bytes": 977672
+  }
+}

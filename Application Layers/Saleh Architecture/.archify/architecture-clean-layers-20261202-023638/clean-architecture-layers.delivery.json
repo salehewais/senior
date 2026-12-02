@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "e8dd32a1-692b-4453-a02f-1eacb4a4d843",
+  "status": "current",
+  "command": "deliver",
+  "type": "architecture",
+  "input": "/home/asm/senior/Application Layers/Full/new arch/.archify/architecture-clean-layers-20261202-023638/candidate.json",
+  "output": "/home/asm/senior/Application Layers/Full/new arch/.archify/architecture-clean-layers-20261202-023638/clean-architecture-layers.html",
+  "specification": {
+    "sha256": "74e1131d8f52bcfeba7159ff0d57a20e018a46314a452603c23ecc45841084fb",
+    "bytes": 6050
+  },
+  "artifact": {
+    "sha256": "f08b058f4d62c1e3628e81e417874ecf64bd4c59fd87f9b477844ed665c68b10",
+    "bytes": 966054
+  }
+}

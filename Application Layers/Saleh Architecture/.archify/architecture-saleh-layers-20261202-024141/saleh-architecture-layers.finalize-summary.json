@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "architecture",
+  "quality": "showcase",
+  "specification": {
+    "path": "/home/asm/senior/Application Layers/Saleh Architecture/.archify/architecture-saleh-layers-20261202-024141/candidate.json",
+    "sha256": "e57161e8e30932f4e56ac344d4cbb884bdf31cfa8c00a90ab77fd15104d88fff",
+    "bytes": 7285
+  },
+  "artifact": {
+    "path": "/home/asm/senior/Application Layers/Saleh Architecture/.archify/architecture-saleh-layers-20261202-024141/saleh-architecture-layers.html",
+    "sha256": "bd145aa32f4609ef04a789005edebbf6d564f9d318c5beabcc0abead0b36b8b0",
+    "bytes": 977672
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "pass"
+  },
+  "diagnostics": [],
+  "diagnosticSummary": {
+    "total": 0,
+    "shown": 0,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "/home/asm/senior/Application Layers/Saleh Architecture/.archify/architecture-saleh-layers-20261202-024141/saleh-architecture-layers.finalize.json",
+    "summaryReceipt": "/home/asm/senior/Application Layers/Saleh Architecture/.archify/architecture-saleh-layers-20261202-024141/saleh-architecture-layers.finalize-summary.json",
+    "browserCheckReceipt": "/home/asm/senior/Application Layers/Saleh Architecture/.archify/architecture-saleh-layers-20261202-024141/saleh-architecture-layers.browser-check.json"
+  },
+  "update": {
+    "status": "update_available",
+    "installedVersion": "3.3.2",
+    "availableVersion": "3.3.4",
+    "releaseNotes": "https://github.com/tt-a1i/archify/releases/tag/v3.3.4",
+    "severity": "normal",
+    "summary": "Defaults Explainer to lightweight offer mode with opt-in proactive and opt-out on-demand, and links contributor card replies to archify.si.",
+    "checkedAt": "2026-12-02T00:37:22.686Z",
+    "source": "cache",
+    "noticeRequired": true,
+    "noticeText": "Archify update: 3.3.2 → 3.3.4. A previous check at 2026-12-02T00:37:22.686Z found a newer release. Release notes: https://github.com/tt-a1i/archify/releases/tag/v3.3.4. Would you like me to update Archify?",
+    "eventKey": "archify@sha256:5fe3dc8ea44ba520fb85bdd7ab7f0ceff6ee8c8957eef91d6540dc947d8c5f99"
+  },
+  "visualReview": "not-requested",
+  "durationMs": 3280,
+  "browserCheck": {
+    "requested": true,
+    "ran": true
+  }
+}
